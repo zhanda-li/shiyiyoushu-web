@@ -89,8 +89,10 @@ function attachRetrieval(answer,retrieval){
  const sources=[...(answer.sources||[]),...hits.filter(c=>c.source).map(c=>({title:c.sourceTitle||c.title,url:c.source}))];
  const top=hits[0],confident=top.score>=.45;
  let result={...answer,sources:[...new Map(sources.map(c=>[c.url,c])).values()],evidence,retrievalMode:retrieval.mode,trace:[{name:'领域知识检索',detail:retrieval.mode==='bge+bm25'?'BGE 语义向量与关键词混合检索':'关键词检索'},{name:'证据定位',detail:hits.length+' 条关联资料'}],mode:retrieval.mode==='bge+bm25'?'领域知识库 · 语义与关键词混合检索':'领域知识库 · 关键词检索'};
- if(answer.category==='继续交流'&&confident&&answer.question.length>=4&&top.archive){
-  result={...result,category:top.type,archive:top.archive,body:'我找到了相关技艺资料。\n'+top.text,links:[action(top.title,top.url),...archiveLinks(archives.find(a=>a.id===top.archive)||archives[0])]};
+ if((answer.category==='继续交流'||!answer.archive&&top.score>=.75)&&confident&&answer.question.length>=3){
+  const record=archives.find(a=>a.id===top.archive);
+  const links=[...(top.url?[action(top.title,top.url)]:[]),...(record?archiveLinks(record):[])];
+  result={...result,category:top.type||'美食知识',archive:record?.id||null,body:top.text,links};
  }
  return result;
 }
