@@ -62,13 +62,25 @@ function bm25(query,idx,i){
   return score;
 }
 const stats=(chunks,semantic=false)=>({configured:true,chunks,vectors:semantic?chunks:0,mode:semantic?'bge+bm25':'bm25',model:semantic?'BGE-small-zh-v1.5 INT8':'BM25'});
-async function retrieve({question='',archive,step}) {
+// A cold BGE download can take longer than the cloud answer itself. Keep
+// loading the shared session for later turns, even if BM25 wins this turn.
+async function rankSemantic(question,count,waitMs){
+  const scores=semanticScores(question,count);
+  if(waitMs==null)return scores;
+  let timer;
+  try{
+    return await Promise.race([scores,new Promise(resolve=>{
+      timer=setTimeout(()=>resolve(null),waitMs);
+    })]);
+  }finally{clearTimeout(timer);}
+}
+async function retrieve({question='',archive,step},semanticWaitMs) {
   const chunks = await knowledge();
   const query=counts(terms(question));
   if(!query.size&&!archive)return {results:[],mode:'bm25',stats:stats(chunks.length)};
   lexical??=lexicalIndex(chunks);
   let semantic=null;
-  try{semantic=await semanticScores(question,chunks.length);}catch(error){console.info('语义模型暂未就绪，使用关键词检索',error.message);}
+  try{semantic=await rankSemantic(question,chunks.length,semanticWaitMs);}catch(error){console.info('语义模型暂未就绪，使用关键词检索',error.message);}
   const lex=chunks.map((_,i)=>bm25(query,lexical,i));
   const max=Math.max(1,...lex),foodNames=item=>[item.food,...(item.aliases||[])].filter(name=>typeof name==='string'&&name.length>1);
   const names=chunks.filter(item=>item.name&&question.includes(item.name)).map(item=>item.archive).filter(Boolean);
@@ -107,7 +119,7 @@ export async function apiFetch(path, options={}) {
     if(route==='/api/assistant-answer'){
       const data=JSON.parse(options.body||'{}');
       const retrieval=data.task==='general_dialogue'?{results:[]}:
-        await retrieve({question:data.question,archive:data.archive,step:data.step});
+        await retrieve({question:data.question,archive:data.archive,step:data.step},1500);
       const evidence=retrieval.results.map(item=>item.title+'：'+item.text.slice(0,550)).join('\n');
       const result=await cloudRequest('chat',{question:data.question,history:data.history,archive:data.archive,evidence},options);
       return json({...result,retrieval});
@@ -116,7 +128,7 @@ export async function apiFetch(path, options={}) {
       const data=JSON.parse(options.body||'{}');
       const result=await cloudRequest('visual',{question:data.question,archive:data.archive,images:data.images},options);
       let retrieval={results:[]};
-      try{retrieval=await retrieve({question:result.answer.slice(0,400),archive:data.archive});}catch{}
+      try{retrieval=await retrieve({question:result.answer.slice(0,400),archive:data.archive},500);}catch{}
       return json({...result,retrieval});
     }
     if(route==='/api/events'){
