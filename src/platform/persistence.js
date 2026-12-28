@@ -18,6 +18,8 @@ export function setAccountToken(token){if(token)localStorage.setItem(prefix+'acc
 export async function initializePersistence(){
  profileId=localStorage.getItem(prefix+'profile-id')||crypto.randomUUID();
  localStorage.setItem(prefix+'profile-id',profileId);
+ if(!heartbeatStarted){heartbeatStarted=true;setInterval(()=>{if(!document.hidden)eventLog('heartbeat',{feature:location.hash.split('/')[1]||'home'});},30000);window.addEventListener('online',()=>{void flushEventQueue();});document.addEventListener('visibilitychange',()=>{if(!document.hidden)void flushEventQueue();});}
+ void flushEventQueue();
  try{
   const response=await apiFetch('/api/catalog',{signal:AbortSignal.timeout(3500)});
   if(!response.ok)throw Error();
@@ -42,10 +44,10 @@ export async function syncState(key,value){
 }
 function pendingEvents(){try{return JSON.parse(localStorage.getItem(eventQueueKey)||'[]');}catch{return [];}}
 async function flushEventQueue(){
- if(!backendReady||flushing||!navigator.onLine)return flushing;
+ if(flushing||!navigator.onLine)return flushing;
  flushing=(async()=>{
-  while(true){const entries=pendingEvents();if(!entries.length)return true;const event=entries[0];
-   try{const r=await apiFetch('/api/event',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify(event),keepalive:true,signal:AbortSignal.timeout(10000)});if(!r.ok||!(await r.json()).ok)return false;localStorage.setItem(eventQueueKey,JSON.stringify(pendingEvents().filter(e=>e.eventId!==event.eventId)));}catch{return false;}
+  while(true){const entries=pendingEvents();if(!entries.length)return true;const batch=entries.slice(0,30);
+   try{const r=await apiFetch('/api/events',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify({events:batch}),keepalive:true,signal:AbortSignal.timeout(20000)});if(!r.ok||!(await r.json()).ok)return false;const sent=new Set(batch.map(event=>event.eventId));localStorage.setItem(eventQueueKey,JSON.stringify(pendingEvents().filter(e=>!sent.has(e.eventId))));}catch{return false;}
   }
  })().finally(()=>{flushing=null;});return flushing;
 }

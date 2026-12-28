@@ -98,7 +98,7 @@ function attachRetrieval(answer,retrieval){
 }
 export async function generateAnswer(question,previous,mode,ctx={}){
  const answer=answerFor(question,previous,ctx),route=ctx.getRoute?.();
- const casual=/^(你是谁|你叫什么|你好|嗨|哈喽|想吃|想不想|在吗|你好吗|谢谢|早安|晚安)/.test(question);
+ const casual=/^(你是谁|你叫什么|你好|嗨|哈喽|想吃|想不想|在吗|你好吗|谢谢|早安|晚安|干嘛呢|你在干嘛|你在做什么|吃了吗|想我吗)/.test(question);
  if(casual&&!modelInfo.cloud?.configured){
   const replies=[
    [/^(你是谁|你叫什么)/,'我是小食匠，食艺有数的研习伙伴。你可以和我聊天，也可以问我食物、做法和中餐文化。'],
@@ -107,6 +107,7 @@ export async function generateAnswer(question,previous,mode,ctx={}){
    [/^晚安/,'晚安，祝你今晚做个好梦。'],
    [/^早安/,'早安！今天想研究什么美食？'],
    [/^(你好吗|在吗)/,'我在呀，有什么想聊的？'],
+   [/^(干嘛呢|你在干嘛|你在做什么)/,'在这里等你呀。今天想聊点什么？'],
    [/^(你好|嗨|哈喽)/,'你好呀，我是小食匠。今天吃了什么好吃的？']
   ];
   const reply=replies.find(([pattern])=>pattern.test(question));

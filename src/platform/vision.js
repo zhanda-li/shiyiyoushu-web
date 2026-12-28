@@ -15,7 +15,14 @@ function preprocess(image){
 }
 async function encoder(){
  if(!visionSession){const ort=await import(new URL('./vendor/ort/ort.wasm.min.mjs',document.baseURI).href);ort.env.wasm.wasmPaths=new URL('./vendor/ort/',document.baseURI).href;ort.env.wasm.numThreads=1;
- visionSession={ort,session:await ort.InferenceSession.create('./models/vision/clip-vision-int8.onnx',{executionProviders:['wasm'],graphOptimizationLevel:'all'})};}
+ const config=await fetch('./cloud-web-config.json').then(r=>r.ok?r.json():null).catch(()=>null);
+ let source='./models/vision/clip-vision-int8.onnx';
+ if(config?.clipParts?.length){
+  const parts=await Promise.all(config.clipParts.map(path=>fetch(path).then(r=>{if(!r.ok)throw Error('图像模型分片未加载');return r.arrayBuffer();})));
+  const merged=new Uint8Array(parts.reduce((n,part)=>n+part.byteLength,0));
+  let offset=0;for(const part of parts){merged.set(new Uint8Array(part),offset);offset+=part.byteLength;}source=merged;
+ }
+ visionSession={ort,session:await ort.InferenceSession.create(source,{executionProviders:['wasm'],graphOptimizationLevel:'all'})};}
  return visionSession;
 }
 export async function recognizeBitmap(bitmap){
@@ -39,7 +46,8 @@ export async function runRecognition(ctx,file,sample){
  ctx.refresh();
  try{
    if(file&&file.size>20*1024*1024)throw Error('图片请小于 20 MB');
-   if(getModelInfo().external.cloud?.configured){await runCloudVision(ctx,'food');if(!ctx.visionState.cloudResult)throw Error(ctx.visionState.cloudError||'云端识别失败');const found=ctx.visionState.cloudResult.retrieval?.results?.find(x=>x.archive&&archives.some(a=>a.id===x.archive));ctx.visionState.recognizedArchive=found?.archive||null;}else{const bitmap=file?await createImageBitmap(file):await loadImage(sample);ctx.visionState.results=await recognizeBitmap(bitmap);bitmap.close?.();}
+   if(getModelInfo().external.cloud?.configured){await runCloudVision(ctx,'food');const found=ctx.visionState.cloudResult?.retrieval?.results?.find(x=>x.archive&&archives.some(a=>a.id===x.archive));ctx.visionState.recognizedArchive=found?.archive||null;}
+   if(!ctx.visionState.cloudResult){const bitmap=file?await createImageBitmap(file):await loadImage(sample);ctx.visionState.results=await recognizeBitmap(bitmap);bitmap.close?.();}
    ctx.visionState.loading=false;ctx.eventLog?.('feature_click',{feature:'assistant',target:'visual_analysis',success:true});
  }catch(e){ctx.visionState.loading=false;ctx.visionState.error=e.message||'识别失败';}
  ctx.refresh();
@@ -98,6 +106,7 @@ export async function runMotion(ctx,file,archive,sample){
   ctx.motionState={...ctx.motionState,loading:false,report};ctx.eventLog?.('motion_analysis',{archive,detected:frames.length,sampled:max});
  }catch(e){ctx.motionState={...ctx.motionState,loading:false,error:e.message||'无法分析视频'};}
  video.removeAttribute('src');video.load();ctx.refresh();
+ if(ctx.motionState.report&&getModelInfo().external.cloud?.configured)await runCloudVision(ctx,'motion');
 }
 export function motionPage(ctx){const s=ctx.motionState||{},r=s.report,a=archives.find(x=>x.id===r?.archive);return `<main class="inner-page">${intro('数字传承 / MOTION ANALYSIS','练习视频动作辅助分析','上传练习视频，使用实际 MediaPipe 姿态关键点模型观察双臂活动幅度和关节角度，关联中餐技艺关键步骤进行辅助复盘。')}<section class="wrap vision-layout"><div class="vision-upload"><h2>上传练习或观察视频</h2><form id="motion-form"><label class="x-field"><span>练习技艺</span><select name="archive">${archives.map(a=>`<option value="${a.id}"${s.archive===a.id?' selected':''}>${a.short}</option>`).join('')}</select></label><label class="x-field"><span>选择视频</span><input name="video" type="file" accept="video/*" required></label><button class="button primary" type="submit"${s.loading?' disabled':''}>开始动作分析 ${arrow}</button></form><button class="button secondary" data-motion-sample="./media/wok-commons.mp4">分析一段炒锅示例</button><p class="caption">建议上传肩部、双臂清晰可见的短视频。云端支持 25 MB、30 秒以内的练习录像。</p>${s.url?`<video class="native-player" controls playsinline preload="metadata" src="${esc(s.url)}"></video>`:''}</div><section><h2>动作分析报告</h2>${s.loading?`<div class="commerce-note">正在读取真实视频并检测姿态关键点… <b id="motion-progress">${s.progress?s.progress+'%':''}</b></div>`:s.error?`<div class="commerce-note">${esc(s.error)}</div>`:r?`<div class="motion-report"><div class="passport-stats"><span><b>${r.sampled}</b>抽样帧</span><span><b>${r.detected}</b>定位成功</span><span><b>${r.duration}s</b>视频时长</span></div>${r.detected?`${r.screenshot?`<img class="motion-skeleton" src="${esc(r.screenshot)}" alt="实测人体关键点覆盖图">`:``}<div class="motion-metrics"><article>左腕累计移动（肩宽倍数）<b>${r.left}</b></article><article>右腕累计移动（肩宽倍数）<b>${r.right}</b></article><article>检测肘关节角度范围<b>${r.angleRange.join('° – ')}°</b></article></div><p>通过实际可见关键点观察动作范围，可与技艺档案的工具姿态和关键操作一同复习。</p>`:'<div class="commerce-note">没有检测到足够可见的上半身关键点。请使用能够看到肩部、手臂与手腕的练习视频。</div>'}<h3>${a?.short||'技艺复习'}</h3><div class="path-chips">${a?.steps.map(s=>`<span>${esc(s.name)} · ${esc(s.key)}</span>`).join('')||''}</div><div class="world-actions"><button class="button primary" id="motion-save">保存分析记录</button>${getModelInfo().external.cloud?.configured&&!s.cloudResult?`<button class="button secondary" id="cloud-motion-analyze" ${s.cloudLoading?'disabled':''}>${s.cloudLoading?'正在分析关键画面…':'云端动作理解'}</button>`:''}<a class="button secondary" href="${href('workshop',r.archive)}">返回技艺工坊</a></div>${cloudResult(s)}</div>`:empty('等待练习视频','上传本地视频后开始实际关键点分析。')}</section></section></main>`;}
 

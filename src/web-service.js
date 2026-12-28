@@ -3,6 +3,23 @@ const json = (data, status=200) => new Response(JSON.stringify(data), {
   status, headers: {'Content-Type':'application/json'}
 });
 let knowledgePromise;
+let cloudConfigPromise;
+function cloudConfig(){
+  cloudConfigPromise??=fetch('./cloud-web-config.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  return cloudConfigPromise;
+}
+async function cloudRequest(action,data,options={}){
+  const config=await cloudConfig();
+  if(!config?.endpoint)throw Error('网页云服务尚未接通');
+  const h=options.headers||{},payload={...data,action,profile:h['X-Shiyi-Profile'],session:h['X-Shiyi-Session'],device:h['X-Shiyi-Device']};
+  const response=await fetch(config.endpoint,{
+    method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),
+    signal:options.signal||AbortSignal.timeout(55000)
+  });
+  const result=await response.json();
+  if(!response.ok||!result.ok)throw Error(result.error||'云服务暂时不可用');
+  return result;
+}
 function knowledge() {
   knowledgePromise ??= fetch('./knowledge-index.json').then(r => {
     if (!r.ok) throw Error('知识索引暂不可用');
@@ -81,7 +98,31 @@ export async function apiFetch(path, options={}) {
   try {
     if (route==='/api/rag-status') return json(stats((await knowledge()).length));
     if (route==='/api/rag-search') return json(await retrieve(JSON.parse(options.body||'{}')));
-    if (route==='/api/assistant-config') return json({configured:false,cloud:{configured:false}});
+    if (route==='/api/assistant-config'){
+      try{
+        const status=await cloudRequest('status',{});
+        return json({configured:false,cloud:{configured:status.configured,model:status.model,vision:true,video:false},telemetry:status.telemetry});
+      }catch{return json({configured:false,cloud:{configured:false}});}
+    }
+    if(route==='/api/assistant-answer'){
+      const data=JSON.parse(options.body||'{}');
+      const retrieval=data.task==='general_dialogue'?{results:[]}:
+        await retrieve({question:data.question,archive:data.archive,step:data.step});
+      const evidence=retrieval.results.map(item=>item.title+'：'+item.text.slice(0,550)).join('\n');
+      const result=await cloudRequest('chat',{question:data.question,history:data.history,archive:data.archive,evidence},options);
+      return json({...result,retrieval});
+    }
+    if(route==='/api/assistant-visual'){
+      const data=JSON.parse(options.body||'{}');
+      const result=await cloudRequest('visual',{question:data.question,archive:data.archive,images:data.images},options);
+      let retrieval={results:[]};
+      try{retrieval=await retrieve({question:result.answer.slice(0,400),archive:data.archive});}catch{}
+      return json({...result,retrieval});
+    }
+    if(route==='/api/events'){
+      const data=JSON.parse(options.body||'{}');
+      return json(await cloudRequest('events',{events:data.events},options));
+    }
     if (route==='/api/tts-status'||route==='/api/asr-status') return json({ready:false});
     return json({error:'当前网页版尚未接通该云端服务。'},503);
   } catch(error) {
