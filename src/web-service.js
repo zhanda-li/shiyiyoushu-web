@@ -18,11 +18,11 @@ function grams(value) {
   }
   return result;
 }
-const stats = chunks => ({configured:true,chunks,vectors:0,mode:'bm25'});
+const stats = chunks => ({configured:true,chunks,vectors:0,mode:'keyword'});
 async function retrieve({question='',archive,step}) {
   const chunks = await knowledge();
   const query = [...grams(question)];
-  if (!query.length && !archive) return {results:[],mode:'bm25',stats:stats(chunks.length)};
+  if (!query.length && !archive) return {results:[],mode:'keyword',stats:stats(chunks.length)};
   const documents = chunks.map(item => {
     const title = grams(item.title), text = grams(item.text);
     const matched = query.filter(pair=>text.has(pair)||title.has(pair));
@@ -34,7 +34,7 @@ async function retrieve({question='',archive,step}) {
   });
   return {
     results:documents.filter(item=>item.score>=.15).sort((a,b)=>b.score-a.score).slice(0,5),
-    mode:'bm25',stats:stats(chunks.length)
+    mode:'keyword',stats:stats(chunks.length)
   };
 }
 

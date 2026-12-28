@@ -97,6 +97,19 @@ function attachRetrieval(answer,retrieval){
 export async function generateAnswer(question,previous,mode,ctx={}){
  const answer=answerFor(question,previous,ctx),route=ctx.getRoute?.();
  const casual=/^(你是谁|你叫什么|你好|嗨|哈喽|想吃|想不想|在吗|你好吗|谢谢|早安|晚安)/.test(question);
+ if(casual&&!modelInfo.cloud?.configured){
+  const replies=[
+   [/^(你是谁|你叫什么)/,'我是小食匠，食艺有数的研习伙伴。你可以和我聊天，也可以问我食物、做法和中餐文化。'],
+   [/^(想吃|想不想)/,'听起来很香呀！是什么美食？给我看看，我们一起了解它的做法。'],
+   [/^谢谢/,'不客气，随时来找小食匠。'],
+   [/^晚安/,'晚安，祝你今晚做个好梦。'],
+   [/^早安/,'早安！今天想研究什么美食？'],
+   [/^(你好吗|在吗)/,'我在呀，有什么想聊的？'],
+   [/^(你好|嗨|哈喽)/,'你好呀，我是小食匠。今天吃了什么好吃的？']
+  ];
+  const reply=replies.find(([pattern])=>pattern.test(question));
+  if(reply)return {...answer,category:'日常交流',body:reply[1],links:[],sources:[],archive:null,mode:'本地日常回应',success:true};
+ }
  const resolved=casual&&modelInfo.cloud?.configured?'cloud-llm':mode;
  const history=previous.slice(-4).flatMap(entry=>[{role:'user',content:String(entry.question||'').slice(0,600)},{role:'assistant',content:String(entry.body||'').slice(0,600)}]);
  const payload={question,evidence:resolved==='cloud-llm'?'':answer.body,archive:casual?null:answer.archive||null,step:route?.page==='workshop'&&route.id===answer.archive?Number(route.params.get('step')||0):undefined,history,task:casual?'general_dialogue':'knowledge_answer'};
