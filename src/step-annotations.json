@@ -1,0 +1,1119 @@
+{
+  "lanzhou": [
+    {
+      "media": "mix-dough-video",
+      "start": 0,
+      "end": 19
+    },
+    {
+      "media": null,
+      "start": 16,
+      "end": 48
+    },
+    {
+      "media": "lamian-video",
+      "start": 5.4,
+      "end": 21.5
+    },
+    {
+      "media": "noodle-boil-video",
+      "start": 0,
+      "end": 6.7
+    }
+  ],
+  "duck": [
+    {
+      "media": null,
+      "start": 4,
+      "end": 48
+    },
+    {
+      "media": null,
+      "start": 48,
+      "end": 72
+    },
+    {
+      "media": null,
+      "start": 66,
+      "end": 88
+    },
+    {
+      "media": null,
+      "start": 89,
+      "end": 138
+    }
+  ],
+  "xiaolong": [
+    {
+      "media": null,
+      "start": 175,
+      "end": 218,
+      "extra": [
+        {
+          "media": "rolling-video",
+          "start": 0,
+          "end": 5.5,
+          "label": "本地动作示范"
+        }
+      ]
+    },
+    {
+      "media": null,
+      "start": 78,
+      "end": 154,
+      "extra": [
+        {
+          "media": null,
+          "start": 228,
+          "end": 245
+        },
+        {
+          "media": "filling-video",
+          "start": 2,
+          "end": 25,
+          "label": "本地动作示范"
+        }
+      ]
+    },
+    {
+      "media": null,
+      "start": 228,
+      "end": 271,
+      "extra": [
+        {
+          "media": "fold-video",
+          "start": 2,
+          "end": 20.6,
+          "label": "本地动作示范"
+        }
+      ]
+    },
+    {
+      "media": null,
+      "start": 282,
+      "end": 305,
+      "extra": [
+        {
+          "media": "steam-video",
+          "start": 1,
+          "end": 21.5,
+          "label": "本地动作示范"
+        }
+      ]
+    }
+  ],
+  "knife": [
+    {
+      "media": null,
+      "start": 15,
+      "end": 42
+    },
+    {
+      "media": null,
+      "start": 150,
+      "end": 166
+    },
+    {
+      "media": null,
+      "start": 165,
+      "end": 179
+    },
+    {
+      "media": null,
+      "start": 179,
+      "end": 198
+    }
+  ],
+  "wok": [
+    {
+      "media": "garlic-video",
+      "start": 0,
+      "end": 9,
+      "label": "同类食材切配动作"
+    },
+    {
+      "media": "wok-video",
+      "start": 0,
+      "end": 18
+    },
+    {
+      "media": "wok-video",
+      "start": 18,
+      "end": 59
+    },
+    {
+      "media": "tofu-stew-video",
+      "start": 0,
+      "end": 3.15,
+      "label": "同类烧制出锅动作"
+    }
+  ],
+  "peng": [
+    {
+      "media": "peng-video",
+      "start": 0,
+      "end": 3
+    },
+    {
+      "media": "peng-video",
+      "start": 3,
+      "end": 9.5
+    },
+    {
+      "media": "peng-video",
+      "start": 9.5,
+      "end": 13.2
+    }
+  ],
+  "mapo": [
+    {
+      "media": null,
+      "start": 15,
+      "end": 48
+    },
+    {
+      "media": null,
+      "start": 47,
+      "end": 145
+    },
+    {
+      "media": null,
+      "start": 147,
+      "end": 216
+    },
+    {
+      "media": null,
+      "start": 216,
+      "end": 252
+    }
+  ],
+  "kungpao": [
+    {
+      "media": null,
+      "start": 25,
+      "end": 60
+    },
+    {
+      "media": null,
+      "start": 72,
+      "end": 145
+    },
+    {
+      "media": null,
+      "start": 145,
+      "end": 169
+    }
+  ],
+  "dimsum": [
+    {
+      "media": null,
+      "start": 5,
+      "end": 99
+    },
+    {
+      "media": null,
+      "start": 99,
+      "end": 125
+    },
+    {
+      "media": null,
+      "start": 129,
+      "end": 145
+    }
+  ],
+  "fried-rice": [
+    {
+      "media": null,
+      "start": 64,
+      "end": 135
+    },
+    {
+      "media": null,
+      "start": 292,
+      "end": 453
+    },
+    {
+      "media": null,
+      "start": 480,
+      "end": 532
+    }
+  ],
+  "braised-pork": [
+    {
+      "media": null,
+      "start": 155,
+      "end": 211
+    },
+    {
+      "media": null,
+      "start": 37,
+      "end": 141
+    },
+    {
+      "media": null,
+      "start": 231,
+      "end": 287
+    }
+  ],
+  "zongzi": [
+    {
+      "media": null,
+      "start": 179,
+      "end": 355
+    },
+    {
+      "media": null,
+      "start": 451,
+      "end": 495
+    },
+    {
+      "media": null,
+      "start": 495,
+      "end": 565
+    }
+  ],
+  "mooncake": [
+    {
+      "media": null,
+      "start": 19,
+      "end": 257
+    },
+    {
+      "media": null,
+      "start": 281,
+      "end": 330
+    },
+    {
+      "media": null,
+      "start": 330,
+      "end": 398
+    }
+  ],
+  "tangyuan": [
+    {
+      "media": null,
+      "start": 88,
+      "end": 142
+    },
+    {
+      "media": null,
+      "start": 190,
+      "end": 293
+    },
+    {
+      "media": null,
+      "start": 322,
+      "end": 380
+    }
+  ],
+  "wonton": [
+    {
+      "media": null,
+      "start": 0,
+      "end": 46
+    },
+    {
+      "media": null,
+      "start": 47,
+      "end": 85
+    },
+    {
+      "media": null,
+      "start": 109,
+      "end": 144
+    }
+  ],
+  "dumpling": [
+    {
+      "media": null,
+      "start": 132,
+      "end": 180
+    },
+    {
+      "media": null,
+      "start": 188,
+      "end": 210
+    },
+    {
+      "media": null,
+      "start": 215,
+      "end": 242
+    }
+  ],
+  "fuzhou": [
+    {
+      "media": null,
+      "start": 8,
+      "end": 85
+    },
+    {
+      "media": "dish-rouyan-fold-video",
+      "start": 0,
+      "end": 15.5
+    },
+    {
+      "media": "dish-rouyan-shaping-video",
+      "start": 208,
+      "end": 239
+    }
+  ],
+  "yunnan": [
+    {
+      "media": null,
+      "start": 138,
+      "end": 156
+    },
+    {
+      "media": null,
+      "start": 73,
+      "end": 124
+    },
+    {
+      "media": null,
+      "start": 160,
+      "end": 220
+    }
+  ],
+  "springroll": [
+    {
+      "media": null,
+      "start": 10,
+      "end": 58
+    },
+    {
+      "media": null,
+      "start": 60,
+      "end": 83
+    },
+    {
+      "media": null,
+      "start": 89,
+      "end": 127
+    }
+  ],
+  "shumai": [
+    {
+      "media": null,
+      "start": 11,
+      "end": 66
+    },
+    {
+      "media": null,
+      "start": 65,
+      "end": 82
+    },
+    {
+      "media": null,
+      "start": 82,
+      "end": 97
+    }
+  ],
+  "wok-prawn": [
+    {
+      "media": null,
+      "start": 20,
+      "end": 82
+    },
+    {
+      "media": null,
+      "start": 85,
+      "end": 125
+    },
+    {
+      "media": null,
+      "start": 125,
+      "end": 155
+    }
+  ],
+  "cucumber": [
+    {
+      "media": null,
+      "start": 15,
+      "end": 32
+    },
+    {
+      "media": null,
+      "start": 32,
+      "end": 55
+    },
+    {
+      "media": null,
+      "start": 154,
+      "end": 238
+    }
+  ],
+  "spicy-noodle": [
+    {
+      "media": null,
+      "start": 11,
+      "end": 23
+    },
+    {
+      "media": null,
+      "start": 24,
+      "end": 80
+    },
+    {
+      "media": null,
+      "start": 81,
+      "end": 121
+    }
+  ],
+  "char-siu-noodle": [
+    {
+      "media": null,
+      "start": 36,
+      "end": 125
+    },
+    {
+      "media": null,
+      "start": 198,
+      "end": 218
+    },
+    {
+      "media": null,
+      "start": 220,
+      "end": 251
+    }
+  ],
+  "stir-noodle": [
+    {
+      "media": null,
+      "start": 10,
+      "end": 68
+    },
+    {
+      "media": null,
+      "start": 110,
+      "end": 181
+    },
+    {
+      "media": null,
+      "start": 182,
+      "end": 209
+    }
+  ],
+  "roujiamo": [
+    {
+      "media": "dish-roujiamo-bread-video",
+      "start": 20,
+      "end": 200
+    },
+    {
+      "media": null,
+      "start": 163,
+      "end": 250,
+      "extra": [
+        {
+          "media": "dish-roujiamo-bread-video",
+          "start": 220,
+          "end": 257
+        }
+      ]
+    },
+    {
+      "media": null,
+      "start": 261,
+      "end": 283
+    }
+  ],
+  "luosifen": [
+    {
+      "media": null,
+      "start": 18,
+      "end": 76
+    },
+    {
+      "media": null,
+      "start": 80,
+      "end": 191
+    },
+    {
+      "media": null,
+      "start": 224,
+      "end": 265
+    }
+  ],
+  "guobaorou": [
+    {
+      "media": null,
+      "start": 24,
+      "end": 65
+    },
+    {
+      "media": null,
+      "start": 69,
+      "end": 101
+    },
+    {
+      "media": null,
+      "start": 102,
+      "end": 124
+    }
+  ],
+  "jianbing": [
+    {
+      "media": null,
+      "start": 148,
+      "end": 183,
+      "extra": [
+        {
+          "media": null,
+          "start": 301,
+          "end": 318
+        }
+      ]
+    },
+    {
+      "media": null,
+      "start": 318,
+      "end": 365
+    },
+    {
+      "media": null,
+      "start": 368,
+      "end": 428
+    }
+  ],
+  "huimian": [
+    {
+      "media": null,
+      "start": 72,
+      "end": 180
+    },
+    {
+      "media": null,
+      "start": 541,
+      "end": 580
+    },
+    {
+      "media": null,
+      "start": 579,
+      "end": 610
+    }
+  ],
+  "reganmian": [
+    {
+      "media": null,
+      "start": 22,
+      "end": 56
+    },
+    {
+      "media": null,
+      "start": 68,
+      "end": 95
+    },
+    {
+      "media": null,
+      "start": 100,
+      "end": 153
+    }
+  ],
+  "fish-chili": [
+    {
+      "media": null,
+      "start": 85,
+      "end": 143
+    },
+    {
+      "media": null,
+      "start": 17,
+      "end": 85,
+      "extra": [
+        {
+          "media": null,
+          "start": 155,
+          "end": 182
+        }
+      ]
+    },
+    {
+      "media": null,
+      "start": 185,
+      "end": 248
+    }
+  ],
+  "menzi": [
+    {
+      "media": null,
+      "start": 5,
+      "end": 24
+    },
+    {
+      "media": null,
+      "start": 26,
+      "end": 35
+    },
+    {
+      "media": null,
+      "start": 35,
+      "end": 50
+    }
+  ],
+  "cold-noodle": [
+    {
+      "media": null,
+      "start": 85,
+      "end": 125
+    },
+    {
+      "media": null,
+      "start": 20,
+      "end": 68
+    },
+    {
+      "media": null,
+      "start": 128,
+      "end": 154
+    }
+  ],
+  "huoshao": [
+    {
+      "media": null,
+      "start": 170,
+      "end": 292
+    },
+    {
+      "media": null,
+      "start": 27,
+      "end": 143
+    },
+    {
+      "media": null,
+      "start": 320,
+      "end": 411
+    }
+  ],
+  "milk-tea": [
+    {
+      "media": null,
+      "start": 0,
+      "end": 16
+    },
+    {
+      "media": null,
+      "start": 19,
+      "end": 37
+    },
+    {
+      "media": null,
+      "start": 40,
+      "end": 54
+    }
+  ],
+  "stinky-fish": [
+    {
+      "media": null,
+      "start": 5,
+      "end": 34
+    },
+    {
+      "media": null,
+      "start": 39,
+      "end": 59
+    },
+    {
+      "media": null,
+      "start": 60,
+      "end": 89
+    }
+  ],
+  "jiangxi-rice": [
+    {
+      "media": null,
+      "start": 15,
+      "end": 42
+    },
+    {
+      "media": null,
+      "start": 42,
+      "end": 62
+    },
+    {
+      "media": null,
+      "start": 178,
+      "end": 236
+    }
+  ],
+  "sweet-carp": [
+    {
+      "media": null,
+      "start": 35,
+      "end": 105
+    },
+    {
+      "media": null,
+      "start": 137,
+      "end": 240
+    },
+    {
+      "media": null,
+      "start": 270,
+      "end": 319
+    }
+  ],
+  "wenchang": [
+    {
+      "media": null,
+      "start": 150,
+      "end": 206
+    },
+    {
+      "media": null,
+      "start": 255,
+      "end": 365
+    },
+    {
+      "media": null,
+      "start": 665,
+      "end": 826
+    }
+  ],
+  "tsampa": [
+    {
+      "media": null,
+      "start": 20,
+      "end": 35
+    },
+    {
+      "media": null,
+      "start": 35,
+      "end": 55
+    },
+    {
+      "media": null,
+      "start": 55,
+      "end": 75
+    }
+  ],
+  "qinghai": [
+    {
+      "media": null,
+      "start": 0,
+      "end": 101
+    },
+    {
+      "media": "dish-qinghai-soup-video",
+      "start": 519,
+      "end": 605
+    },
+    {
+      "media": "dish-qinghai-soup-video",
+      "start": 605,
+      "end": 734
+    }
+  ],
+  "nang": [
+    {
+      "media": null,
+      "start": 28,
+      "end": 72
+    },
+    {
+      "media": null,
+      "start": 80,
+      "end": 121
+    },
+    {
+      "media": null,
+      "start": 121,
+      "end": 148
+    }
+  ],
+  "pineapple-bun": [
+    {
+      "media": null,
+      "start": 102,
+      "end": 190
+    },
+    {
+      "media": null,
+      "start": 202,
+      "end": 232
+    },
+    {
+      "media": null,
+      "start": 248,
+      "end": 281
+    }
+  ],
+  "egg-tart": [
+    {
+      "media": null,
+      "start": 0,
+      "end": 178
+    },
+    {
+      "media": null,
+      "start": 178,
+      "end": 198
+    },
+    {
+      "media": null,
+      "start": 198,
+      "end": 237
+    }
+  ],
+  "oyster": [
+    {
+      "media": null,
+      "start": 25,
+      "end": 72
+    },
+    {
+      "media": null,
+      "start": 180,
+      "end": 261
+    },
+    {
+      "media": null,
+      "start": 468,
+      "end": 531
+    }
+  ],
+  "dandan": [
+    {
+      "media": null,
+      "start": 172,
+      "end": 332
+    },
+    {
+      "media": null,
+      "start": 380,
+      "end": 435
+    },
+    {
+      "media": null,
+      "start": 436,
+      "end": 470
+    }
+  ],
+  "buddha": [
+    {
+      "media": null,
+      "start": 273,
+      "end": 309
+    },
+    {
+      "media": null,
+      "start": 309,
+      "end": 350
+    },
+    {
+      "media": null,
+      "start": 349,
+      "end": 372
+    }
+  ],
+  "changfen": [
+    {
+      "media": null,
+      "start": 60,
+      "end": 173
+    },
+    {
+      "media": null,
+      "start": 360,
+      "end": 653
+    },
+    {
+      "media": null,
+      "start": 700,
+      "end": 855
+    }
+  ],
+  "dongpo": [
+    {
+      "media": null,
+      "start": 37,
+      "end": 94
+    },
+    {
+      "media": null,
+      "start": 95,
+      "end": 132
+    },
+    {
+      "media": null,
+      "start": 143,
+      "end": 190
+    }
+  ],
+  "shengjian": [
+    {
+      "media": null,
+      "start": 10,
+      "end": 61
+    },
+    {
+      "media": null,
+      "start": 68,
+      "end": 95
+    },
+    {
+      "media": null,
+      "start": 110,
+      "end": 197
+    }
+  ],
+  "suanlafen": [
+    {
+      "media": null,
+      "start": 22,
+      "end": 56
+    },
+    {
+      "media": null,
+      "start": 77,
+      "end": 241
+    },
+    {
+      "media": null,
+      "start": 260,
+      "end": 297
+    }
+  ],
+  "zhajiang": [
+    {
+      "media": null,
+      "start": 12,
+      "end": 50
+    },
+    {
+      "media": null,
+      "start": 70,
+      "end": 183
+    },
+    {
+      "media": null,
+      "start": 186,
+      "end": 207
+    }
+  ],
+  "buns": [
+    {
+      "media": null,
+      "start": 19,
+      "end": 78
+    },
+    {
+      "media": null,
+      "start": 88,
+      "end": 180
+    },
+    {
+      "media": null,
+      "start": 195,
+      "end": 245
+    }
+  ],
+  "hotpot": [
+    {
+      "media": null,
+      "start": 50,
+      "end": 160
+    },
+    {
+      "media": null,
+      "start": 15,
+      "end": 32
+    },
+    {
+      "media": null,
+      "start": 184,
+      "end": 221
+    }
+  ],
+  "tanghulu": [
+    {
+      "media": null,
+      "start": 8,
+      "end": 20
+    },
+    {
+      "media": null,
+      "start": 125,
+      "end": 134
+    },
+    {
+      "media": null,
+      "start": 80,
+      "end": 112,
+      "extra": [
+        {
+          "media": null,
+          "start": 134,
+          "end": 154
+        }
+      ]
+    }
+  ],
+  "braised-tofu": [
+    {
+      "media": null,
+      "start": 27,
+      "end": 80
+    },
+    {
+      "media": null,
+      "start": 240,
+      "end": 392
+    },
+    {
+      "media": null,
+      "start": 395,
+      "end": 444
+    }
+  ],
+  "siwawa": [
+    {
+      "media": null,
+      "start": 18,
+      "end": 107
+    },
+    {
+      "media": null,
+      "start": 126,
+      "end": 145
+    },
+    {
+      "media": null,
+      "start": 145,
+      "end": 162
+    }
+  ],
+  "mutton": [
+    {
+      "media": null,
+      "start": 0,
+      "end": 54
+    },
+    {
+      "media": null,
+      "start": 54,
+      "end": 87
+    },
+    {
+      "media": null,
+      "start": 108,
+      "end": 127
+    }
+  ],
+  "salted-duck": [
+    {
+      "media": null,
+      "start": 78,
+      "end": 302
+    },
+    {
+      "media": null,
+      "start": 410,
+      "end": 558
+    },
+    {
+      "media": null,
+      "start": 588,
+      "end": 631
+    }
+  ]
+}

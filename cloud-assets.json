@@ -1,0 +1,7423 @@
+{
+  "/media/posters/wok-video.jpg": {
+    "size": 63366,
+    "parts": [
+      {
+        "key": "model/web-6bfe7e75d0b1489940c2-0.jpg",
+        "size": 63366
+      }
+    ]
+  },
+  "/media/posters/peng-video.jpg": {
+    "size": 46124,
+    "parts": [
+      {
+        "key": "model/web-da3523795f2143db5901-0.jpg",
+        "size": 46124
+      }
+    ]
+  },
+  "/media/posters/lamian-video.jpg": {
+    "size": 34843,
+    "parts": [
+      {
+        "key": "model/web-aaa5b8b2a0e3d77c96fb-0.jpg",
+        "size": 34843
+      }
+    ]
+  },
+  "/media/posters/dough-video.jpg": {
+    "size": 32525,
+    "parts": [
+      {
+        "key": "model/web-cdf51b3891f6fb727aa3-0.jpg",
+        "size": 32525
+      }
+    ]
+  },
+  "/media/posters/fold-video.jpg": {
+    "size": 22705,
+    "parts": [
+      {
+        "key": "model/web-0d211e4623555101aeee-0.jpg",
+        "size": 22705
+      }
+    ]
+  },
+  "/media/posters/wok-pexels.jpg": {
+    "size": 36344,
+    "parts": [
+      {
+        "key": "model/web-843bbc097e47c1024ff3-0.jpg",
+        "size": 36344
+      }
+    ]
+  },
+  "/media/posters/mix-dough-video.jpg": {
+    "size": 41170,
+    "parts": [
+      {
+        "key": "model/web-6706cdcea0a459317310-0.jpg",
+        "size": 41170
+      }
+    ]
+  },
+  "/media/posters/steam-video.jpg": {
+    "size": 34825,
+    "parts": [
+      {
+        "key": "model/web-41d6161a333449759d08-0.jpg",
+        "size": 34825
+      }
+    ]
+  },
+  "/media/posters/garlic-video.jpg": {
+    "size": 27830,
+    "parts": [
+      {
+        "key": "model/web-e375a4455742da858de3-0.jpg",
+        "size": 27830
+      }
+    ]
+  },
+  "/media/posters/rolling-video.jpg": {
+    "size": 39609,
+    "parts": [
+      {
+        "key": "model/web-9ec458a0a9ffa18649bf-0.jpg",
+        "size": 39609
+      }
+    ]
+  },
+  "/media/posters/filling-video.jpg": {
+    "size": 47454,
+    "parts": [
+      {
+        "key": "model/web-d14da25b54a6083b11ca-0.jpg",
+        "size": 47454
+      }
+    ]
+  },
+  "/media/posters/noodle-boil-video.jpg": {
+    "size": 65114,
+    "parts": [
+      {
+        "key": "model/web-04b0289901011ce49e55-0.jpg",
+        "size": 65114
+      }
+    ]
+  },
+  "/media/posters/noodle-fry-video.jpg": {
+    "size": 44496,
+    "parts": [
+      {
+        "key": "model/web-05b1bcdcb1ba84eca662-0.jpg",
+        "size": 44496
+      }
+    ]
+  },
+  "/media/posters/tofu-stew-video.jpg": {
+    "size": 86608,
+    "parts": [
+      {
+        "key": "model/web-05ddedb01d34ae54e403-0.jpg",
+        "size": 86608
+      }
+    ]
+  },
+  "/media/posters/tofu-cut-video.jpg": {
+    "size": 58080,
+    "parts": [
+      {
+        "key": "model/web-2a0a2f1f83b5bbb7da49-0.jpg",
+        "size": 58080
+      }
+    ]
+  },
+  "/media/posters/rice-wok-video.jpg": {
+    "size": 22083,
+    "parts": [
+      {
+        "key": "model/web-ba731d16ae6d8fc83e49-0.jpg",
+        "size": 22083
+      }
+    ]
+  },
+  "/media/posters/wok-close-video.jpg": {
+    "size": 17908,
+    "parts": [
+      {
+        "key": "model/web-5aecaad76296f88e5d07-0.jpg",
+        "size": 17908
+      }
+    ]
+  },
+  "/media/duck-reference.jpg": {
+    "size": 406048,
+    "parts": [
+      {
+        "key": "model/web-6e2357fbc5e3c58a8a70-0.jpg",
+        "size": 406048
+      }
+    ]
+  },
+  "/media/xiaolong.jpg": {
+    "size": 64961,
+    "parts": [
+      {
+        "key": "model/web-e7cf8b042004d70ef2ce-0.jpg",
+        "size": 64961
+      }
+    ]
+  },
+  "/media/knife.jpg": {
+    "size": 331568,
+    "parts": [
+      {
+        "key": "model/web-fdd6e839149befbfd855-0.jpg",
+        "size": 331568
+      }
+    ]
+  },
+  "/media/mapo-pexels.jpg": {
+    "size": 329613,
+    "parts": [
+      {
+        "key": "model/web-8b14aa188ef6bc3d111a-0.jpg",
+        "size": 329613
+      }
+    ]
+  },
+  "/media/kungpao.jpg": {
+    "size": 118600,
+    "parts": [
+      {
+        "key": "model/web-fefcae8fe9a5addef89f-0.jpg",
+        "size": 118600
+      }
+    ]
+  },
+  "/media/dimsum.jpg": {
+    "size": 131107,
+    "parts": [
+      {
+        "key": "model/web-86b382bf8aedcced3d5c-0.jpg",
+        "size": 131107
+      }
+    ]
+  },
+  "/media/friedrice.jpg": {
+    "size": 149363,
+    "parts": [
+      {
+        "key": "model/web-4dede4fc789a0d28c3dd-0.jpg",
+        "size": 149363
+      }
+    ]
+  },
+  "/media/braisedpork.jpg": {
+    "size": 136313,
+    "parts": [
+      {
+        "key": "model/web-2f4235007f7ba1f0911f-0.jpg",
+        "size": 136313
+      }
+    ]
+  },
+  "/media/zongzi.jpg": {
+    "size": 172846,
+    "parts": [
+      {
+        "key": "model/web-6a0604e0d3a0f878bcbe-0.jpg",
+        "size": 172846
+      }
+    ]
+  },
+  "/media/mooncake.jpg": {
+    "size": 67071,
+    "parts": [
+      {
+        "key": "model/web-d65d2ef5e8f494f9d5a7-0.jpg",
+        "size": 67071
+      }
+    ]
+  },
+  "/media/tangyuan.jpg": {
+    "size": 36993,
+    "parts": [
+      {
+        "key": "model/web-f2e3803463c36dbe9dda-0.jpg",
+        "size": 36993
+      }
+    ]
+  },
+  "/media/wonton.jpg": {
+    "size": 81487,
+    "parts": [
+      {
+        "key": "model/web-bb940644475aebe7fb3c-0.jpg",
+        "size": 81487
+      }
+    ]
+  },
+  "/media/buns.jpg": {
+    "size": 79622,
+    "parts": [
+      {
+        "key": "model/web-c1189727db930010bebb-0.jpg",
+        "size": 79622
+      }
+    ]
+  },
+  "/media/dumpling.jpg": {
+    "size": 85696,
+    "parts": [
+      {
+        "key": "model/web-00cda9377922b4a81f5c-0.jpg",
+        "size": 85696
+      }
+    ]
+  },
+  "/media/rouyan.jpg": {
+    "size": 229541,
+    "parts": [
+      {
+        "key": "model/web-2a70414c1c456d06ef33-0.jpg",
+        "size": 229541
+      }
+    ]
+  },
+  "/media/yunnan-rice.jpg": {
+    "size": 113931,
+    "parts": [
+      {
+        "key": "model/web-1a20850d0d195ed092cb-0.jpg",
+        "size": 113931
+      }
+    ]
+  },
+  "/media/hotpot.jpg": {
+    "size": 106336,
+    "parts": [
+      {
+        "key": "model/web-446b74461620e3caa532-0.jpg",
+        "size": 106336
+      }
+    ]
+  },
+  "/media/springroll.jpg": {
+    "size": 213438,
+    "parts": [
+      {
+        "key": "model/web-af9ad3ffd1d3015d85bd-0.jpg",
+        "size": 213438
+      }
+    ]
+  },
+  "/media/tanghulu.jpg": {
+    "size": 149785,
+    "parts": [
+      {
+        "key": "model/web-e52535afd0f3590a9e92-0.jpg",
+        "size": 149785
+      }
+    ]
+  },
+  "/media/shumai.jpg": {
+    "size": 89359,
+    "parts": [
+      {
+        "key": "model/web-1bef2b3a8e9ca7d6da9a-0.jpg",
+        "size": 89359
+      }
+    ]
+  },
+  "/media/cucumber.jpg": {
+    "size": 57452,
+    "parts": [
+      {
+        "key": "model/web-eef43afacec7bd20eb5d-0.jpg",
+        "size": 57452
+      }
+    ]
+  },
+  "/media/spicy-noodle.jpg": {
+    "size": 229566,
+    "parts": [
+      {
+        "key": "model/web-5abf3c8ca25bbe9110c7-0.jpg",
+        "size": 229566
+      }
+    ]
+  },
+  "/media/braised-tofu.jpg": {
+    "size": 138200,
+    "parts": [
+      {
+        "key": "model/web-960b624f76d6beca4570-0.jpg",
+        "size": 138200
+      }
+    ]
+  },
+  "/media/stir-noodle.jpg": {
+    "size": 216995,
+    "parts": [
+      {
+        "key": "model/web-cd458f5a59b26abd995e-0.jpg",
+        "size": 216995
+      }
+    ]
+  },
+  "/media/roujiamo.jpg": {
+    "size": 70221,
+    "parts": [
+      {
+        "key": "model/web-a78c5b62c78ce581d7e4-0.jpg",
+        "size": 70221
+      }
+    ]
+  },
+  "/media/luosifen.jpg": {
+    "size": 229692,
+    "parts": [
+      {
+        "key": "model/web-fc493660b3bd255ac8dd-0.jpg",
+        "size": 229692
+      }
+    ]
+  },
+  "/media/guobaorou.jpg": {
+    "size": 98658,
+    "parts": [
+      {
+        "key": "model/web-0725d21c6c749dfdbdfd-0.jpg",
+        "size": 98658
+      }
+    ]
+  },
+  "/media/jianbing.jpg": {
+    "size": 131345,
+    "parts": [
+      {
+        "key": "model/web-b20b8a15d1995320f2c6-0.jpg",
+        "size": 131345
+      }
+    ]
+  },
+  "/media/huimian.jpg": {
+    "size": 122407,
+    "parts": [
+      {
+        "key": "model/web-93999ccf4f89d9d77915-0.jpg",
+        "size": 122407
+      }
+    ]
+  },
+  "/media/reganmian.jpg": {
+    "size": 194399,
+    "parts": [
+      {
+        "key": "model/web-657c405d0d479ce3257e-0.jpg",
+        "size": 194399
+      }
+    ]
+  },
+  "/media/fish-chili.jpg": {
+    "size": 222199,
+    "parts": [
+      {
+        "key": "model/web-570a34a83a816126beca-0.jpg",
+        "size": 222199
+      }
+    ]
+  },
+  "/media/menzi.jpg": {
+    "size": 99179,
+    "parts": [
+      {
+        "key": "model/web-39faf549ccb0f1f87dfb-0.jpg",
+        "size": 99179
+      }
+    ]
+  },
+  "/media/cold-noodle.jpg": {
+    "size": 183505,
+    "parts": [
+      {
+        "key": "model/web-ee72decf666a42a9ecf7-0.jpg",
+        "size": 183505
+      }
+    ]
+  },
+  "/media/huoshao.jpg": {
+    "size": 140533,
+    "parts": [
+      {
+        "key": "model/web-856b630a93c1f1808365-0.jpg",
+        "size": 140533
+      }
+    ]
+  },
+  "/media/milk-tea.jpg": {
+    "size": 183040,
+    "parts": [
+      {
+        "key": "model/web-304d0e457c3a3868dbb2-0.jpg",
+        "size": 183040
+      }
+    ]
+  },
+  "/media/stinky-fish.jpg": {
+    "size": 215453,
+    "parts": [
+      {
+        "key": "model/web-a3ceb5006e4709f92b6f-0.jpg",
+        "size": 215453
+      }
+    ]
+  },
+  "/media/jiangxi-rice.jpg": {
+    "size": 174341,
+    "parts": [
+      {
+        "key": "model/web-ea3d37e27e07f76c793b-0.jpg",
+        "size": 174341
+      }
+    ]
+  },
+  "/media/sweet-carp.jpg": {
+    "size": 171826,
+    "parts": [
+      {
+        "key": "model/web-81a39e8246c2207df32d-0.jpg",
+        "size": 171826
+      }
+    ]
+  },
+  "/media/wenchang.jpg": {
+    "size": 198709,
+    "parts": [
+      {
+        "key": "model/web-36ea58a561fb3f1dcd2e-0.jpg",
+        "size": 198709
+      }
+    ]
+  },
+  "/media/siwawa.jpg": {
+    "size": 135730,
+    "parts": [
+      {
+        "key": "model/web-0256d1116489e40651f0-0.jpg",
+        "size": 135730
+      }
+    ]
+  },
+  "/media/tsampa.jpg": {
+    "size": 251012,
+    "parts": [
+      {
+        "key": "model/web-748f74596355e0256f3c-0.jpg",
+        "size": 251012
+      }
+    ]
+  },
+  "/media/qinghai.jpg": {
+    "size": 167312,
+    "parts": [
+      {
+        "key": "model/web-ee3b1b5170e8bdce9a06-0.jpg",
+        "size": 167312
+      }
+    ]
+  },
+  "/media/mutton.jpg": {
+    "size": 169413,
+    "parts": [
+      {
+        "key": "model/web-2c367f246d254c067a43-0.jpg",
+        "size": 169413
+      }
+    ]
+  },
+  "/media/nang.jpg": {
+    "size": 232770,
+    "parts": [
+      {
+        "key": "model/web-da46d05c07a77af55c54-0.jpg",
+        "size": 232770
+      }
+    ]
+  },
+  "/media/pineapple-bun.jpg": {
+    "size": 136294,
+    "parts": [
+      {
+        "key": "model/web-93879703d50fcd5503c8-0.jpg",
+        "size": 136294
+      }
+    ]
+  },
+  "/media/egg-tart.jpg": {
+    "size": 201259,
+    "parts": [
+      {
+        "key": "model/web-6c50ebe4f8bae0118901-0.jpg",
+        "size": 201259
+      }
+    ]
+  },
+  "/media/oyster.jpg": {
+    "size": 94998,
+    "parts": [
+      {
+        "key": "model/web-3ff536b0d7560884a88d-0.jpg",
+        "size": 94998
+      }
+    ]
+  },
+  "/media/dandan.jpg": {
+    "size": 139453,
+    "parts": [
+      {
+        "key": "model/web-d311b84fb89a291414f6-0.jpg",
+        "size": 139453
+      }
+    ]
+  },
+  "/media/buddha.jpg": {
+    "size": 110587,
+    "parts": [
+      {
+        "key": "model/web-0ebab6d7038f7384e16a-0.jpg",
+        "size": 110587
+      }
+    ]
+  },
+  "/media/changfen.jpg": {
+    "size": 129632,
+    "parts": [
+      {
+        "key": "model/web-38c7f9c7958f0e2abddc-0.jpg",
+        "size": 129632
+      }
+    ]
+  },
+  "/media/salted-duck.jpg": {
+    "size": 92798,
+    "parts": [
+      {
+        "key": "model/web-ff983359d367213619db-0.jpg",
+        "size": 92798
+      }
+    ]
+  },
+  "/media/dongpo.jpg": {
+    "size": 108825,
+    "parts": [
+      {
+        "key": "model/web-11d184c4962305c65a36-0.jpg",
+        "size": 108825
+      }
+    ]
+  },
+  "/media/shengjian.jpg": {
+    "size": 163012,
+    "parts": [
+      {
+        "key": "model/web-d2ac33d7df194623eba3-0.jpg",
+        "size": 163012
+      }
+    ]
+  },
+  "/media/suanlafen.jpg": {
+    "size": 170794,
+    "parts": [
+      {
+        "key": "model/web-19c5651cdfa7f28e637d-0.jpg",
+        "size": 170794
+      }
+    ]
+  },
+  "/media/zhajiang.jpg": {
+    "size": 221226,
+    "parts": [
+      {
+        "key": "model/web-cb2d0241ea097be49afe-0.jpg",
+        "size": 221226
+      }
+    ]
+  },
+  "/media/posters/cucumber-cut.jpg": {
+    "size": 14987,
+    "parts": [
+      {
+        "key": "model/web-2dd574b60c70e6f81666-0.jpg",
+        "size": 14987
+      }
+    ]
+  },
+  "/media/posters/cucumber-dice.jpg": {
+    "size": 18558,
+    "parts": [
+      {
+        "key": "model/web-8a12cb6d268263bd0f44-0.jpg",
+        "size": 18558
+      }
+    ]
+  },
+  "/media/posters/fish-clean.jpg": {
+    "size": 14126,
+    "parts": [
+      {
+        "key": "model/web-f8806444766d82e8fc2b-0.jpg",
+        "size": 14126
+      }
+    ]
+  },
+  "/media/posters/fish-fin.jpg": {
+    "size": 11588,
+    "parts": [
+      {
+        "key": "model/web-a16599c0953364be4e44-0.jpg",
+        "size": 11588
+      }
+    ]
+  },
+  "/media/posters/fish-fillet.jpg": {
+    "size": 16467,
+    "parts": [
+      {
+        "key": "model/web-0a72cbc75ba60181e575-0.jpg",
+        "size": 16467
+      }
+    ]
+  },
+  "/media/posters/spring-fry.jpg": {
+    "size": 37604,
+    "parts": [
+      {
+        "key": "model/web-b558dbb6335e5a36a908-0.jpg",
+        "size": 37604
+      }
+    ]
+  },
+  "/media/posters/dumpling-steam.jpg": {
+    "size": 27003,
+    "parts": [
+      {
+        "key": "model/web-db9eb8fa782d82ca2484-0.jpg",
+        "size": 27003
+      }
+    ]
+  },
+  "/media/posters/dumpling-place.jpg": {
+    "size": 22011,
+    "parts": [
+      {
+        "key": "model/web-c059e5d6ea72d33a03fb-0.jpg",
+        "size": 22011
+      }
+    ]
+  },
+  "/media/posters/dumpling-basket.jpg": {
+    "size": 23488,
+    "parts": [
+      {
+        "key": "model/web-49629d2a580911af9946-0.jpg",
+        "size": 23488
+      }
+    ]
+  },
+  "/media/posters/dumpling-season.jpg": {
+    "size": 19988,
+    "parts": [
+      {
+        "key": "model/web-1fa9ad1486ecb65be8e9-0.jpg",
+        "size": 19988
+      }
+    ]
+  },
+  "/media/posters/hotpot-dip.jpg": {
+    "size": 29491,
+    "parts": [
+      {
+        "key": "model/web-48c77ca62e054c65d24c-0.jpg",
+        "size": 29491
+      }
+    ]
+  },
+  "/media/posters/fish-pan.jpg": {
+    "size": 44659,
+    "parts": [
+      {
+        "key": "model/web-3cd924966b3f0598cb2d-0.jpg",
+        "size": 44659
+      }
+    ]
+  },
+  "/media/posters/sugar-pour.jpg": {
+    "size": 15343,
+    "parts": [
+      {
+        "key": "model/web-278b5537cba897c4fc68-0.jpg",
+        "size": 15343
+      }
+    ]
+  },
+  "/media/posters/broth-boil.jpg": {
+    "size": 16850,
+    "parts": [
+      {
+        "key": "model/web-27c1de76c2d1cfe0632c-0.jpg",
+        "size": 16850
+      }
+    ]
+  },
+  "/media/posters/tofu-boil.jpg": {
+    "size": 13366,
+    "parts": [
+      {
+        "key": "model/web-932b71b727dea6c239e2-0.jpg",
+        "size": 13366
+      }
+    ]
+  },
+  "/media/posters/shellfish-boil.jpg": {
+    "size": 40930,
+    "parts": [
+      {
+        "key": "model/web-2edbb598b59098ae09d4-0.jpg",
+        "size": 40930
+      }
+    ]
+  },
+  "/media/posters/batter-mix.jpg": {
+    "size": 13453,
+    "parts": [
+      {
+        "key": "model/web-810ce6e01bd5b68874b3-0.jpg",
+        "size": 13453
+      }
+    ]
+  },
+  "/media/posters/batter-pan.jpg": {
+    "size": 27007,
+    "parts": [
+      {
+        "key": "model/web-b583ebe62e548d445c27-0.jpg",
+        "size": 27007
+      }
+    ]
+  },
+  "/media/posters/egg-whisk.jpg": {
+    "size": 11784,
+    "parts": [
+      {
+        "key": "model/web-fef020c083b5923e364a-0.jpg",
+        "size": 11784
+      }
+    ]
+  },
+  "/media/posters/egg-flour.jpg": {
+    "size": 19423,
+    "parts": [
+      {
+        "key": "model/web-2e7fde41796be12658f3-0.jpg",
+        "size": 19423
+      }
+    ]
+  },
+  "/media/posters/milk-pour.jpg": {
+    "size": 21257,
+    "parts": [
+      {
+        "key": "model/web-5ad08492f0c8f13a4f66-0.jpg",
+        "size": 21257
+      }
+    ]
+  },
+  "/media/posters/milk-cup.jpg": {
+    "size": 24562,
+    "parts": [
+      {
+        "key": "model/web-0c2bae6587182206c4e4-0.jpg",
+        "size": 24562
+      }
+    ]
+  },
+  "/media/posters/meat-slice.jpg": {
+    "size": 19114,
+    "parts": [
+      {
+        "key": "model/web-349e2b5cb2da76761827-0.jpg",
+        "size": 19114
+      }
+    ]
+  },
+  "/media/posters/meat-slice2.jpg": {
+    "size": 16652,
+    "parts": [
+      {
+        "key": "model/web-f6e29b945f6a09e0c5d1-0.jpg",
+        "size": 16652
+      }
+    ]
+  },
+  "/media/posters/pork-slice.jpg": {
+    "size": 13202,
+    "parts": [
+      {
+        "key": "model/web-625b00198fcf692f6c65-0.jpg",
+        "size": 13202
+      }
+    ]
+  },
+  "/media/posters/chicken-cut.jpg": {
+    "size": 21636,
+    "parts": [
+      {
+        "key": "model/web-d628b8cf9b7b53e7d137-0.jpg",
+        "size": 21636
+      }
+    ]
+  },
+  "/media/posters/soup-cook.jpg": {
+    "size": 19112,
+    "parts": [
+      {
+        "key": "model/web-ca9c52f750d668c0beb7-0.jpg",
+        "size": 19112
+      }
+    ]
+  },
+  "/media/posters/flatbread-cook.jpg": {
+    "size": 21511,
+    "parts": [
+      {
+        "key": "model/web-c6b17681fe815d98bc10-0.jpg",
+        "size": 21511
+      }
+    ]
+  },
+  "/media/posters/fruit-slice.jpg": {
+    "size": 24084,
+    "parts": [
+      {
+        "key": "model/web-76ef318fb75ba6af7d7d-0.jpg",
+        "size": 24084
+      }
+    ]
+  },
+  "/media/posters/fruit-cut.jpg": {
+    "size": 16447,
+    "parts": [
+      {
+        "key": "model/web-2b8ed8e50ce43f1e4693-0.jpg",
+        "size": 16447
+      }
+    ]
+  },
+  "/media/posters/shrimp-fry.jpg": {
+    "size": 30194,
+    "parts": [
+      {
+        "key": "model/web-a9a6e7ae4239633265a5-0.jpg",
+        "size": 30194
+      }
+    ]
+  },
+  "/media/posters/dumpling-family.jpg": {
+    "size": 19553,
+    "parts": [
+      {
+        "key": "model/web-c18ab668b40ee3d9721b-0.jpg",
+        "size": 19553
+      }
+    ]
+  },
+  "/media/posters/dim-sum-serve.jpg": {
+    "size": 35934,
+    "parts": [
+      {
+        "key": "model/web-6fa780c93367b41a0247-0.jpg",
+        "size": 35934
+      }
+    ]
+  },
+  "/media/posters/wonton-prep-verified-review-4.jpg": {
+    "size": 19699,
+    "parts": [
+      {
+        "key": "model/web-33787c1225b54032f127-0.jpg",
+        "size": 19699
+      }
+    ]
+  },
+  "/media/posters/wonton-boil-verified-review-4.jpg": {
+    "size": 20871,
+    "parts": [
+      {
+        "key": "model/web-f98d04129046eb021c96-0.jpg",
+        "size": 20871
+      }
+    ]
+  },
+  "/media/posters/zongzi-prep-verified-review-4.jpg": {
+    "size": 21144,
+    "parts": [
+      {
+        "key": "model/web-2acd60e74b6c1d5a097f-0.jpg",
+        "size": 21144
+      }
+    ]
+  },
+  "/media/posters/duck-product-verified-review-4.jpg": {
+    "size": 20721,
+    "parts": [
+      {
+        "key": "model/web-7ffe63a7b70212b2782a-0.jpg",
+        "size": 20721
+      }
+    ]
+  },
+  "/media/posters/zongzi-product-verified-review-4.jpg": {
+    "size": 21801,
+    "parts": [
+      {
+        "key": "model/web-484ae6cd09d44c890a46-0.jpg",
+        "size": 21801
+      }
+    ]
+  },
+  "/media/posters/dim-sum-product-verified-review-4.jpg": {
+    "size": 21018,
+    "parts": [
+      {
+        "key": "model/web-4d7556f53f4b17ddbed7-0.jpg",
+        "size": 21018
+      }
+    ]
+  },
+  "/media/posters/buns-steam-verified-review-4.jpg": {
+    "size": 9675,
+    "parts": [
+      {
+        "key": "model/web-754459b2a341156a3a93-0.jpg",
+        "size": 9675
+      }
+    ]
+  },
+  "/media/posters/rice-finished-verified-review-4.jpg": {
+    "size": 26769,
+    "parts": [
+      {
+        "key": "model/web-a76acbefe1a9c4da3842-0.jpg",
+        "size": 26769
+      }
+    ]
+  },
+  "/media/posters/noodle-water-verified-review-4.jpg": {
+    "size": 19225,
+    "parts": [
+      {
+        "key": "model/web-077b58f24bff7bd8365f-0.jpg",
+        "size": 19225
+      }
+    ]
+  },
+  "/media/posters/wok-prep-verified-review-4.jpg": {
+    "size": 14936,
+    "parts": [
+      {
+        "key": "model/web-2b112618bbb2f0134bd1-0.jpg",
+        "size": 14936
+      }
+    ]
+  },
+  "/media/reviewed-source-tangyuan-shanghai.jpg": {
+    "size": 23088,
+    "parts": [
+      {
+        "key": "model/web-917dd1e00f0e594299b2-0.jpg",
+        "size": 23088
+      }
+    ]
+  },
+  "/media/reviewed-source-roujiamo-xian.jpg": {
+    "size": 26923,
+    "parts": [
+      {
+        "key": "model/web-b6188dcceed03d0b6cb8-0.jpg",
+        "size": 26923
+      }
+    ]
+  },
+  "/media/reviewed-source-dumpling-peopo.jpg": {
+    "size": 22989,
+    "parts": [
+      {
+        "key": "model/web-5bd7ffbdde5710de466e-0.jpg",
+        "size": 22989
+      }
+    ]
+  },
+  "/media/reviewed-source-xiaolong-peopo2.jpg": {
+    "size": 29881,
+    "parts": [
+      {
+        "key": "model/web-b9d7f814fe261eb9bdbe-0.jpg",
+        "size": 29881
+      }
+    ]
+  },
+  "/media/reviewed-source-bao-steam-anh.jpg": {
+    "size": 17034,
+    "parts": [
+      {
+        "key": "model/web-fccfd4591a471bee8c4b-0.jpg",
+        "size": 17034
+      }
+    ]
+  },
+  "/media/reviewed-source-mooncake-peopo2.jpg": {
+    "size": 26446,
+    "parts": [
+      {
+        "key": "model/web-b1323b422736a3297891-0.jpg",
+        "size": 26446
+      }
+    ]
+  },
+  "/media/reviewed-source-mooncake-xinjiang.jpg": {
+    "size": 31002,
+    "parts": [
+      {
+        "key": "model/web-b52be8164a57c7cb6fba-0.jpg",
+        "size": 31002
+      }
+    ]
+  },
+  "/media/reviewed-source-tanghulu-peopo.jpg": {
+    "size": 30389,
+    "parts": [
+      {
+        "key": "model/web-b36d9869ba2b145252c2-0.jpg",
+        "size": 30389
+      }
+    ]
+  },
+  "/media/reviewed-source-springroll-fry.jpg": {
+    "size": 26316,
+    "parts": [
+      {
+        "key": "model/web-63d28be458e782201655-0.jpg",
+        "size": 26316
+      }
+    ]
+  },
+  "/media/reviewed-source-prawn-wok-nadin.jpg": {
+    "size": 41862,
+    "parts": [
+      {
+        "key": "model/web-91f75e3e1ea2375b3b71-0.jpg",
+        "size": 41862
+      }
+    ]
+  },
+  "/media/reviewed-source-nang-cns.jpg": {
+    "size": 32217,
+    "parts": [
+      {
+        "key": "model/web-1d9608af75a8c541db35-0.jpg",
+        "size": 32217
+      }
+    ]
+  },
+  "/media/reviewed-source-oyster-yang.jpg": {
+    "size": 27531,
+    "parts": [
+      {
+        "key": "model/web-9dedb239ae054527a42d-0.jpg",
+        "size": 27531
+      }
+    ]
+  },
+  "/media/reviewed-source-springroll-kinmen.jpg": {
+    "size": 33282,
+    "parts": [
+      {
+        "key": "model/web-8f7488abda7e35b0cdf9-0.jpg",
+        "size": 33282
+      }
+    ]
+  },
+  "/media/reviewed-source-tart-custard.jpg": {
+    "size": 18064,
+    "parts": [
+      {
+        "key": "model/web-56872d6087b2ee158744-0.jpg",
+        "size": 18064
+      }
+    ]
+  },
+  "/media/reviewed-source-dough-nilov.jpg": {
+    "size": 24087,
+    "parts": [
+      {
+        "key": "model/web-5843cbdf6c0a3fba37aa-0.jpg",
+        "size": 24087
+      }
+    ]
+  },
+  "/media/reviewed-source-oyster-prep.jpg": {
+    "size": 18896,
+    "parts": [
+      {
+        "key": "model/web-56353f58c9459f4815a3-0.jpg",
+        "size": 18896
+      }
+    ]
+  },
+  "/media/reviewed-source-cucumber-dressing.jpg": {
+    "size": 18265,
+    "parts": [
+      {
+        "key": "model/web-c0823041cb79b2ad6394-0.jpg",
+        "size": 18265
+      }
+    ]
+  },
+  "/media/reviewed-source-chicken-dice-kiwi.jpg": {
+    "size": 21310,
+    "parts": [
+      {
+        "key": "model/web-cc479013192a4b5cdab7-0.jpg",
+        "size": 21310
+      }
+    ]
+  },
+  "/media/reviewed-source-luosifen-cns.jpg": {
+    "size": 26953,
+    "parts": [
+      {
+        "key": "model/web-253b98a14602f829534b-0.jpg",
+        "size": 26953
+      }
+    ]
+  },
+  "/media/reviewed-source-shrimp-shell.jpg": {
+    "size": 19664,
+    "parts": [
+      {
+        "key": "model/web-cea6d921434079ec6f85-0.jpg",
+        "size": 19664
+      }
+    ]
+  },
+  "/media/reviewed-source-hotpot-seafood.jpg": {
+    "size": 31455,
+    "parts": [
+      {
+        "key": "model/web-e2fac0fdc137897ed831-0.jpg",
+        "size": 31455
+      }
+    ]
+  },
+  "/media/reviewed-source-duck-chef.jpg": {
+    "size": 16545,
+    "parts": [
+      {
+        "key": "model/web-1ba9d2b2925bd64009fd-0.jpg",
+        "size": 16545
+      }
+    ]
+  },
+  "/media/reviewed-source-mapo-wanggang.jpg": {
+    "size": 20557,
+    "parts": [
+      {
+        "key": "model/web-4b9d14cabdbb1f96e1b7-0.jpg",
+        "size": 20557
+      }
+    ]
+  },
+  "/media/reviewed-source-jianbing-shandong.jpg": {
+    "size": 35428,
+    "parts": [
+      {
+        "key": "model/web-5f7b06c5ac99ce26de3d-0.jpg",
+        "size": 35428
+      }
+    ]
+  },
+  "/media/reviewed-source-braised-pork-cns.jpg": {
+    "size": 20662,
+    "parts": [
+      {
+        "key": "model/web-0debcdf9ff5f8eeb4f50-0.jpg",
+        "size": 20662
+      }
+    ]
+  },
+  "/media/reviewed-source-shumai-commons.jpg": {
+    "size": 24362,
+    "parts": [
+      {
+        "key": "model/web-b4be6d25255889aad957-0.jpg",
+        "size": 24362
+      }
+    ]
+  },
+  "/media/reviewed-source-reganmian-cns.jpg": {
+    "size": 19813,
+    "parts": [
+      {
+        "key": "model/web-99fff1c00eeb0de2eb8d-0.jpg",
+        "size": 19813
+      }
+    ]
+  },
+  "/media/reviewed-source-pastel-de-nata-lusa.jpg": {
+    "size": 10832,
+    "parts": [
+      {
+        "key": "model/web-ee5e3073ee7463ddc19e-0.jpg",
+        "size": 10832
+      }
+    ]
+  },
+  "/media/reviewed-source-changfen-chowbus.jpg": {
+    "size": 17075,
+    "parts": [
+      {
+        "key": "model/web-518fc651c228006de230-0.jpg",
+        "size": 17075
+      }
+    ]
+  },
+  "/media/reviewed-source-tibetan-tsampa-cns.jpg": {
+    "size": 15564,
+    "parts": [
+      {
+        "key": "model/web-4d5ee509b3e14681b2a0-0.jpg",
+        "size": 15564
+      }
+    ]
+  },
+  "/media/reviewed-source-duck-courtyard.jpg": {
+    "size": 22951,
+    "parts": [
+      {
+        "key": "model/web-3cf32e15ff18112cdd27-0.jpg",
+        "size": 22951
+      }
+    ]
+  },
+  "/media/reviewed-source-commercial-fish-frying.jpg": {
+    "size": 17968,
+    "parts": [
+      {
+        "key": "model/web-070a523e0bb38ba602d7-0.jpg",
+        "size": 17968
+      }
+    ]
+  },
+  "/media/reviewed-source-chef-fried-noodle-plating.jpg": {
+    "size": 24880,
+    "parts": [
+      {
+        "key": "model/web-a5ab1375b2bbb4da7393-0.jpg",
+        "size": 24880
+      }
+    ]
+  },
+  "/media/reviewed-source-fish-fillet-knife.jpg": {
+    "size": 10955,
+    "parts": [
+      {
+        "key": "model/web-806c2d76bfcff57195b4-0.jpg",
+        "size": 10955
+      }
+    ]
+  },
+  "/media/reviewed-source-wok-noodle-ingredient-loading.jpg": {
+    "size": 60900,
+    "parts": [
+      {
+        "key": "model/web-cd0b4e292a372eae01f7-0.jpg",
+        "size": 60900
+      }
+    ]
+  },
+  "/media/reviewed-source-roast-pork-noodle-cut.jpg": {
+    "size": 29590,
+    "parts": [
+      {
+        "key": "model/web-611023f38ca5e9788290-0.jpg",
+        "size": 29590
+      }
+    ]
+  },
+  "/media/reviewed-source-milk-tea-serving.jpg": {
+    "size": 13999,
+    "parts": [
+      {
+        "key": "model/web-79c152fc1bc828f498b4-0.jpg",
+        "size": 13999
+      }
+    ]
+  },
+  "/media/reviewed-source-baker-bread-dough.jpg": {
+    "size": 29373,
+    "parts": [
+      {
+        "key": "model/web-7fbe20aa02667d265edd-0.jpg",
+        "size": 29373
+      }
+    ]
+  },
+  "/media/reviewed-source-shrimp-dish-finishing.jpg": {
+    "size": 60139,
+    "parts": [
+      {
+        "key": "model/web-deec017ea00be891f431-0.jpg",
+        "size": 60139
+      }
+    ]
+  },
+  "/media/reviewed-source-chinese-fried-rice-ingredients.jpg": {
+    "size": 26495,
+    "parts": [
+      {
+        "key": "model/web-7776e6b2b1e7f9dfc107-0.jpg",
+        "size": 26495
+      }
+    ]
+  },
+  "/media/segment-lanzhou-1-verified.jpg": {
+    "size": 24298,
+    "parts": [
+      {
+        "key": "model/web-17edacae228fab8582b0-0.jpg",
+        "size": 24298
+      }
+    ]
+  },
+  "/media/segment-lanzhou-1-verified.mp4": {
+    "size": 776301,
+    "parts": [
+      {
+        "key": "video/segment-lanzhou-1-verified.mp4",
+        "size": 776301
+      }
+    ]
+  },
+  "/media/segment-lanzhou-2-verified.jpg": {
+    "size": 21983,
+    "parts": [
+      {
+        "key": "model/web-bf35c3228e706d431a4e-0.jpg",
+        "size": 21983
+      }
+    ]
+  },
+  "/media/segment-lanzhou-2-verified.mp4": {
+    "size": 505957,
+    "parts": [
+      {
+        "key": "video/segment-lanzhou-2-verified.mp4",
+        "size": 505957
+      }
+    ]
+  },
+  "/media/segment-lanzhou-3-verified.jpg": {
+    "size": 19957,
+    "parts": [
+      {
+        "key": "model/web-49c1ee4d9da3ff4f9ae9-0.jpg",
+        "size": 19957
+      }
+    ]
+  },
+  "/media/segment-lanzhou-3-verified.mp4": {
+    "size": 732201,
+    "parts": [
+      {
+        "key": "video/segment-lanzhou-3-verified.mp4",
+        "size": 732201
+      }
+    ]
+  },
+  "/media/segment-lanzhou-4-verified.jpg": {
+    "size": 25989,
+    "parts": [
+      {
+        "key": "model/web-5d9c77d7033b41e76191-0.jpg",
+        "size": 25989
+      }
+    ]
+  },
+  "/media/segment-lanzhou-4-verified.mp4": {
+    "size": 1341705,
+    "parts": [
+      {
+        "key": "video/segment-lanzhou-4-verified.mp4",
+        "size": 1341705
+      }
+    ]
+  },
+  "/media/segment-duck-4-courtyard-verified.jpg": {
+    "size": 19228,
+    "parts": [
+      {
+        "key": "model/web-5d9e3d45d4d9825e0d7b-0.jpg",
+        "size": 19228
+      }
+    ]
+  },
+  "/media/segment-duck-4-courtyard-verified.mp4": {
+    "size": 2565700,
+    "parts": [
+      {
+        "key": "video/segment-duck-4-courtyard-verified.mp4",
+        "size": 2565700
+      }
+    ]
+  },
+  "/media/segment-xiaolong-1-verified.jpg": {
+    "size": 28555,
+    "parts": [
+      {
+        "key": "model/web-c89791821c91a293de67-0.jpg",
+        "size": 28555
+      }
+    ]
+  },
+  "/media/segment-xiaolong-1-verified.mp4": {
+    "size": 2072658,
+    "parts": [
+      {
+        "key": "video/segment-xiaolong-1-verified.mp4",
+        "size": 2072658
+      }
+    ]
+  },
+  "/media/segment-xiaolong-2-verified.jpg": {
+    "size": 24336,
+    "parts": [
+      {
+        "key": "model/web-26f734b79e8872449c11-0.jpg",
+        "size": 24336
+      }
+    ]
+  },
+  "/media/segment-xiaolong-2-verified.mp4": {
+    "size": 641013,
+    "parts": [
+      {
+        "key": "video/segment-xiaolong-2-verified.mp4",
+        "size": 641013
+      }
+    ]
+  },
+  "/media/segment-xiaolong-3-verified.jpg": {
+    "size": 25269,
+    "parts": [
+      {
+        "key": "model/web-9b7297d02ff8ef5e9c49-0.jpg",
+        "size": 25269
+      }
+    ]
+  },
+  "/media/segment-xiaolong-3-verified.mp4": {
+    "size": 729479,
+    "parts": [
+      {
+        "key": "video/segment-xiaolong-3-verified.mp4",
+        "size": 729479
+      }
+    ]
+  },
+  "/media/segment-xiaolong-4-verified.jpg": {
+    "size": 27485,
+    "parts": [
+      {
+        "key": "model/web-f1cc298123c10f688925-0.jpg",
+        "size": 27485
+      }
+    ]
+  },
+  "/media/segment-xiaolong-4-verified.mp4": {
+    "size": 1597859,
+    "parts": [
+      {
+        "key": "video/segment-xiaolong-4-verified.mp4",
+        "size": 1597859
+      }
+    ]
+  },
+  "/media/segment-knife-1-verified.jpg": {
+    "size": 22649,
+    "parts": [
+      {
+        "key": "model/web-917592e8bc0d26b6a4e4-0.jpg",
+        "size": 22649
+      }
+    ]
+  },
+  "/media/segment-knife-1-verified.mp4": {
+    "size": 720358,
+    "parts": [
+      {
+        "key": "video/segment-knife-1-verified.mp4",
+        "size": 720358
+      }
+    ]
+  },
+  "/media/segment-wok-1-verified.jpg": {
+    "size": 11458,
+    "parts": [
+      {
+        "key": "model/web-c42a584d17dacd8fc0f9-0.jpg",
+        "size": 11458
+      }
+    ]
+  },
+  "/media/segment-wok-1-verified.mp4": {
+    "size": 1373347,
+    "parts": [
+      {
+        "key": "video/segment-wok-1-verified.mp4",
+        "size": 1373347
+      }
+    ]
+  },
+  "/media/segment-wok-2-verified.jpg": {
+    "size": 36287,
+    "parts": [
+      {
+        "key": "model/web-be9f9ad2352fe389d5e8-0.jpg",
+        "size": 36287
+      }
+    ]
+  },
+  "/media/segment-wok-2-verified.mp4": {
+    "size": 521337,
+    "parts": [
+      {
+        "key": "video/segment-wok-2-verified.mp4",
+        "size": 521337
+      }
+    ]
+  },
+  "/media/segment-wok-3-verified.jpg": {
+    "size": 33112,
+    "parts": [
+      {
+        "key": "model/web-7d10bf2d04a6ea37e701-0.jpg",
+        "size": 33112
+      }
+    ]
+  },
+  "/media/segment-wok-3-verified.mp4": {
+    "size": 634051,
+    "parts": [
+      {
+        "key": "video/segment-wok-3-verified.mp4",
+        "size": 634051
+      }
+    ]
+  },
+  "/media/segment-wok-4-verified.jpg": {
+    "size": 30378,
+    "parts": [
+      {
+        "key": "model/web-1f519622f60d64000c62-0.jpg",
+        "size": 30378
+      }
+    ]
+  },
+  "/media/segment-wok-4-verified.mp4": {
+    "size": 475853,
+    "parts": [
+      {
+        "key": "video/segment-wok-4-verified.mp4",
+        "size": 475853
+      }
+    ]
+  },
+  "/media/segment-peng-1-verified.jpg": {
+    "size": 26164,
+    "parts": [
+      {
+        "key": "model/web-8ec0d3f7005936057a8d-0.jpg",
+        "size": 26164
+      }
+    ]
+  },
+  "/media/segment-peng-1-verified.mp4": {
+    "size": 622095,
+    "parts": [
+      {
+        "key": "video/segment-peng-1-verified.mp4",
+        "size": 622095
+      }
+    ]
+  },
+  "/media/segment-peng-2-verified.jpg": {
+    "size": 23402,
+    "parts": [
+      {
+        "key": "model/web-1832dd741144a24b2e8c-0.jpg",
+        "size": 23402
+      }
+    ]
+  },
+  "/media/segment-peng-2-verified.mp4": {
+    "size": 705917,
+    "parts": [
+      {
+        "key": "video/segment-peng-2-verified.mp4",
+        "size": 705917
+      }
+    ]
+  },
+  "/media/segment-peng-3-verified.jpg": {
+    "size": 23842,
+    "parts": [
+      {
+        "key": "model/web-19ff65390b2e96b454d3-0.jpg",
+        "size": 23842
+      }
+    ]
+  },
+  "/media/segment-peng-3-verified.mp4": {
+    "size": 734129,
+    "parts": [
+      {
+        "key": "video/segment-peng-3-verified.mp4",
+        "size": 734129
+      }
+    ]
+  },
+  "/media/segment-mapo-1-wanggang-verified.jpg": {
+    "size": 21098,
+    "parts": [
+      {
+        "key": "model/web-c0aebf56d42d9853519f-0.jpg",
+        "size": 21098
+      }
+    ]
+  },
+  "/media/segment-mapo-1-wanggang-verified.mp4": {
+    "size": 1467524,
+    "parts": [
+      {
+        "key": "video/segment-mapo-1-wanggang-verified.mp4",
+        "size": 1467524
+      }
+    ]
+  },
+  "/media/segment-mapo-2-verified.jpg": {
+    "size": 21335,
+    "parts": [
+      {
+        "key": "model/web-e7b1860d9eab259f3d8e-0.jpg",
+        "size": 21335
+      }
+    ]
+  },
+  "/media/segment-mapo-2-verified.mp4": {
+    "size": 2194030,
+    "parts": [
+      {
+        "key": "video/segment-mapo-2-verified.mp4",
+        "size": 2194030
+      }
+    ]
+  },
+  "/media/segment-mapo-3-verified.jpg": {
+    "size": 20591,
+    "parts": [
+      {
+        "key": "model/web-4c63426db3be70903b65-0.jpg",
+        "size": 20591
+      }
+    ]
+  },
+  "/media/segment-mapo-3-verified.mp4": {
+    "size": 1320820,
+    "parts": [
+      {
+        "key": "video/segment-mapo-3-verified.mp4",
+        "size": 1320820
+      }
+    ]
+  },
+  "/media/segment-mapo-4-verified.jpg": {
+    "size": 25442,
+    "parts": [
+      {
+        "key": "model/web-315d38284f2f379edf66-0.jpg",
+        "size": 25442
+      }
+    ]
+  },
+  "/media/segment-mapo-4-verified.mp4": {
+    "size": 2213617,
+    "parts": [
+      {
+        "key": "video/segment-mapo-4-verified.mp4",
+        "size": 2213617
+      }
+    ]
+  },
+  "/media/segment-kungpao-1-verified.jpg": {
+    "size": 18109,
+    "parts": [
+      {
+        "key": "model/web-09ca12ed9da4c043c50a-0.jpg",
+        "size": 18109
+      }
+    ]
+  },
+  "/media/segment-kungpao-1-verified.mp4": {
+    "size": 1173472,
+    "parts": [
+      {
+        "key": "video/segment-kungpao-1-verified.mp4",
+        "size": 1173472
+      }
+    ]
+  },
+  "/media/segment-dimsum-1-verified.jpg": {
+    "size": 28555,
+    "parts": [
+      {
+        "key": "model/web-c89791821c91a293de67-0.jpg",
+        "size": 28555
+      }
+    ]
+  },
+  "/media/segment-dimsum-1-verified.mp4": {
+    "size": 2057932,
+    "parts": [
+      {
+        "key": "video/segment-dimsum-1-verified.mp4",
+        "size": 2057932
+      }
+    ]
+  },
+  "/media/segment-dimsum-2-verified.jpg": {
+    "size": 25494,
+    "parts": [
+      {
+        "key": "model/web-ce0a838a63bff85a98cf-0.jpg",
+        "size": 25494
+      }
+    ]
+  },
+  "/media/segment-dimsum-2-verified.mp4": {
+    "size": 1812701,
+    "parts": [
+      {
+        "key": "video/segment-dimsum-2-verified.mp4",
+        "size": 1812701
+      }
+    ]
+  },
+  "/media/segment-dimsum-3-verified.jpg": {
+    "size": 24343,
+    "parts": [
+      {
+        "key": "model/web-19e8101d46e9f64bbae6-0.jpg",
+        "size": 24343
+      }
+    ]
+  },
+  "/media/segment-dimsum-3-verified.mp4": {
+    "size": 438118,
+    "parts": [
+      {
+        "key": "video/segment-dimsum-3-verified.mp4",
+        "size": 438118
+      }
+    ]
+  },
+  "/media/segment-fried-rice-1-verified.jpg": {
+    "size": 15671,
+    "parts": [
+      {
+        "key": "model/web-043594d878db1f681593-0.jpg",
+        "size": 15671
+      }
+    ]
+  },
+  "/media/segment-fried-rice-1-verified.mp4": {
+    "size": 452419,
+    "parts": [
+      {
+        "key": "video/segment-fried-rice-1-verified.mp4",
+        "size": 452419
+      }
+    ]
+  },
+  "/media/segment-fried-rice-2-verified.jpg": {
+    "size": 20198,
+    "parts": [
+      {
+        "key": "model/web-d2d67ff6c3f32e43b5ee-0.jpg",
+        "size": 20198
+      }
+    ]
+  },
+  "/media/segment-fried-rice-2-verified.mp4": {
+    "size": 1515769,
+    "parts": [
+      {
+        "key": "video/segment-fried-rice-2-verified.mp4",
+        "size": 1515769
+      }
+    ]
+  },
+  "/media/segment-fried-rice-3-verified.jpg": {
+    "size": 21922,
+    "parts": [
+      {
+        "key": "model/web-0a4ce26fed780f127124-0.jpg",
+        "size": 21922
+      }
+    ]
+  },
+  "/media/segment-fried-rice-3-verified.mp4": {
+    "size": 797647,
+    "parts": [
+      {
+        "key": "video/segment-fried-rice-3-verified.mp4",
+        "size": 797647
+      }
+    ]
+  },
+  "/media/segment-braised-pork-1-verified.jpg": {
+    "size": 29478,
+    "parts": [
+      {
+        "key": "model/web-edc1c24e6c95649c8675-0.jpg",
+        "size": 29478
+      }
+    ]
+  },
+  "/media/segment-braised-pork-1-verified.mp4": {
+    "size": 621979,
+    "parts": [
+      {
+        "key": "video/segment-braised-pork-1-verified.mp4",
+        "size": 621979
+      }
+    ]
+  },
+  "/media/segment-braised-pork-2-verified.jpg": {
+    "size": 19170,
+    "parts": [
+      {
+        "key": "model/web-fa2c90084c4a7251cf0b-0.jpg",
+        "size": 19170
+      }
+    ]
+  },
+  "/media/segment-braised-pork-2-verified.mp4": {
+    "size": 705116,
+    "parts": [
+      {
+        "key": "video/segment-braised-pork-2-verified.mp4",
+        "size": 705116
+      }
+    ]
+  },
+  "/media/segment-braised-pork-3-verified.jpg": {
+    "size": 19446,
+    "parts": [
+      {
+        "key": "model/web-d27f82c11c2f4ab59764-0.jpg",
+        "size": 19446
+      }
+    ]
+  },
+  "/media/segment-braised-pork-3-verified.mp4": {
+    "size": 1371538,
+    "parts": [
+      {
+        "key": "video/segment-braised-pork-3-verified.mp4",
+        "size": 1371538
+      }
+    ]
+  },
+  "/media/segment-zongzi-1-verified.jpg": {
+    "size": 17783,
+    "parts": [
+      {
+        "key": "model/web-af4518caa0972a1d19cd-0.jpg",
+        "size": 17783
+      }
+    ]
+  },
+  "/media/segment-zongzi-1-verified.mp4": {
+    "size": 415840,
+    "parts": [
+      {
+        "key": "video/segment-zongzi-1-verified.mp4",
+        "size": 415840
+      }
+    ]
+  },
+  "/media/segment-zongzi-2-verified.jpg": {
+    "size": 17814,
+    "parts": [
+      {
+        "key": "model/web-4513f56886629670a528-0.jpg",
+        "size": 17814
+      }
+    ]
+  },
+  "/media/segment-zongzi-2-verified.mp4": {
+    "size": 1027245,
+    "parts": [
+      {
+        "key": "video/segment-zongzi-2-verified.mp4",
+        "size": 1027245
+      }
+    ]
+  },
+  "/media/segment-zongzi-3-verified.jpg": {
+    "size": 19827,
+    "parts": [
+      {
+        "key": "model/web-094dafb36c5b291e7ec8-0.jpg",
+        "size": 19827
+      }
+    ]
+  },
+  "/media/segment-zongzi-3-verified.mp4": {
+    "size": 949109,
+    "parts": [
+      {
+        "key": "video/segment-zongzi-3-verified.mp4",
+        "size": 949109
+      }
+    ]
+  },
+  "/media/segment-mooncake-1-verified.jpg": {
+    "size": 27690,
+    "parts": [
+      {
+        "key": "model/web-f4c2e5cacb564a225f4b-0.jpg",
+        "size": 27690
+      }
+    ]
+  },
+  "/media/segment-mooncake-1-verified.mp4": {
+    "size": 2515053,
+    "parts": [
+      {
+        "key": "video/segment-mooncake-1-verified.mp4",
+        "size": 2515053
+      }
+    ]
+  },
+  "/media/segment-mooncake-2-verified.jpg": {
+    "size": 36082,
+    "parts": [
+      {
+        "key": "model/web-2c11667f9c553b89c90f-0.jpg",
+        "size": 36082
+      }
+    ]
+  },
+  "/media/segment-mooncake-2-verified.mp4": {
+    "size": 1215758,
+    "parts": [
+      {
+        "key": "video/segment-mooncake-2-verified.mp4",
+        "size": 1215758
+      }
+    ]
+  },
+  "/media/segment-mooncake-3-verified.jpg": {
+    "size": 25748,
+    "parts": [
+      {
+        "key": "model/web-2e741ac5fb38a15d4e5a-0.jpg",
+        "size": 25748
+      }
+    ]
+  },
+  "/media/segment-mooncake-3-verified.mp4": {
+    "size": 1330944,
+    "parts": [
+      {
+        "key": "video/segment-mooncake-3-verified.mp4",
+        "size": 1330944
+      }
+    ]
+  },
+  "/media/segment-tangyuan-1-verified.jpg": {
+    "size": 21467,
+    "parts": [
+      {
+        "key": "model/web-a6e19d7d499cfaa55550-0.jpg",
+        "size": 21467
+      }
+    ]
+  },
+  "/media/segment-tangyuan-1-verified.mp4": {
+    "size": 611202,
+    "parts": [
+      {
+        "key": "video/segment-tangyuan-1-verified.mp4",
+        "size": 611202
+      }
+    ]
+  },
+  "/media/segment-tangyuan-2-verified.jpg": {
+    "size": 19428,
+    "parts": [
+      {
+        "key": "model/web-be6f2426915e179532cd-0.jpg",
+        "size": 19428
+      }
+    ]
+  },
+  "/media/segment-tangyuan-2-verified.mp4": {
+    "size": 838209,
+    "parts": [
+      {
+        "key": "video/segment-tangyuan-2-verified.mp4",
+        "size": 838209
+      }
+    ]
+  },
+  "/media/segment-tangyuan-3-verified.jpg": {
+    "size": 14930,
+    "parts": [
+      {
+        "key": "model/web-9445a31691b2375204bb-0.jpg",
+        "size": 14930
+      }
+    ]
+  },
+  "/media/segment-tangyuan-3-verified.mp4": {
+    "size": 927233,
+    "parts": [
+      {
+        "key": "video/segment-tangyuan-3-verified.mp4",
+        "size": 927233
+      }
+    ]
+  },
+  "/media/segment-wonton-1-verified.jpg": {
+    "size": 16923,
+    "parts": [
+      {
+        "key": "model/web-a8d0a857ccc6bed9f5f8-0.jpg",
+        "size": 16923
+      }
+    ]
+  },
+  "/media/segment-wonton-1-verified.mp4": {
+    "size": 661298,
+    "parts": [
+      {
+        "key": "video/segment-wonton-1-verified.mp4",
+        "size": 661298
+      }
+    ]
+  },
+  "/media/segment-wonton-2-verified.jpg": {
+    "size": 13752,
+    "parts": [
+      {
+        "key": "model/web-bd63680f073b22f48c0d-0.jpg",
+        "size": 13752
+      }
+    ]
+  },
+  "/media/segment-wonton-2-verified.mp4": {
+    "size": 1317764,
+    "parts": [
+      {
+        "key": "video/segment-wonton-2-verified.mp4",
+        "size": 1317764
+      }
+    ]
+  },
+  "/media/segment-wonton-3-verified.jpg": {
+    "size": 20511,
+    "parts": [
+      {
+        "key": "model/web-c1008c114709ce99d6b4-0.jpg",
+        "size": 20511
+      }
+    ]
+  },
+  "/media/segment-wonton-3-verified.mp4": {
+    "size": 3273622,
+    "parts": [
+      {
+        "key": "video/segment-wonton-3-verified.mp4",
+        "size": 3273622
+      }
+    ]
+  },
+  "/media/segment-buns-1-verified.jpg": {
+    "size": 21239,
+    "parts": [
+      {
+        "key": "model/web-d7070d0df1a0bbaa1fc8-0.jpg",
+        "size": 21239
+      }
+    ]
+  },
+  "/media/segment-buns-1-verified.mp4": {
+    "size": 1282722,
+    "parts": [
+      {
+        "key": "video/segment-buns-1-verified.mp4",
+        "size": 1282722
+      }
+    ]
+  },
+  "/media/segment-buns-2-verified.jpg": {
+    "size": 24955,
+    "parts": [
+      {
+        "key": "model/web-b9096f56e580b7c65978-0.jpg",
+        "size": 24955
+      }
+    ]
+  },
+  "/media/segment-buns-2-verified.mp4": {
+    "size": 818428,
+    "parts": [
+      {
+        "key": "video/segment-buns-2-verified.mp4",
+        "size": 818428
+      }
+    ]
+  },
+  "/media/segment-buns-3-verified.jpg": {
+    "size": 15747,
+    "parts": [
+      {
+        "key": "model/web-49ca5ae9a701dfdc32f6-0.jpg",
+        "size": 15747
+      }
+    ]
+  },
+  "/media/segment-buns-3-verified.mp4": {
+    "size": 335182,
+    "parts": [
+      {
+        "key": "video/segment-buns-3-verified.mp4",
+        "size": 335182
+      }
+    ]
+  },
+  "/media/segment-dumpling-1-verified.jpg": {
+    "size": 16920,
+    "parts": [
+      {
+        "key": "model/web-236a94582507dc982643-0.jpg",
+        "size": 16920
+      }
+    ]
+  },
+  "/media/segment-dumpling-1-verified.mp4": {
+    "size": 2803044,
+    "parts": [
+      {
+        "key": "video/segment-dumpling-1-verified.mp4",
+        "size": 2803044
+      }
+    ]
+  },
+  "/media/segment-dumpling-2-verified.jpg": {
+    "size": 23201,
+    "parts": [
+      {
+        "key": "model/web-ca2176bd442edd63c31f-0.jpg",
+        "size": 23201
+      }
+    ]
+  },
+  "/media/segment-dumpling-2-verified.mp4": {
+    "size": 1538023,
+    "parts": [
+      {
+        "key": "video/segment-dumpling-2-verified.mp4",
+        "size": 1538023
+      }
+    ]
+  },
+  "/media/segment-dumpling-3-verified.jpg": {
+    "size": 16154,
+    "parts": [
+      {
+        "key": "model/web-05325ea12f5e3f1f4ced-0.jpg",
+        "size": 16154
+      }
+    ]
+  },
+  "/media/segment-dumpling-3-verified.mp4": {
+    "size": 1427369,
+    "parts": [
+      {
+        "key": "video/segment-dumpling-3-verified.mp4",
+        "size": 1427369
+      }
+    ]
+  },
+  "/media/segment-hotpot-1-verified.jpg": {
+    "size": 28032,
+    "parts": [
+      {
+        "key": "model/web-574a021821b3ae6f7ebe-0.jpg",
+        "size": 28032
+      }
+    ]
+  },
+  "/media/segment-hotpot-1-verified.mp4": {
+    "size": 1405555,
+    "parts": [
+      {
+        "key": "video/segment-hotpot-1-verified.mp4",
+        "size": 1405555
+      }
+    ]
+  },
+  "/media/segment-hotpot-2-verified.jpg": {
+    "size": 10972,
+    "parts": [
+      {
+        "key": "model/web-621123e1e22061c578d8-0.jpg",
+        "size": 10972
+      }
+    ]
+  },
+  "/media/segment-hotpot-2-verified.mp4": {
+    "size": 815548,
+    "parts": [
+      {
+        "key": "video/segment-hotpot-2-verified.mp4",
+        "size": 815548
+      }
+    ]
+  },
+  "/media/segment-hotpot-3-verified.jpg": {
+    "size": 27141,
+    "parts": [
+      {
+        "key": "model/web-9c36171c68fd5be6e92c-0.jpg",
+        "size": 27141
+      }
+    ]
+  },
+  "/media/segment-hotpot-3-verified.mp4": {
+    "size": 647097,
+    "parts": [
+      {
+        "key": "video/segment-hotpot-3-verified.mp4",
+        "size": 647097
+      }
+    ]
+  },
+  "/media/segment-springroll-1-verified.jpg": {
+    "size": 29349,
+    "parts": [
+      {
+        "key": "model/web-ab31149d5bd7dbff5a0d-0.jpg",
+        "size": 29349
+      }
+    ]
+  },
+  "/media/segment-springroll-1-verified.mp4": {
+    "size": 1582975,
+    "parts": [
+      {
+        "key": "video/segment-springroll-1-verified.mp4",
+        "size": 1582975
+      }
+    ]
+  },
+  "/media/segment-springroll-2-verified.jpg": {
+    "size": 28952,
+    "parts": [
+      {
+        "key": "model/web-a3fec5b0ffede0066c00-0.jpg",
+        "size": 28952
+      }
+    ]
+  },
+  "/media/segment-springroll-2-verified.mp4": {
+    "size": 1974100,
+    "parts": [
+      {
+        "key": "video/segment-springroll-2-verified.mp4",
+        "size": 1974100
+      }
+    ]
+  },
+  "/media/segment-springroll-3-verified.jpg": {
+    "size": 27027,
+    "parts": [
+      {
+        "key": "model/web-9e5c1cb22f7cf32ca57e-0.jpg",
+        "size": 27027
+      }
+    ]
+  },
+  "/media/segment-springroll-3-verified.mp4": {
+    "size": 765821,
+    "parts": [
+      {
+        "key": "video/segment-springroll-3-verified.mp4",
+        "size": 765821
+      }
+    ]
+  },
+  "/media/segment-tanghulu-1-verified.jpg": {
+    "size": 27658,
+    "parts": [
+      {
+        "key": "model/web-2801a5ea87ae72c77759-0.jpg",
+        "size": 27658
+      }
+    ]
+  },
+  "/media/segment-tanghulu-1-verified.mp4": {
+    "size": 429011,
+    "parts": [
+      {
+        "key": "video/segment-tanghulu-1-verified.mp4",
+        "size": 429011
+      }
+    ]
+  },
+  "/media/segment-tanghulu-2-verified.jpg": {
+    "size": 30813,
+    "parts": [
+      {
+        "key": "model/web-55c74248f628bece600a-0.jpg",
+        "size": 30813
+      }
+    ]
+  },
+  "/media/segment-tanghulu-2-verified.mp4": {
+    "size": 356057,
+    "parts": [
+      {
+        "key": "video/segment-tanghulu-2-verified.mp4",
+        "size": 356057
+      }
+    ]
+  },
+  "/media/segment-tanghulu-3-verified.jpg": {
+    "size": 28149,
+    "parts": [
+      {
+        "key": "model/web-48862b1cb724b3937d2e-0.jpg",
+        "size": 28149
+      }
+    ]
+  },
+  "/media/segment-tanghulu-3-verified.mp4": {
+    "size": 1291617,
+    "parts": [
+      {
+        "key": "video/segment-tanghulu-3-verified.mp4",
+        "size": 1291617
+      }
+    ]
+  },
+  "/media/segment-shumai-1-verified.jpg": {
+    "size": 22690,
+    "parts": [
+      {
+        "key": "model/web-560d8e7a8760d6615849-0.jpg",
+        "size": 22690
+      }
+    ]
+  },
+  "/media/segment-shumai-1-verified.mp4": {
+    "size": 1244459,
+    "parts": [
+      {
+        "key": "video/segment-shumai-1-verified.mp4",
+        "size": 1244459
+      }
+    ]
+  },
+  "/media/segment-shumai-2-verified.jpg": {
+    "size": 21956,
+    "parts": [
+      {
+        "key": "model/web-a6b77e3f282c9a476dad-0.jpg",
+        "size": 21956
+      }
+    ]
+  },
+  "/media/segment-shumai-2-verified.mp4": {
+    "size": 2470009,
+    "parts": [
+      {
+        "key": "video/segment-shumai-2-verified.mp4",
+        "size": 2470009
+      }
+    ]
+  },
+  "/media/segment-shumai-3-verified.jpg": {
+    "size": 28623,
+    "parts": [
+      {
+        "key": "model/web-ff2cd80720f7df0c4b62-0.jpg",
+        "size": 28623
+      }
+    ]
+  },
+  "/media/segment-shumai-3-verified.mp4": {
+    "size": 1413872,
+    "parts": [
+      {
+        "key": "video/segment-shumai-3-verified.mp4",
+        "size": 1413872
+      }
+    ]
+  },
+  "/media/segment-wok-prawn-1-verified.jpg": {
+    "size": 18491,
+    "parts": [
+      {
+        "key": "model/web-94c3bc853ad73a50edfe-0.jpg",
+        "size": 18491
+      }
+    ]
+  },
+  "/media/segment-wok-prawn-1-verified.mp4": {
+    "size": 1050661,
+    "parts": [
+      {
+        "key": "video/segment-wok-prawn-1-verified.mp4",
+        "size": 1050661
+      }
+    ]
+  },
+  "/media/segment-wok-prawn-2-verified.jpg": {
+    "size": 43143,
+    "parts": [
+      {
+        "key": "model/web-d391b3f07ef05f39e552-0.jpg",
+        "size": 43143
+      }
+    ]
+  },
+  "/media/segment-wok-prawn-2-verified.mp4": {
+    "size": 3485203,
+    "parts": [
+      {
+        "key": "video/segment-wok-prawn-2-verified.mp4",
+        "size": 3485203
+      }
+    ]
+  },
+  "/media/segment-wok-prawn-3-verified.jpg": {
+    "size": 56925,
+    "parts": [
+      {
+        "key": "model/web-e8393227818cc6bfa39f-0.jpg",
+        "size": 56925
+      }
+    ]
+  },
+  "/media/segment-wok-prawn-3-verified.mp4": {
+    "size": 475285,
+    "parts": [
+      {
+        "key": "video/segment-wok-prawn-3-verified.mp4",
+        "size": 475285
+      }
+    ]
+  },
+  "/media/segment-cucumber-1-verified.jpg": {
+    "size": 14124,
+    "parts": [
+      {
+        "key": "model/web-f756558306bc9a79d176-0.jpg",
+        "size": 14124
+      }
+    ]
+  },
+  "/media/segment-cucumber-1-verified.mp4": {
+    "size": 248698,
+    "parts": [
+      {
+        "key": "video/segment-cucumber-1-verified.mp4",
+        "size": 248698
+      }
+    ]
+  },
+  "/media/segment-cucumber-2-verified.jpg": {
+    "size": 20300,
+    "parts": [
+      {
+        "key": "model/web-11a7aa18c6162d6c2f7a-0.jpg",
+        "size": 20300
+      }
+    ]
+  },
+  "/media/segment-cucumber-2-verified.mp4": {
+    "size": 973346,
+    "parts": [
+      {
+        "key": "video/segment-cucumber-2-verified.mp4",
+        "size": 973346
+      }
+    ]
+  },
+  "/media/segment-cucumber-3-verified.jpg": {
+    "size": 18491,
+    "parts": [
+      {
+        "key": "model/web-d4c39f80412b75ce8abf-0.jpg",
+        "size": 18491
+      }
+    ]
+  },
+  "/media/segment-cucumber-3-verified.mp4": {
+    "size": 528978,
+    "parts": [
+      {
+        "key": "video/segment-cucumber-3-verified.mp4",
+        "size": 528978
+      }
+    ]
+  },
+  "/media/segment-spicy-noodle-1-verified.jpg": {
+    "size": 11656,
+    "parts": [
+      {
+        "key": "model/web-0c5df88b8710771bee22-0.jpg",
+        "size": 11656
+      }
+    ]
+  },
+  "/media/segment-spicy-noodle-1-verified.mp4": {
+    "size": 549539,
+    "parts": [
+      {
+        "key": "video/segment-spicy-noodle-1-verified.mp4",
+        "size": 549539
+      }
+    ]
+  },
+  "/media/segment-spicy-noodle-2-verified.jpg": {
+    "size": 22916,
+    "parts": [
+      {
+        "key": "model/web-d90413f1c5085cace758-0.jpg",
+        "size": 22916
+      }
+    ]
+  },
+  "/media/segment-spicy-noodle-2-verified.mp4": {
+    "size": 1466795,
+    "parts": [
+      {
+        "key": "video/segment-spicy-noodle-2-verified.mp4",
+        "size": 1466795
+      }
+    ]
+  },
+  "/media/segment-braised-tofu-1-verified.jpg": {
+    "size": 35498,
+    "parts": [
+      {
+        "key": "model/web-0c2c3c29050026e614d8-0.jpg",
+        "size": 35498
+      }
+    ]
+  },
+  "/media/segment-braised-tofu-1-verified.mp4": {
+    "size": 1303831,
+    "parts": [
+      {
+        "key": "video/segment-braised-tofu-1-verified.mp4",
+        "size": 1303831
+      }
+    ]
+  },
+  "/media/segment-char-siu-noodle-1-verified.jpg": {
+    "size": 26670,
+    "parts": [
+      {
+        "key": "model/web-5b5df52227337d593f92-0.jpg",
+        "size": 26670
+      }
+    ]
+  },
+  "/media/segment-char-siu-noodle-1-verified.mp4": {
+    "size": 361119,
+    "parts": [
+      {
+        "key": "video/segment-char-siu-noodle-1-verified.mp4",
+        "size": 361119
+      }
+    ]
+  },
+  "/media/segment-char-siu-noodle-2-verified.jpg": {
+    "size": 14557,
+    "parts": [
+      {
+        "key": "model/web-458f5341fc8f9da085ff-0.jpg",
+        "size": 14557
+      }
+    ]
+  },
+  "/media/segment-char-siu-noodle-2-verified.mp4": {
+    "size": 1365717,
+    "parts": [
+      {
+        "key": "video/segment-char-siu-noodle-2-verified.mp4",
+        "size": 1365717
+      }
+    ]
+  },
+  "/media/segment-stir-noodle-1-verified.jpg": {
+    "size": 54956,
+    "parts": [
+      {
+        "key": "model/web-aa18209bf2adc229dc11-0.jpg",
+        "size": 54956
+      }
+    ]
+  },
+  "/media/segment-stir-noodle-1-verified.mp4": {
+    "size": 2606798,
+    "parts": [
+      {
+        "key": "video/segment-stir-noodle-1-verified.mp4",
+        "size": 2606798
+      }
+    ]
+  },
+  "/media/segment-stir-noodle-2-verified.jpg": {
+    "size": 28661,
+    "parts": [
+      {
+        "key": "model/web-55bb6a2bf549b5a023cd-0.jpg",
+        "size": 28661
+      }
+    ]
+  },
+  "/media/segment-stir-noodle-2-verified.mp4": {
+    "size": 1886424,
+    "parts": [
+      {
+        "key": "video/segment-stir-noodle-2-verified.mp4",
+        "size": 1886424
+      }
+    ]
+  },
+  "/media/segment-stir-noodle-3-verified.jpg": {
+    "size": 21797,
+    "parts": [
+      {
+        "key": "model/web-1ab1ac752566bbe89a64-0.jpg",
+        "size": 21797
+      }
+    ]
+  },
+  "/media/segment-stir-noodle-3-verified.mp4": {
+    "size": 1070236,
+    "parts": [
+      {
+        "key": "video/segment-stir-noodle-3-verified.mp4",
+        "size": 1070236
+      }
+    ]
+  },
+  "/media/segment-roujiamo-1-verified.jpg": {
+    "size": 24244,
+    "parts": [
+      {
+        "key": "model/web-05f4e1224dfa1cd2b72e-0.jpg",
+        "size": 24244
+      }
+    ]
+  },
+  "/media/segment-roujiamo-1-verified.mp4": {
+    "size": 618143,
+    "parts": [
+      {
+        "key": "video/segment-roujiamo-1-verified.mp4",
+        "size": 618143
+      }
+    ]
+  },
+  "/media/segment-roujiamo-2-verified.jpg": {
+    "size": 21177,
+    "parts": [
+      {
+        "key": "model/web-e209232f92e245d8e3dd-0.jpg",
+        "size": 21177
+      }
+    ]
+  },
+  "/media/segment-roujiamo-2-verified.mp4": {
+    "size": 832112,
+    "parts": [
+      {
+        "key": "video/segment-roujiamo-2-verified.mp4",
+        "size": 832112
+      }
+    ]
+  },
+  "/media/segment-roujiamo-3-verified.jpg": {
+    "size": 19342,
+    "parts": [
+      {
+        "key": "model/web-bd36d50ac40f91ae40ad-0.jpg",
+        "size": 19342
+      }
+    ]
+  },
+  "/media/segment-roujiamo-3-verified.mp4": {
+    "size": 478694,
+    "parts": [
+      {
+        "key": "video/segment-roujiamo-3-verified.mp4",
+        "size": 478694
+      }
+    ]
+  },
+  "/media/segment-luosifen-1-verified.jpg": {
+    "size": 38355,
+    "parts": [
+      {
+        "key": "model/web-1bd75409b2a54dd48125-0.jpg",
+        "size": 38355
+      }
+    ]
+  },
+  "/media/segment-luosifen-1-verified.mp4": {
+    "size": 1206657,
+    "parts": [
+      {
+        "key": "video/segment-luosifen-1-verified.mp4",
+        "size": 1206657
+      }
+    ]
+  },
+  "/media/segment-jianbing-1-verified.jpg": {
+    "size": 31927,
+    "parts": [
+      {
+        "key": "model/web-9afaf581dbea6f76cad4-0.jpg",
+        "size": 31927
+      }
+    ]
+  },
+  "/media/segment-jianbing-1-verified.mp4": {
+    "size": 1003378,
+    "parts": [
+      {
+        "key": "video/segment-jianbing-1-verified.mp4",
+        "size": 1003378
+      }
+    ]
+  },
+  "/media/segment-jianbing-2-verified.jpg": {
+    "size": 30788,
+    "parts": [
+      {
+        "key": "model/web-74067a0fee89d6540dec-0.jpg",
+        "size": 30788
+      }
+    ]
+  },
+  "/media/segment-jianbing-2-verified.mp4": {
+    "size": 2746611,
+    "parts": [
+      {
+        "key": "video/segment-jianbing-2-verified.mp4",
+        "size": 2746611
+      }
+    ]
+  },
+  "/media/segment-jianbing-3-verified.jpg": {
+    "size": 28287,
+    "parts": [
+      {
+        "key": "model/web-b749a3e50a7eb2d13f47-0.jpg",
+        "size": 28287
+      }
+    ]
+  },
+  "/media/segment-jianbing-3-verified.mp4": {
+    "size": 2842817,
+    "parts": [
+      {
+        "key": "video/segment-jianbing-3-verified.mp4",
+        "size": 2842817
+      }
+    ]
+  },
+  "/media/segment-huimian-1-verified.jpg": {
+    "size": 21373,
+    "parts": [
+      {
+        "key": "model/web-2cc69429765196c83ea9-0.jpg",
+        "size": 21373
+      }
+    ]
+  },
+  "/media/segment-huimian-1-verified.mp4": {
+    "size": 906268,
+    "parts": [
+      {
+        "key": "video/segment-huimian-1-verified.mp4",
+        "size": 906268
+      }
+    ]
+  },
+  "/media/segment-reganmian-1-verified.jpg": {
+    "size": 19457,
+    "parts": [
+      {
+        "key": "model/web-8f940036bc844e5c9ae9-0.jpg",
+        "size": 19457
+      }
+    ]
+  },
+  "/media/segment-reganmian-1-verified.mp4": {
+    "size": 968546,
+    "parts": [
+      {
+        "key": "video/segment-reganmian-1-verified.mp4",
+        "size": 968546
+      }
+    ]
+  },
+  "/media/segment-reganmian-2-verified.jpg": {
+    "size": 28250,
+    "parts": [
+      {
+        "key": "model/web-c0dfe5611d6d09c3ee8b-0.jpg",
+        "size": 28250
+      }
+    ]
+  },
+  "/media/segment-reganmian-2-verified.mp4": {
+    "size": 1139093,
+    "parts": [
+      {
+        "key": "video/segment-reganmian-2-verified.mp4",
+        "size": 1139093
+      }
+    ]
+  },
+  "/media/segment-milk-tea-2-verified.jpg": {
+    "size": 19055,
+    "parts": [
+      {
+        "key": "model/web-9ba6fc096cfad6ac0d0d-0.jpg",
+        "size": 19055
+      }
+    ]
+  },
+  "/media/segment-milk-tea-2-verified.mp4": {
+    "size": 263166,
+    "parts": [
+      {
+        "key": "video/segment-milk-tea-2-verified.mp4",
+        "size": 263166
+      }
+    ]
+  },
+  "/media/segment-milk-tea-3-verified.jpg": {
+    "size": 16255,
+    "parts": [
+      {
+        "key": "model/web-aa004af2d1e9f19ac5b6-0.jpg",
+        "size": 16255
+      }
+    ]
+  },
+  "/media/segment-milk-tea-3-verified.mp4": {
+    "size": 564282,
+    "parts": [
+      {
+        "key": "video/segment-milk-tea-3-verified.mp4",
+        "size": 564282
+      }
+    ]
+  },
+  "/media/segment-sweet-carp-2-verified.jpg": {
+    "size": 16515,
+    "parts": [
+      {
+        "key": "model/web-2afbad15bbda663e00ca-0.jpg",
+        "size": 16515
+      }
+    ]
+  },
+  "/media/segment-sweet-carp-2-verified.mp4": {
+    "size": 796584,
+    "parts": [
+      {
+        "key": "video/segment-sweet-carp-2-verified.mp4",
+        "size": 796584
+      }
+    ]
+  },
+  "/media/segment-tsampa-2-verified.jpg": {
+    "size": 16688,
+    "parts": [
+      {
+        "key": "model/web-e560ea690090aa7e54aa-0.jpg",
+        "size": 16688
+      }
+    ]
+  },
+  "/media/segment-tsampa-2-verified.mp4": {
+    "size": 771109,
+    "parts": [
+      {
+        "key": "video/segment-tsampa-2-verified.mp4",
+        "size": 771109
+      }
+    ]
+  },
+  "/media/segment-tsampa-3-verified.jpg": {
+    "size": 22185,
+    "parts": [
+      {
+        "key": "model/web-92dec73f32730f32ff6d-0.jpg",
+        "size": 22185
+      }
+    ]
+  },
+  "/media/segment-tsampa-3-verified.mp4": {
+    "size": 834064,
+    "parts": [
+      {
+        "key": "video/segment-tsampa-3-verified.mp4",
+        "size": 834064
+      }
+    ]
+  },
+  "/media/segment-qinghai-1-verified.jpg": {
+    "size": 22047,
+    "parts": [
+      {
+        "key": "model/web-1e5d4e17b6b68f07a4b5-0.jpg",
+        "size": 22047
+      }
+    ]
+  },
+  "/media/segment-qinghai-1-verified.mp4": {
+    "size": 682597,
+    "parts": [
+      {
+        "key": "video/segment-qinghai-1-verified.mp4",
+        "size": 682597
+      }
+    ]
+  },
+  "/media/segment-nang-1-verified.jpg": {
+    "size": 15452,
+    "parts": [
+      {
+        "key": "model/web-891617baf586adfacc6e-0.jpg",
+        "size": 15452
+      }
+    ]
+  },
+  "/media/segment-nang-1-verified.mp4": {
+    "size": 746920,
+    "parts": [
+      {
+        "key": "video/segment-nang-1-verified.mp4",
+        "size": 746920
+      }
+    ]
+  },
+  "/media/segment-nang-2-verified.jpg": {
+    "size": 17866,
+    "parts": [
+      {
+        "key": "model/web-c3bd32c3bad5dea00ca2-0.jpg",
+        "size": 17866
+      }
+    ]
+  },
+  "/media/segment-nang-2-verified.mp4": {
+    "size": 855336,
+    "parts": [
+      {
+        "key": "video/segment-nang-2-verified.mp4",
+        "size": 855336
+      }
+    ]
+  },
+  "/media/segment-nang-3-verified.jpg": {
+    "size": 29839,
+    "parts": [
+      {
+        "key": "model/web-8e09bf7d57c2d64a2010-0.jpg",
+        "size": 29839
+      }
+    ]
+  },
+  "/media/segment-nang-3-verified.mp4": {
+    "size": 2310447,
+    "parts": [
+      {
+        "key": "video/segment-nang-3-verified.mp4",
+        "size": 2310447
+      }
+    ]
+  },
+  "/media/segment-pineapple-bun-1-verified.jpg": {
+    "size": 22178,
+    "parts": [
+      {
+        "key": "model/web-28181fa34c534af21e9f-0.jpg",
+        "size": 22178
+      }
+    ]
+  },
+  "/media/segment-pineapple-bun-1-verified.mp4": {
+    "size": 3014121,
+    "parts": [
+      {
+        "key": "video/segment-pineapple-bun-1-verified.mp4",
+        "size": 3014121
+      }
+    ]
+  },
+  "/media/segment-egg-tart-1-verified.jpg": {
+    "size": 18638,
+    "parts": [
+      {
+        "key": "model/web-613da2ecf27226f64ad9-0.jpg",
+        "size": 18638
+      }
+    ]
+  },
+  "/media/segment-egg-tart-1-verified.mp4": {
+    "size": 531767,
+    "parts": [
+      {
+        "key": "video/segment-egg-tart-1-verified.mp4",
+        "size": 531767
+      }
+    ]
+  },
+  "/media/segment-egg-tart-2-lusa-verified.jpg": {
+    "size": 15630,
+    "parts": [
+      {
+        "key": "model/web-7efa9e84252c2e7ba60c-0.jpg",
+        "size": 15630
+      }
+    ]
+  },
+  "/media/segment-egg-tart-2-lusa-verified.mp4": {
+    "size": 823047,
+    "parts": [
+      {
+        "key": "video/segment-egg-tart-2-lusa-verified.mp4",
+        "size": 823047
+      }
+    ]
+  },
+  "/media/segment-egg-tart-3-verified.jpg": {
+    "size": 11365,
+    "parts": [
+      {
+        "key": "model/web-0faf9216f4c0d732cd9c-0.jpg",
+        "size": 11365
+      }
+    ]
+  },
+  "/media/segment-egg-tart-3-verified.mp4": {
+    "size": 563912,
+    "parts": [
+      {
+        "key": "video/segment-egg-tart-3-verified.mp4",
+        "size": 563912
+      }
+    ]
+  },
+  "/media/segment-oyster-1-verified.jpg": {
+    "size": 17635,
+    "parts": [
+      {
+        "key": "model/web-d622e893ee25a5494fb6-0.jpg",
+        "size": 17635
+      }
+    ]
+  },
+  "/media/segment-oyster-1-verified.mp4": {
+    "size": 361791,
+    "parts": [
+      {
+        "key": "video/segment-oyster-1-verified.mp4",
+        "size": 361791
+      }
+    ]
+  },
+  "/media/segment-oyster-2-verified.jpg": {
+    "size": 25450,
+    "parts": [
+      {
+        "key": "model/web-b6ac3974d92e68404898-0.jpg",
+        "size": 25450
+      }
+    ]
+  },
+  "/media/segment-oyster-2-verified.mp4": {
+    "size": 840731,
+    "parts": [
+      {
+        "key": "video/segment-oyster-2-verified.mp4",
+        "size": 840731
+      }
+    ]
+  },
+  "/media/segment-oyster-3-verified.jpg": {
+    "size": 25090,
+    "parts": [
+      {
+        "key": "model/web-7cbeb2dc1bd12703d460-0.jpg",
+        "size": 25090
+      }
+    ]
+  },
+  "/media/segment-oyster-3-verified.mp4": {
+    "size": 744675,
+    "parts": [
+      {
+        "key": "video/segment-oyster-3-verified.mp4",
+        "size": 744675
+      }
+    ]
+  },
+  "/media/segment-dandan-2-verified.jpg": {
+    "size": 13815,
+    "parts": [
+      {
+        "key": "model/web-493211697ddd30531bae-0.jpg",
+        "size": 13815
+      }
+    ]
+  },
+  "/media/segment-dandan-2-verified.mp4": {
+    "size": 1374857,
+    "parts": [
+      {
+        "key": "video/segment-dandan-2-verified.mp4",
+        "size": 1374857
+      }
+    ]
+  },
+  "/media/segment-changfen-1-verified.jpg": {
+    "size": 17926,
+    "parts": [
+      {
+        "key": "model/web-9aaff387452c7161d9ab-0.jpg",
+        "size": 17926
+      }
+    ]
+  },
+  "/media/segment-changfen-1-verified.mp4": {
+    "size": 1041973,
+    "parts": [
+      {
+        "key": "video/segment-changfen-1-verified.mp4",
+        "size": 1041973
+      }
+    ]
+  },
+  "/media/segment-changfen-2-verified.jpg": {
+    "size": 14399,
+    "parts": [
+      {
+        "key": "model/web-d508fe2a0f4ccb8a331c-0.jpg",
+        "size": 14399
+      }
+    ]
+  },
+  "/media/segment-changfen-2-verified.mp4": {
+    "size": 1569180,
+    "parts": [
+      {
+        "key": "video/segment-changfen-2-verified.mp4",
+        "size": 1569180
+      }
+    ]
+  },
+  "/media/segment-changfen-3-verified.jpg": {
+    "size": 16745,
+    "parts": [
+      {
+        "key": "model/web-8103b9e95908294dede1-0.jpg",
+        "size": 16745
+      }
+    ]
+  },
+  "/media/segment-changfen-3-verified.mp4": {
+    "size": 1069960,
+    "parts": [
+      {
+        "key": "video/segment-changfen-3-verified.mp4",
+        "size": 1069960
+      }
+    ]
+  },
+  "/media/segment-shengjian-1-verified.jpg": {
+    "size": 17234,
+    "parts": [
+      {
+        "key": "model/web-1fdd10726d73456c0bae-0.jpg",
+        "size": 17234
+      }
+    ]
+  },
+  "/media/segment-shengjian-1-verified.mp4": {
+    "size": 2125962,
+    "parts": [
+      {
+        "key": "video/segment-shengjian-1-verified.mp4",
+        "size": 2125962
+      }
+    ]
+  },
+  "/media/segment-shengjian-2-verified.jpg": {
+    "size": 24955,
+    "parts": [
+      {
+        "key": "model/web-b9096f56e580b7c65978-0.jpg",
+        "size": 24955
+      }
+    ]
+  },
+  "/media/segment-shengjian-2-verified.mp4": {
+    "size": 809257,
+    "parts": [
+      {
+        "key": "video/segment-shengjian-2-verified.mp4",
+        "size": 809257
+      }
+    ]
+  },
+  "/media/segment-zhajiang-1-verified.jpg": {
+    "size": 13887,
+    "parts": [
+      {
+        "key": "model/web-8af1ba95496c5b93527e-0.jpg",
+        "size": 13887
+      }
+    ]
+  },
+  "/media/segment-zhajiang-1-verified.mp4": {
+    "size": 239265,
+    "parts": [
+      {
+        "key": "video/segment-zhajiang-1-verified.mp4",
+        "size": 239265
+      }
+    ]
+  },
+  "/media/segment-zhajiang-3-verified.jpg": {
+    "size": 19497,
+    "parts": [
+      {
+        "key": "model/web-10484efe9ace7ab1918b-0.jpg",
+        "size": 19497
+      }
+    ]
+  },
+  "/media/segment-zhajiang-3-verified.mp4": {
+    "size": 1129260,
+    "parts": [
+      {
+        "key": "video/segment-zhajiang-3-verified.mp4",
+        "size": 1129260
+      }
+    ]
+  },
+  "/media/fold-narrated-new-voice.mp4": {
+    "size": 9248741,
+    "parts": [
+      {
+        "key": "model/web-d9a4e5cf829ede7f55f4-0.mp4",
+        "size": 3200000
+      },
+      {
+        "key": "model/web-d9a4e5cf829ede7f55f4-1.mp4",
+        "size": 3200000
+      },
+      {
+        "key": "model/web-d9a4e5cf829ede7f55f4-2.mp4",
+        "size": 2848741
+      }
+    ]
+  },
+  "/media/wok-commons.mp4": {
+    "size": 5247127,
+    "parts": [
+      {
+        "key": "model/web-2cf347195c5a01c7d03d-0.mp4",
+        "size": 3200000
+      },
+      {
+        "key": "model/web-2cf347195c5a01c7d03d-1.mp4",
+        "size": 2047127
+      }
+    ]
+  },
+  "/media/assistant-mascot.png": {
+    "size": 895817,
+    "parts": [
+      {
+        "key": "model/web-4fc9178c4ddb97010987-0.png",
+        "size": 895817
+      }
+    ]
+  },
+  "/workshop3d/festival-00.glb": {
+    "size": 735884,
+    "parts": [
+      {
+        "key": "model/festival-00.glb",
+        "size": 735884
+      }
+    ]
+  },
+  "/workshop3d/festival-00.jpg": {
+    "size": 95154,
+    "parts": [
+      {
+        "key": "model/web-202897273ff01f2ab1c1-0.jpg",
+        "size": 95154
+      }
+    ]
+  },
+  "/workshop3d/festival-01.glb": {
+    "size": 733936,
+    "parts": [
+      {
+        "key": "model/festival-01.glb",
+        "size": 733936
+      }
+    ]
+  },
+  "/workshop3d/festival-01.jpg": {
+    "size": 97592,
+    "parts": [
+      {
+        "key": "model/web-ea7775d1ead5852cdeba-0.jpg",
+        "size": 97592
+      }
+    ]
+  },
+  "/workshop3d/festival-02.glb": {
+    "size": 1315704,
+    "parts": [
+      {
+        "key": "model/festival-02.glb",
+        "size": 1315704
+      }
+    ]
+  },
+  "/workshop3d/festival-02.jpg": {
+    "size": 100323,
+    "parts": [
+      {
+        "key": "model/web-2e07d2b49059dcaac980-0.jpg",
+        "size": 100323
+      }
+    ]
+  },
+  "/workshop3d/festival-03.glb": {
+    "size": 533716,
+    "parts": [
+      {
+        "key": "model/festival-03.glb",
+        "size": 533716
+      }
+    ]
+  },
+  "/workshop3d/festival-03.jpg": {
+    "size": 93014,
+    "parts": [
+      {
+        "key": "model/web-8f95a32062bb86d89471-0.jpg",
+        "size": 93014
+      }
+    ]
+  },
+  "/workshop3d/festival-04.glb": {
+    "size": 584912,
+    "parts": [
+      {
+        "key": "model/festival-04.glb",
+        "size": 584912
+      }
+    ]
+  },
+  "/workshop3d/festival-04.jpg": {
+    "size": 94081,
+    "parts": [
+      {
+        "key": "model/web-5a4245e9713a5f78c0b8-0.jpg",
+        "size": 94081
+      }
+    ]
+  },
+  "/workshop3d/fold-00.glb": {
+    "size": 4236600,
+    "parts": [
+      {
+        "key": "model/fold-00.glb.part0",
+        "size": 2118300
+      },
+      {
+        "key": "model/fold-00.glb.part1",
+        "size": 2118300
+      }
+    ]
+  },
+  "/workshop3d/fold-00.jpg": {
+    "size": 89552,
+    "parts": [
+      {
+        "key": "model/web-9e2fee990e88b693db06-0.jpg",
+        "size": 89552
+      }
+    ]
+  },
+  "/workshop3d/fold-01.glb": {
+    "size": 4236596,
+    "parts": [
+      {
+        "key": "model/fold-01.glb.part0",
+        "size": 2118298
+      },
+      {
+        "key": "model/fold-01.glb.part1",
+        "size": 2118298
+      }
+    ]
+  },
+  "/workshop3d/fold-01.jpg": {
+    "size": 90164,
+    "parts": [
+      {
+        "key": "model/web-87d8272f52ac9e6af797-0.jpg",
+        "size": 90164
+      }
+    ]
+  },
+  "/workshop3d/fold-02.glb": {
+    "size": 4236600,
+    "parts": [
+      {
+        "key": "model/fold-02.glb.part0",
+        "size": 2118300
+      },
+      {
+        "key": "model/fold-02.glb.part1",
+        "size": 2118300
+      }
+    ]
+  },
+  "/workshop3d/fold-02.jpg": {
+    "size": 90148,
+    "parts": [
+      {
+        "key": "model/web-f8b0396574ebf47ae348-0.jpg",
+        "size": 90148
+      }
+    ]
+  },
+  "/workshop3d/fold-03.glb": {
+    "size": 4236600,
+    "parts": [
+      {
+        "key": "model/fold-03.glb.part0",
+        "size": 2118300
+      },
+      {
+        "key": "model/fold-03.glb.part1",
+        "size": 2118300
+      }
+    ]
+  },
+  "/workshop3d/fold-03.jpg": {
+    "size": 89780,
+    "parts": [
+      {
+        "key": "model/web-67f2a82c6375eaaf7f73-0.jpg",
+        "size": 89780
+      }
+    ]
+  },
+  "/workshop3d/fold-04.glb": {
+    "size": 4236596,
+    "parts": [
+      {
+        "key": "model/fold-04.glb.part0",
+        "size": 2118298
+      },
+      {
+        "key": "model/fold-04.glb.part1",
+        "size": 2118298
+      }
+    ]
+  },
+  "/workshop3d/fold-04.jpg": {
+    "size": 89974,
+    "parts": [
+      {
+        "key": "model/web-bae25768f2dab5e99c07-0.jpg",
+        "size": 89974
+      }
+    ]
+  },
+  "/workshop3d/fold-05.glb": {
+    "size": 4236596,
+    "parts": [
+      {
+        "key": "model/fold-05.glb.part0",
+        "size": 2118298
+      },
+      {
+        "key": "model/fold-05.glb.part1",
+        "size": 2118298
+      }
+    ]
+  },
+  "/workshop3d/fold-05.jpg": {
+    "size": 90037,
+    "parts": [
+      {
+        "key": "model/web-b3b8cea19755fbe7c4ef-0.jpg",
+        "size": 90037
+      }
+    ]
+  },
+  "/workshop3d/fold-06.glb": {
+    "size": 4236596,
+    "parts": [
+      {
+        "key": "model/fold-06.glb.part0",
+        "size": 2118298
+      },
+      {
+        "key": "model/fold-06.glb.part1",
+        "size": 2118298
+      }
+    ]
+  },
+  "/workshop3d/fold-06.jpg": {
+    "size": 89861,
+    "parts": [
+      {
+        "key": "model/web-2100117d82378af59587-0.jpg",
+        "size": 89861
+      }
+    ]
+  },
+  "/workshop3d/fold-07.glb": {
+    "size": 4236596,
+    "parts": [
+      {
+        "key": "model/fold-07.glb.part0",
+        "size": 2118298
+      },
+      {
+        "key": "model/fold-07.glb.part1",
+        "size": 2118298
+      }
+    ]
+  },
+  "/workshop3d/fold-07.jpg": {
+    "size": 89952,
+    "parts": [
+      {
+        "key": "model/web-83a2a87308cc899fd0a3-0.jpg",
+        "size": 89952
+      }
+    ]
+  },
+  "/workshop3d/fold-08.glb": {
+    "size": 4236600,
+    "parts": [
+      {
+        "key": "model/fold-08.glb.part0",
+        "size": 2118300
+      },
+      {
+        "key": "model/fold-08.glb.part1",
+        "size": 2118300
+      }
+    ]
+  },
+  "/workshop3d/fold-08.jpg": {
+    "size": 90010,
+    "parts": [
+      {
+        "key": "model/web-9066d886404b48c207e8-0.jpg",
+        "size": 90010
+      }
+    ]
+  },
+  "/workshop3d/fold-09.glb": {
+    "size": 4236596,
+    "parts": [
+      {
+        "key": "model/fold-09.glb.part0",
+        "size": 2118298
+      },
+      {
+        "key": "model/fold-09.glb.part1",
+        "size": 2118298
+      }
+    ]
+  },
+  "/workshop3d/fold-09.jpg": {
+    "size": 90104,
+    "parts": [
+      {
+        "key": "model/web-a00e1004758e7a2b0457-0.jpg",
+        "size": 90104
+      }
+    ]
+  },
+  "/workshop3d/fold-10.glb": {
+    "size": 4236600,
+    "parts": [
+      {
+        "key": "model/fold-10.glb.part0",
+        "size": 2118300
+      },
+      {
+        "key": "model/fold-10.glb.part1",
+        "size": 2118300
+      }
+    ]
+  },
+  "/workshop3d/fold-10.jpg": {
+    "size": 90441,
+    "parts": [
+      {
+        "key": "model/web-18b360f06a650b1cd7f3-0.jpg",
+        "size": 90441
+      }
+    ]
+  },
+  "/workshop3d/fold-11.glb": {
+    "size": 4236600,
+    "parts": [
+      {
+        "key": "model/fold-11.glb.part0",
+        "size": 2118300
+      },
+      {
+        "key": "model/fold-11.glb.part1",
+        "size": 2118300
+      }
+    ]
+  },
+  "/workshop3d/fold-11.jpg": {
+    "size": 90538,
+    "parts": [
+      {
+        "key": "model/web-fd75ba24797abcd44ddb-0.jpg",
+        "size": 90538
+      }
+    ]
+  },
+  "/workshop3d/fold-12.glb": {
+    "size": 4236548,
+    "parts": [
+      {
+        "key": "model/fold-12.glb.part0",
+        "size": 2118274
+      },
+      {
+        "key": "model/fold-12.glb.part1",
+        "size": 2118274
+      }
+    ]
+  },
+  "/workshop3d/fold-12.jpg": {
+    "size": 90854,
+    "parts": [
+      {
+        "key": "model/web-b96ddbcb629716ed5763-0.jpg",
+        "size": 90854
+      }
+    ]
+  },
+  "/workshop3d/fold-13.glb": {
+    "size": 4236424,
+    "parts": [
+      {
+        "key": "model/fold-13.glb.part0",
+        "size": 2118212
+      },
+      {
+        "key": "model/fold-13.glb.part1",
+        "size": 2118212
+      }
+    ]
+  },
+  "/workshop3d/fold-13.jpg": {
+    "size": 90973,
+    "parts": [
+      {
+        "key": "model/web-fc945419c7a064a7be98-0.jpg",
+        "size": 90973
+      }
+    ]
+  },
+  "/workshop3d/fold-14.glb": {
+    "size": 4236428,
+    "parts": [
+      {
+        "key": "model/fold-14.glb.part0",
+        "size": 2118214
+      },
+      {
+        "key": "model/fold-14.glb.part1",
+        "size": 2118214
+      }
+    ]
+  },
+  "/workshop3d/fold-14.jpg": {
+    "size": 90855,
+    "parts": [
+      {
+        "key": "model/web-6c1b9d53fffbb05b8e0f-0.jpg",
+        "size": 90855
+      }
+    ]
+  },
+  "/workshop3d/fold-15.glb": {
+    "size": 4236424,
+    "parts": [
+      {
+        "key": "model/fold-15.glb.part0",
+        "size": 2118212
+      },
+      {
+        "key": "model/fold-15.glb.part1",
+        "size": 2118212
+      }
+    ]
+  },
+  "/workshop3d/fold-15.jpg": {
+    "size": 90296,
+    "parts": [
+      {
+        "key": "model/web-fcdd3f6fae41c7538e3f-0.jpg",
+        "size": 90296
+      }
+    ]
+  },
+  "/workshop3d/fold-16.glb": {
+    "size": 4236428,
+    "parts": [
+      {
+        "key": "model/fold-16.glb.part0",
+        "size": 2118214
+      },
+      {
+        "key": "model/fold-16.glb.part1",
+        "size": 2118214
+      }
+    ]
+  },
+  "/workshop3d/fold-16.jpg": {
+    "size": 89489,
+    "parts": [
+      {
+        "key": "model/web-825faf550a5824a28587-0.jpg",
+        "size": 89489
+      }
+    ]
+  },
+  "/workshop3d/fold-17.glb": {
+    "size": 4236424,
+    "parts": [
+      {
+        "key": "model/fold-17.glb.part0",
+        "size": 2118212
+      },
+      {
+        "key": "model/fold-17.glb.part1",
+        "size": 2118212
+      }
+    ]
+  },
+  "/workshop3d/fold-17.jpg": {
+    "size": 88899,
+    "parts": [
+      {
+        "key": "model/web-55a00d290ca25013bcdb-0.jpg",
+        "size": 88899
+      }
+    ]
+  },
+  "/workshop3d/fold-18.glb": {
+    "size": 3021812,
+    "parts": [
+      {
+        "key": "model/fold-18.glb",
+        "size": 3021812
+      }
+    ]
+  },
+  "/workshop3d/fold-18.jpg": {
+    "size": 88551,
+    "parts": [
+      {
+        "key": "model/web-6830bfeb6632cf21bdf8-0.jpg",
+        "size": 88551
+      }
+    ]
+  },
+  "/workshop3d/heat-00.glb": {
+    "size": 909760,
+    "parts": [
+      {
+        "key": "model/heat-00.glb",
+        "size": 909760
+      }
+    ]
+  },
+  "/workshop3d/heat-00.jpg": {
+    "size": 94334,
+    "parts": [
+      {
+        "key": "model/web-3fbe7fbdd49fa3b61994-0.jpg",
+        "size": 94334
+      }
+    ]
+  },
+  "/workshop3d/heat-01.glb": {
+    "size": 1057276,
+    "parts": [
+      {
+        "key": "model/heat-01.glb",
+        "size": 1057276
+      }
+    ]
+  },
+  "/workshop3d/heat-01.jpg": {
+    "size": 96299,
+    "parts": [
+      {
+        "key": "model/web-0277f1f1e37b9889599e-0.jpg",
+        "size": 96299
+      }
+    ]
+  },
+  "/workshop3d/heat-02.glb": {
+    "size": 1842532,
+    "parts": [
+      {
+        "key": "model/heat-02.glb",
+        "size": 1842532
+      }
+    ]
+  },
+  "/workshop3d/heat-02.jpg": {
+    "size": 102432,
+    "parts": [
+      {
+        "key": "model/web-beb3dc4bd386b91deb4c-0.jpg",
+        "size": 102432
+      }
+    ]
+  },
+  "/workshop3d/heat-03.glb": {
+    "size": 1843040,
+    "parts": [
+      {
+        "key": "model/heat-03.glb",
+        "size": 1843040
+      }
+    ]
+  },
+  "/workshop3d/heat-03.jpg": {
+    "size": 101931,
+    "parts": [
+      {
+        "key": "model/web-862e8f56ec452d62b682-0.jpg",
+        "size": 101931
+      }
+    ]
+  },
+  "/workshop3d/heat-04.glb": {
+    "size": 1696664,
+    "parts": [
+      {
+        "key": "model/heat-04.glb",
+        "size": 1696664
+      }
+    ]
+  },
+  "/workshop3d/heat-04.jpg": {
+    "size": 99080,
+    "parts": [
+      {
+        "key": "model/web-f8c8be5119bcdb34db69-0.jpg",
+        "size": 99080
+      }
+    ]
+  },
+  "/workshop3d/heat-05.glb": {
+    "size": 1058364,
+    "parts": [
+      {
+        "key": "model/heat-05.glb",
+        "size": 1058364
+      }
+    ]
+  },
+  "/workshop3d/heat-05.jpg": {
+    "size": 95690,
+    "parts": [
+      {
+        "key": "model/web-07def11b5cd9276659c4-0.jpg",
+        "size": 95690
+      }
+    ]
+  },
+  "/workshop3d/heat-06.glb": {
+    "size": 1058364,
+    "parts": [
+      {
+        "key": "model/heat-06.glb",
+        "size": 1058364
+      }
+    ]
+  },
+  "/workshop3d/heat-06.jpg": {
+    "size": 96671,
+    "parts": [
+      {
+        "key": "model/web-b3ae263400121c72e376-0.jpg",
+        "size": 96671
+      }
+    ]
+  },
+  "/workshop3d/heat-07.glb": {
+    "size": 1843440,
+    "parts": [
+      {
+        "key": "model/heat-07.glb",
+        "size": 1843440
+      }
+    ]
+  },
+  "/workshop3d/heat-07.jpg": {
+    "size": 101858,
+    "parts": [
+      {
+        "key": "model/web-b37956e34062ed0ff1ec-0.jpg",
+        "size": 101858
+      }
+    ]
+  },
+  "/workshop3d/heat-08.glb": {
+    "size": 1843440,
+    "parts": [
+      {
+        "key": "model/heat-08.glb",
+        "size": 1843440
+      }
+    ]
+  },
+  "/workshop3d/heat-08.jpg": {
+    "size": 102782,
+    "parts": [
+      {
+        "key": "model/web-b2598413c2db00295950-0.jpg",
+        "size": 102782
+      }
+    ]
+  },
+  "/workshop3d/heat-09.glb": {
+    "size": 1845072,
+    "parts": [
+      {
+        "key": "model/heat-09.glb",
+        "size": 1845072
+      }
+    ]
+  },
+  "/workshop3d/heat-09.jpg": {
+    "size": 102976,
+    "parts": [
+      {
+        "key": "model/web-1975259f3e2e2cddddec-0.jpg",
+        "size": 102976
+      }
+    ]
+  },
+  "/workshop3d/heat-10.glb": {
+    "size": 1845072,
+    "parts": [
+      {
+        "key": "model/heat-10.glb",
+        "size": 1845072
+      }
+    ]
+  },
+  "/workshop3d/heat-10.jpg": {
+    "size": 103781,
+    "parts": [
+      {
+        "key": "model/web-f5f960a9f8215a87e584-0.jpg",
+        "size": 103781
+      }
+    ]
+  },
+  "/workshop3d/heat-11.glb": {
+    "size": 1844948,
+    "parts": [
+      {
+        "key": "model/heat-11.glb",
+        "size": 1844948
+      }
+    ]
+  },
+  "/workshop3d/heat-11.jpg": {
+    "size": 102134,
+    "parts": [
+      {
+        "key": "model/web-2858c50af64717290de6-0.jpg",
+        "size": 102134
+      }
+    ]
+  },
+  "/workshop3d/heat-12.glb": {
+    "size": 1844932,
+    "parts": [
+      {
+        "key": "model/heat-12.glb",
+        "size": 1844932
+      }
+    ]
+  },
+  "/workshop3d/heat-12.jpg": {
+    "size": 101581,
+    "parts": [
+      {
+        "key": "model/web-0c8210343516e98718c5-0.jpg",
+        "size": 101581
+      }
+    ]
+  },
+  "/workshop3d/heat-13.glb": {
+    "size": 1844932,
+    "parts": [
+      {
+        "key": "model/heat-13.glb",
+        "size": 1844932
+      }
+    ]
+  },
+  "/workshop3d/heat-13.jpg": {
+    "size": 102450,
+    "parts": [
+      {
+        "key": "model/web-49f7802b3cfc91260542-0.jpg",
+        "size": 102450
+      }
+    ]
+  },
+  "/workshop3d/knife-00.glb": {
+    "size": 253604,
+    "parts": [
+      {
+        "key": "model/knife-00.glb",
+        "size": 253604
+      }
+    ]
+  },
+  "/workshop3d/knife-00.jpg": {
+    "size": 86375,
+    "parts": [
+      {
+        "key": "model/web-6054c2c287a860397d45-0.jpg",
+        "size": 86375
+      }
+    ]
+  },
+  "/workshop3d/knife-01.glb": {
+    "size": 330144,
+    "parts": [
+      {
+        "key": "model/knife-01.glb",
+        "size": 330144
+      }
+    ]
+  },
+  "/workshop3d/knife-01.jpg": {
+    "size": 86901,
+    "parts": [
+      {
+        "key": "model/web-733dd948aff44276a7e4-0.jpg",
+        "size": 86901
+      }
+    ]
+  },
+  "/workshop3d/knife-02.glb": {
+    "size": 399692,
+    "parts": [
+      {
+        "key": "model/knife-02.glb",
+        "size": 399692
+      }
+    ]
+  },
+  "/workshop3d/knife-02.jpg": {
+    "size": 87484,
+    "parts": [
+      {
+        "key": "model/web-9f8ea0203061c4fb8eeb-0.jpg",
+        "size": 87484
+      }
+    ]
+  },
+  "/workshop3d/knife-03.glb": {
+    "size": 470404,
+    "parts": [
+      {
+        "key": "model/knife-03.glb",
+        "size": 470404
+      }
+    ]
+  },
+  "/workshop3d/knife-03.jpg": {
+    "size": 87962,
+    "parts": [
+      {
+        "key": "model/web-bf1657e683985be2151c-0.jpg",
+        "size": 87962
+      }
+    ]
+  },
+  "/workshop3d/knife-04.glb": {
+    "size": 539964,
+    "parts": [
+      {
+        "key": "model/knife-04.glb",
+        "size": 539964
+      }
+    ]
+  },
+  "/workshop3d/knife-04.jpg": {
+    "size": 88425,
+    "parts": [
+      {
+        "key": "model/web-b95733e2cd7cdcd5f0b1-0.jpg",
+        "size": 88425
+      }
+    ]
+  },
+  "/workshop3d/knife-05.glb": {
+    "size": 612968,
+    "parts": [
+      {
+        "key": "model/knife-05.glb",
+        "size": 612968
+      }
+    ]
+  },
+  "/workshop3d/knife-05.jpg": {
+    "size": 88983,
+    "parts": [
+      {
+        "key": "model/web-76fb8dcd8db81e328963-0.jpg",
+        "size": 88983
+      }
+    ]
+  },
+  "/workshop3d/knife-06.glb": {
+    "size": 683688,
+    "parts": [
+      {
+        "key": "model/knife-06.glb",
+        "size": 683688
+      }
+    ]
+  },
+  "/workshop3d/knife-06.jpg": {
+    "size": 89461,
+    "parts": [
+      {
+        "key": "model/web-f38bb0c6832c0b92fd7e-0.jpg",
+        "size": 89461
+      }
+    ]
+  },
+  "/workshop3d/knife-07.glb": {
+    "size": 753276,
+    "parts": [
+      {
+        "key": "model/knife-07.glb",
+        "size": 753276
+      }
+    ]
+  },
+  "/workshop3d/knife-07.jpg": {
+    "size": 89861,
+    "parts": [
+      {
+        "key": "model/web-731d5fb5fa3aba677ca6-0.jpg",
+        "size": 89861
+      }
+    ]
+  },
+  "/workshop3d/knife-08.glb": {
+    "size": 822860,
+    "parts": [
+      {
+        "key": "model/knife-08.glb",
+        "size": 822860
+      }
+    ]
+  },
+  "/workshop3d/knife-08.jpg": {
+    "size": 90131,
+    "parts": [
+      {
+        "key": "model/web-e9687675cb008c8b9bb3-0.jpg",
+        "size": 90131
+      }
+    ]
+  },
+  "/workshop3d/knife-11.glb": {
+    "size": 326692,
+    "parts": [
+      {
+        "key": "model/knife-11.glb",
+        "size": 326692
+      }
+    ]
+  },
+  "/workshop3d/knife-11.jpg": {
+    "size": 86937,
+    "parts": [
+      {
+        "key": "model/web-8c452b421caa90b2f3d6-0.jpg",
+        "size": 86937
+      }
+    ]
+  },
+  "/workshop3d/knife-12.glb": {
+    "size": 399664,
+    "parts": [
+      {
+        "key": "model/knife-12.glb",
+        "size": 399664
+      }
+    ]
+  },
+  "/workshop3d/knife-12.jpg": {
+    "size": 87351,
+    "parts": [
+      {
+        "key": "model/web-fd74cf4b1304af3a0278-0.jpg",
+        "size": 87351
+      }
+    ]
+  },
+  "/workshop3d/knife-13.glb": {
+    "size": 466944,
+    "parts": [
+      {
+        "key": "model/knife-13.glb",
+        "size": 466944
+      }
+    ]
+  },
+  "/workshop3d/knife-13.jpg": {
+    "size": 87861,
+    "parts": [
+      {
+        "key": "model/web-0b055a8b48899dad2aec-0.jpg",
+        "size": 87861
+      }
+    ]
+  },
+  "/workshop3d/knife-14.glb": {
+    "size": 537656,
+    "parts": [
+      {
+        "key": "model/knife-14.glb",
+        "size": 537656
+      }
+    ]
+  },
+  "/workshop3d/knife-14.jpg": {
+    "size": 88365,
+    "parts": [
+      {
+        "key": "model/web-3489ffd0f3667b8841e3-0.jpg",
+        "size": 88365
+      }
+    ]
+  },
+  "/workshop3d/knife-15.glb": {
+    "size": 611780,
+    "parts": [
+      {
+        "key": "model/knife-15.glb",
+        "size": 611780
+      }
+    ]
+  },
+  "/workshop3d/knife-15.jpg": {
+    "size": 89041,
+    "parts": [
+      {
+        "key": "model/web-6962eddac4529f1948f1-0.jpg",
+        "size": 89041
+      }
+    ]
+  },
+  "/workshop3d/knife-16.glb": {
+    "size": 681360,
+    "parts": [
+      {
+        "key": "model/knife-16.glb",
+        "size": 681360
+      }
+    ]
+  },
+  "/workshop3d/knife-16.jpg": {
+    "size": 89440,
+    "parts": [
+      {
+        "key": "model/web-18690fa0129cb3140d98-0.jpg",
+        "size": 89440
+      }
+    ]
+  },
+  "/workshop3d/knife-17.glb": {
+    "size": 752088,
+    "parts": [
+      {
+        "key": "model/knife-17.glb",
+        "size": 752088
+      }
+    ]
+  },
+  "/workshop3d/knife-17.jpg": {
+    "size": 89856,
+    "parts": [
+      {
+        "key": "model/web-9ca3583df17d9a331f58-0.jpg",
+        "size": 89856
+      }
+    ]
+  },
+  "/workshop3d/knife-18.glb": {
+    "size": 821660,
+    "parts": [
+      {
+        "key": "model/knife-18.glb",
+        "size": 821660
+      }
+    ]
+  },
+  "/workshop3d/knife-18.jpg": {
+    "size": 90143,
+    "parts": [
+      {
+        "key": "model/web-5a80109d34017e3fb4e2-0.jpg",
+        "size": 90143
+      }
+    ]
+  },
+  "/workshop3d/knife-21.glb": {
+    "size": 328980,
+    "parts": [
+      {
+        "key": "model/knife-21.glb",
+        "size": 328980
+      }
+    ]
+  },
+  "/workshop3d/knife-21.jpg": {
+    "size": 87016,
+    "parts": [
+      {
+        "key": "model/web-5c868ff0ddf8fa12272a-0.jpg",
+        "size": 87016
+      }
+    ]
+  },
+  "/workshop3d/knife-22.glb": {
+    "size": 398528,
+    "parts": [
+      {
+        "key": "model/knife-22.glb",
+        "size": 398528
+      }
+    ]
+  },
+  "/workshop3d/knife-22.jpg": {
+    "size": 87395,
+    "parts": [
+      {
+        "key": "model/web-70ef04bd9a09689ad2b2-0.jpg",
+        "size": 87395
+      }
+    ]
+  },
+  "/workshop3d/knife-23.glb": {
+    "size": 469244,
+    "parts": [
+      {
+        "key": "model/knife-23.glb",
+        "size": 469244
+      }
+    ]
+  },
+  "/workshop3d/knife-23.jpg": {
+    "size": 87990,
+    "parts": [
+      {
+        "key": "model/web-4d8e3bc9a381bd4a980e-0.jpg",
+        "size": 87990
+      }
+    ]
+  },
+  "/workshop3d/knife-24.glb": {
+    "size": 542252,
+    "parts": [
+      {
+        "key": "model/knife-24.glb",
+        "size": 542252
+      }
+    ]
+  },
+  "/workshop3d/knife-24.jpg": {
+    "size": 88489,
+    "parts": [
+      {
+        "key": "model/web-c336f821519b396f151f-0.jpg",
+        "size": 88489
+      }
+    ]
+  },
+  "/workshop3d/knife-25.glb": {
+    "size": 611804,
+    "parts": [
+      {
+        "key": "model/knife-25.glb",
+        "size": 611804
+      }
+    ]
+  },
+  "/workshop3d/knife-25.jpg": {
+    "size": 88946,
+    "parts": [
+      {
+        "key": "model/web-82d3f301679b71cab41f-0.jpg",
+        "size": 88946
+      }
+    ]
+  },
+  "/workshop3d/knife-26.glb": {
+    "size": 682532,
+    "parts": [
+      {
+        "key": "model/knife-26.glb",
+        "size": 682532
+      }
+    ]
+  },
+  "/workshop3d/knife-26.jpg": {
+    "size": 89414,
+    "parts": [
+      {
+        "key": "model/web-1b5def69932bd649ad4a-0.jpg",
+        "size": 89414
+      }
+    ]
+  },
+  "/workshop3d/knife-27.glb": {
+    "size": 752108,
+    "parts": [
+      {
+        "key": "model/knife-27.glb",
+        "size": 752108
+      }
+    ]
+  },
+  "/workshop3d/knife-27.jpg": {
+    "size": 89751,
+    "parts": [
+      {
+        "key": "model/web-28347c1c51a7db5f24dd-0.jpg",
+        "size": 89751
+      }
+    ]
+  },
+  "/workshop3d/knife-28.glb": {
+    "size": 821692,
+    "parts": [
+      {
+        "key": "model/knife-28.glb",
+        "size": 821692
+      }
+    ]
+  },
+  "/workshop3d/knife-28.jpg": {
+    "size": 89956,
+    "parts": [
+      {
+        "key": "model/web-621c468fc54bda8a9936-0.jpg",
+        "size": 89956
+      }
+    ]
+  },
+  "/workshop3d/plating-00.glb": {
+    "size": 465700,
+    "parts": [
+      {
+        "key": "model/plating-00.glb",
+        "size": 465700
+      }
+    ]
+  },
+  "/workshop3d/plating-00.jpg": {
+    "size": 67677,
+    "parts": [
+      {
+        "key": "model/web-30f56b6c107b6be68bb6-0.jpg",
+        "size": 67677
+      }
+    ]
+  },
+  "/workshop3d/plating-01.glb": {
+    "size": 1239692,
+    "parts": [
+      {
+        "key": "model/plating-01.glb",
+        "size": 1239692
+      }
+    ]
+  },
+  "/workshop3d/plating-01.jpg": {
+    "size": 77163,
+    "parts": [
+      {
+        "key": "model/web-058eed2365ac61f9d7b2-0.jpg",
+        "size": 77163
+      }
+    ]
+  },
+  "/workshop3d/plating-piece-0.png": {
+    "size": 80019,
+    "parts": [
+      {
+        "key": "model/web-7ecec4addf1bbc13d97c-0.png",
+        "size": 80019
+      }
+    ]
+  },
+  "/workshop3d/plating-piece-1.png": {
+    "size": 67647,
+    "parts": [
+      {
+        "key": "model/web-cb0a14af49ba480f871a-0.png",
+        "size": 67647
+      }
+    ]
+  },
+  "/workshop3d/plating-piece-2.png": {
+    "size": 52844,
+    "parts": [
+      {
+        "key": "model/web-5c62cce7e0815a12d460-0.png",
+        "size": 52844
+      }
+    ]
+  },
+  "/workshop3d/pull-00.glb": {
+    "size": 239352,
+    "parts": [
+      {
+        "key": "model/pull-00.glb",
+        "size": 239352
+      }
+    ]
+  },
+  "/workshop3d/pull-00.jpg": {
+    "size": 86046,
+    "parts": [
+      {
+        "key": "model/web-78723f9f1193a1abc105-0.jpg",
+        "size": 86046
+      }
+    ]
+  },
+  "/workshop3d/pull-01.glb": {
+    "size": 287556,
+    "parts": [
+      {
+        "key": "model/pull-01.glb",
+        "size": 287556
+      }
+    ]
+  },
+  "/workshop3d/pull-01.jpg": {
+    "size": 86996,
+    "parts": [
+      {
+        "key": "model/web-fdaf063fbd67597c6c89-0.jpg",
+        "size": 86996
+      }
+    ]
+  },
+  "/workshop3d/pull-02.glb": {
+    "size": 416780,
+    "parts": [
+      {
+        "key": "model/pull-02.glb",
+        "size": 416780
+      }
+    ]
+  },
+  "/workshop3d/pull-02.jpg": {
+    "size": 89911,
+    "parts": [
+      {
+        "key": "model/web-209115b1eb99836dae25-0.jpg",
+        "size": 89911
+      }
+    ]
+  },
+  "/workshop3d/pull-03.glb": {
+    "size": 609600,
+    "parts": [
+      {
+        "key": "model/pull-03.glb",
+        "size": 609600
+      }
+    ]
+  },
+  "/workshop3d/pull-03.jpg": {
+    "size": 91889,
+    "parts": [
+      {
+        "key": "model/web-c6281d348f38d9367ebf-0.jpg",
+        "size": 91889
+      }
+    ]
+  },
+  "/workshop3d/pull-04.glb": {
+    "size": 1011644,
+    "parts": [
+      {
+        "key": "model/pull-04.glb",
+        "size": 1011644
+      }
+    ]
+  },
+  "/workshop3d/pull-04.jpg": {
+    "size": 93163,
+    "parts": [
+      {
+        "key": "model/web-e64c0691f98ff4415977-0.jpg",
+        "size": 93163
+      }
+    ]
+  },
+  "/workshop3d/pull-05.glb": {
+    "size": 1782932,
+    "parts": [
+      {
+        "key": "model/pull-05.glb",
+        "size": 1782932
+      }
+    ]
+  },
+  "/workshop3d/pull-05.jpg": {
+    "size": 94377,
+    "parts": [
+      {
+        "key": "model/web-cec1f446ad6beaffe6e6-0.jpg",
+        "size": 94377
+      }
+    ]
+  },
+  "/workshop3d/taste-00.glb": {
+    "size": 1780708,
+    "parts": [
+      {
+        "key": "model/taste-00.glb",
+        "size": 1780708
+      }
+    ]
+  },
+  "/workshop3d/taste-00.jpg": {
+    "size": 86145,
+    "parts": [
+      {
+        "key": "model/web-bb3baad274c335272211-0.jpg",
+        "size": 86145
+      }
+    ]
+  },
+  "/workshop3d/references/banquet-photo.jpg": {
+    "size": 186297,
+    "parts": [
+      {
+        "key": "model/web-9aef5b515afbe8e8f748-0.jpg",
+        "size": 186297
+      }
+    ]
+  },
+  "/workshop3d/references/basket.jpg": {
+    "size": 214518,
+    "parts": [
+      {
+        "key": "model/web-5394b5ccb2ac689ee3a6-0.jpg",
+        "size": 214518
+      }
+    ]
+  },
+  "/workshop3d/references/cucumber-photo.jpg": {
+    "size": 57421,
+    "parts": [
+      {
+        "key": "model/web-9da683eb1e81a7f2d5e3-0.jpg",
+        "size": 57421
+      }
+    ]
+  },
+  "/workshop3d/references/dimsum-photo.jpg": {
+    "size": 131152,
+    "parts": [
+      {
+        "key": "model/web-cce7c3fdadbfd0e73d8e-0.jpg",
+        "size": 131152
+      }
+    ]
+  },
+  "/workshop3d/references/dough-photo.jpg": {
+    "size": 108854,
+    "parts": [
+      {
+        "key": "model/web-8145ace90cb380e8f916-0.jpg",
+        "size": 108854
+      }
+    ]
+  },
+  "/workshop3d/references/hand-pulling.jpg": {
+    "size": 208670,
+    "parts": [
+      {
+        "key": "model/web-2517507b47bbdac78e30-0.jpg",
+        "size": 208670
+      }
+    ]
+  },
+  "/workshop3d/references/kungpao-photo.jpg": {
+    "size": 118641,
+    "parts": [
+      {
+        "key": "model/web-debca5dfe580755cee15-0.jpg",
+        "size": 118641
+      }
+    ]
+  },
+  "/workshop3d/references/steamed-xiaolong.jpg": {
+    "size": 168403,
+    "parts": [
+      {
+        "key": "model/web-2ecbd66f516b1344f3d2-0.jpg",
+        "size": 168403
+      }
+    ]
+  },
+  "/workshop3d/references/wok-reference.jpg": {
+    "size": 119007,
+    "parts": [
+      {
+        "key": "model/web-b736e1a714b3d88005d8-0.jpg",
+        "size": 119007
+      }
+    ]
+  },
+  "/workshop3d/references/xiaolong.jpg": {
+    "size": 80218,
+    "parts": [
+      {
+        "key": "model/web-e5bb9a6ed428a3bb9b38-0.jpg",
+        "size": 80218
+      }
+    ]
+  },
+  "/workshop3d/references/zongzi-photo.jpg": {
+    "size": 172844,
+    "parts": [
+      {
+        "key": "model/web-15b11c4981a68611d9b5-0.jpg",
+        "size": 172844
+      }
+    ]
+  },
+  "/workshop3d/references/zongzi-shape.jpg": {
+    "size": 74511,
+    "parts": [
+      {
+        "key": "model/web-295bea9eb9499295f833-0.jpg",
+        "size": 74511
+      }
+    ]
+  },
+  "/models/preview-front.png": {
+    "size": 816909,
+    "parts": [
+      {
+        "key": "model/web-962018fa5f5545a55cec-0.png",
+        "size": 816909
+      }
+    ]
+  },
+  "/models/preview-three-quarter.png": {
+    "size": 766511,
+    "parts": [
+      {
+        "key": "model/web-f9176e6d0f184ff7a1c7-0.png",
+        "size": 766511
+      }
+    ]
+  },
+  "/models/xiaoshijiang-back.png": {
+    "size": 825938,
+    "parts": [
+      {
+        "key": "model/web-3273ea17ba9808cdb308-0.png",
+        "size": 825938
+      }
+    ]
+  },
+  "/models/xiaoshijiang-design-turnaround.png": {
+    "size": 1984605,
+    "parts": [
+      {
+        "key": "model/web-921c460d8f8ddceca0c1-0.png",
+        "size": 1984605
+      }
+    ]
+  },
+  "/models/xiaoshijiang-detail-reference.png": {
+    "size": 2628123,
+    "parts": [
+      {
+        "key": "model/web-42510a2ed736c77655d9-0.png",
+        "size": 2628123
+      }
+    ]
+  },
+  "/models/xiaoshijiang-front.png": {
+    "size": 952690,
+    "parts": [
+      {
+        "key": "model/web-7229fc94137941b49271-0.png",
+        "size": 952690
+      }
+    ]
+  },
+  "/models/xiaoshijiang-pose-40.png": {
+    "size": 467346,
+    "parts": [
+      {
+        "key": "model/web-8c39ccb71203658712f5-0.png",
+        "size": 467346
+      }
+    ]
+  },
+  "/models/xiaoshijiang-pose-57.png": {
+    "size": 457246,
+    "parts": [
+      {
+        "key": "model/web-5914a7c9dd1bf46aba5c-0.png",
+        "size": 457246
+      }
+    ]
+  },
+  "/models/xiaoshijiang-pose-70.png": {
+    "size": 460346,
+    "parts": [
+      {
+        "key": "model/web-966b0b63802c86f142ab-0.png",
+        "size": 460346
+      }
+    ]
+  },
+  "/models/xiaoshijiang-side.png": {
+    "size": 779789,
+    "parts": [
+      {
+        "key": "model/web-d922b0817d0f1e26e087-0.png",
+        "size": 779789
+      }
+    ]
+  },
+  "/models/xiaoshijiang-studio.png": {
+    "size": 1814280,
+    "parts": [
+      {
+        "key": "model/web-fedfe9fb0cc49d6cc43d-0.png",
+        "size": 1814280
+      }
+    ]
+  },
+  "/models/xiaoshijiang-three-quarter.png": {
+    "size": 895817,
+    "parts": [
+      {
+        "key": "model/web-4fc9178c4ddb97010987-0.png",
+        "size": 895817
+      }
+    ]
+  },
+  "/models/xiaoshijiang-three-views.png": {
+    "size": 641266,
+    "parts": [
+      {
+        "key": "model/web-b01ae0e819f16e988ba3-0.png",
+        "size": 641266
+      }
+    ]
+  },
+  "/models/xiaoshijiang.blend": {
+    "size": 11730587,
+    "parts": [
+      {
+        "key": "model/web-0a9ed316cfe1b850937e-0.blend",
+        "size": 3200000
+      },
+      {
+        "key": "model/web-0a9ed316cfe1b850937e-1.blend",
+        "size": 3200000
+      },
+      {
+        "key": "model/web-0a9ed316cfe1b850937e-2.blend",
+        "size": 3200000
+      },
+      {
+        "key": "model/web-0a9ed316cfe1b850937e-3.blend",
+        "size": 2130587
+      }
+    ]
+  },
+  "/models/xiaoshijiang.glb": {
+    "size": 7370604,
+    "parts": [
+      {
+        "key": "model/web-2a7b0c5ad83eb223cd32-0.glb",
+        "size": 3200000
+      },
+      {
+        "key": "model/web-2a7b0c5ad83eb223cd32-1.glb",
+        "size": 3200000
+      },
+      {
+        "key": "model/web-2a7b0c5ad83eb223cd32-2.glb",
+        "size": 970604
+      }
+    ]
+  },
+  "/voice/steps/tangyuan-3.mp3": {
+    "size": 73964,
+    "parts": [
+      {
+        "key": "voice/tangyuan-3.mp3",
+        "size": 73964
+      }
+    ]
+  },
+  "/voice/steps/braised-pork-1.mp3": {
+    "size": 33068,
+    "parts": [
+      {
+        "key": "voice/braised-pork-1.mp3",
+        "size": 33068
+      }
+    ]
+  },
+  "/voice/steps/braised-pork-2.mp3": {
+    "size": 33836,
+    "parts": [
+      {
+        "key": "voice/braised-pork-2.mp3",
+        "size": 33836
+      }
+    ]
+  },
+  "/voice/steps/braised-pork-3.mp3": {
+    "size": 40172,
+    "parts": [
+      {
+        "key": "voice/braised-pork-3.mp3",
+        "size": 40172
+      }
+    ]
+  },
+  "/voice/steps/braised-tofu-1.mp3": {
+    "size": 18476,
+    "parts": [
+      {
+        "key": "voice/braised-tofu-1.mp3",
+        "size": 18476
+      }
+    ]
+  },
+  "/voice/steps/braised-tofu-2.mp3": {
+    "size": 75500,
+    "parts": [
+      {
+        "key": "voice/braised-tofu-2-186.mp3",
+        "size": 75500
+      }
+    ]
+  },
+  "/voice/steps/braised-tofu-3.mp3": {
+    "size": 73388,
+    "parts": [
+      {
+        "key": "voice/braised-tofu-3-186.mp3",
+        "size": 73388
+      }
+    ]
+  },
+  "/voice/steps/buddha-2.mp3": {
+    "size": 24812,
+    "parts": [
+      {
+        "key": "voice/buddha-2.mp3",
+        "size": 24812
+      }
+    ]
+  },
+  "/voice/steps/buddha-1.mp3": {
+    "size": 28076,
+    "parts": [
+      {
+        "key": "voice/buddha-1.mp3",
+        "size": 28076
+      }
+    ]
+  },
+  "/voice/steps/buddha-3.mp3": {
+    "size": 31724,
+    "parts": [
+      {
+        "key": "voice/buddha-3.mp3",
+        "size": 31724
+      }
+    ]
+  },
+  "/voice/steps/buns-1.mp3": {
+    "size": 30380,
+    "parts": [
+      {
+        "key": "voice/buns-1.mp3",
+        "size": 30380
+      }
+    ]
+  },
+  "/voice/steps/buns-2.mp3": {
+    "size": 30956,
+    "parts": [
+      {
+        "key": "voice/buns-2.mp3",
+        "size": 30956
+      }
+    ]
+  },
+  "/voice/steps/buns-3.mp3": {
+    "size": 29804,
+    "parts": [
+      {
+        "key": "voice/buns-3.mp3",
+        "size": 29804
+      }
+    ]
+  },
+  "/voice/steps/changfen-1.mp3": {
+    "size": 28076,
+    "parts": [
+      {
+        "key": "voice/changfen-1.mp3",
+        "size": 28076
+      }
+    ]
+  },
+  "/voice/steps/changfen-2.mp3": {
+    "size": 25388,
+    "parts": [
+      {
+        "key": "voice/changfen-2.mp3",
+        "size": 25388
+      }
+    ]
+  },
+  "/voice/steps/changfen-3.mp3": {
+    "size": 27692,
+    "parts": [
+      {
+        "key": "voice/changfen-3.mp3",
+        "size": 27692
+      }
+    ]
+  },
+  "/voice/steps/char-siu-noodle-1.mp3": {
+    "size": 24812,
+    "parts": [
+      {
+        "key": "voice/char-siu-noodle-1.mp3",
+        "size": 24812
+      }
+    ]
+  },
+  "/voice/steps/char-siu-noodle-2.mp3": {
+    "size": 29228,
+    "parts": [
+      {
+        "key": "voice/char-siu-noodle-2.mp3",
+        "size": 29228
+      }
+    ]
+  },
+  "/voice/steps/char-siu-noodle-3.mp3": {
+    "size": 79148,
+    "parts": [
+      {
+        "key": "voice/char-siu-noodle-3-186.mp3",
+        "size": 79148
+      }
+    ]
+  },
+  "/voice/steps/cold-noodle-1.mp3": {
+    "size": 87596,
+    "parts": [
+      {
+        "key": "voice/cold-noodle-1-186.mp3",
+        "size": 87596
+      }
+    ]
+  },
+  "/voice/steps/cold-noodle-2.mp3": {
+    "size": 68972,
+    "parts": [
+      {
+        "key": "voice/cold-noodle-2-186.mp3",
+        "size": 68972
+      }
+    ]
+  },
+  "/voice/steps/cold-noodle-3.mp3": {
+    "size": 81644,
+    "parts": [
+      {
+        "key": "voice/cold-noodle-3-186.mp3",
+        "size": 81644
+      }
+    ]
+  },
+  "/voice/steps/cucumber-1.mp3": {
+    "size": 21356,
+    "parts": [
+      {
+        "key": "voice/cucumber-1.mp3",
+        "size": 21356
+      }
+    ]
+  },
+  "/voice/steps/cucumber-2.mp3": {
+    "size": 28844,
+    "parts": [
+      {
+        "key": "voice/cucumber-2.mp3",
+        "size": 28844
+      }
+    ]
+  },
+  "/voice/steps/cucumber-3.mp3": {
+    "size": 25004,
+    "parts": [
+      {
+        "key": "voice/cucumber-3.mp3",
+        "size": 25004
+      }
+    ]
+  },
+  "/voice/steps/dandan-1.mp3": {
+    "size": 72428,
+    "parts": [
+      {
+        "key": "voice/dandan-1-186.mp3",
+        "size": 72428
+      }
+    ]
+  },
+  "/voice/steps/dandan-2.mp3": {
+    "size": 22700,
+    "parts": [
+      {
+        "key": "voice/dandan-2.mp3",
+        "size": 22700
+      }
+    ]
+  },
+  "/voice/steps/dandan-3.mp3": {
+    "size": 75116,
+    "parts": [
+      {
+        "key": "voice/dandan-3-186.mp3",
+        "size": 75116
+      }
+    ]
+  },
+  "/voice/steps/dimsum-1.mp3": {
+    "size": 28844,
+    "parts": [
+      {
+        "key": "voice/dimsum-1.mp3",
+        "size": 28844
+      }
+    ]
+  },
+  "/voice/steps/dimsum-2.mp3": {
+    "size": 28460,
+    "parts": [
+      {
+        "key": "voice/dimsum-2.mp3",
+        "size": 28460
+      }
+    ]
+  },
+  "/voice/steps/dimsum-3.mp3": {
+    "size": 35564,
+    "parts": [
+      {
+        "key": "voice/dimsum-3.mp3",
+        "size": 35564
+      }
+    ]
+  },
+  "/voice/steps/dongpo-1.mp3": {
+    "size": 23276,
+    "parts": [
+      {
+        "key": "voice/dongpo-1.mp3",
+        "size": 23276
+      }
+    ]
+  },
+  "/voice/steps/dongpo-2.mp3": {
+    "size": 23276,
+    "parts": [
+      {
+        "key": "voice/dongpo-2.mp3",
+        "size": 23276
+      }
+    ]
+  },
+  "/voice/steps/dongpo-3.mp3": {
+    "size": 26924,
+    "parts": [
+      {
+        "key": "voice/dongpo-3.mp3",
+        "size": 26924
+      }
+    ]
+  },
+  "/voice/steps/duck-1.mp3": {
+    "size": 34220,
+    "parts": [
+      {
+        "key": "voice/duck-1.mp3",
+        "size": 34220
+      }
+    ]
+  },
+  "/voice/steps/duck-2.mp3": {
+    "size": 48812,
+    "parts": [
+      {
+        "key": "voice/duck-2.mp3",
+        "size": 48812
+      }
+    ]
+  },
+  "/voice/steps/duck-3.mp3": {
+    "size": 43244,
+    "parts": [
+      {
+        "key": "voice/duck-3.mp3",
+        "size": 43244
+      }
+    ]
+  },
+  "/voice/steps/duck-4.mp3": {
+    "size": 46700,
+    "parts": [
+      {
+        "key": "voice/duck-4.mp3",
+        "size": 46700
+      }
+    ]
+  },
+  "/voice/steps/dumpling-2.mp3": {
+    "size": 34220,
+    "parts": [
+      {
+        "key": "voice/dumpling-2.mp3",
+        "size": 34220
+      }
+    ]
+  },
+  "/voice/steps/dumpling-3.mp3": {
+    "size": 33452,
+    "parts": [
+      {
+        "key": "voice/dumpling-3.mp3",
+        "size": 33452
+      }
+    ]
+  },
+  "/voice/steps/dumpling-1.mp3": {
+    "size": 32876,
+    "parts": [
+      {
+        "key": "voice/dumpling-1.mp3",
+        "size": 32876
+      }
+    ]
+  },
+  "/voice/steps/egg-tart-1.mp3": {
+    "size": 25580,
+    "parts": [
+      {
+        "key": "voice/egg-tart-1.mp3",
+        "size": 25580
+      }
+    ]
+  },
+  "/voice/steps/egg-tart-2.mp3": {
+    "size": 26924,
+    "parts": [
+      {
+        "key": "voice/egg-tart-2.mp3",
+        "size": 26924
+      }
+    ]
+  },
+  "/voice/steps/egg-tart-3.mp3": {
+    "size": 35180,
+    "parts": [
+      {
+        "key": "voice/egg-tart-3.mp3",
+        "size": 35180
+      }
+    ]
+  },
+  "/voice/steps/fish-chili-1.mp3": {
+    "size": 30380,
+    "parts": [
+      {
+        "key": "voice/fish-chili-1.mp3",
+        "size": 30380
+      }
+    ]
+  },
+  "/voice/steps/fish-chili-2.mp3": {
+    "size": 24044,
+    "parts": [
+      {
+        "key": "voice/fish-chili-2.mp3",
+        "size": 24044
+      }
+    ]
+  },
+  "/voice/steps/fish-chili-3.mp3": {
+    "size": 30572,
+    "parts": [
+      {
+        "key": "voice/fish-chili-3.mp3",
+        "size": 30572
+      }
+    ]
+  },
+  "/voice/steps/fried-rice-1.mp3": {
+    "size": 39212,
+    "parts": [
+      {
+        "key": "voice/fried-rice-1.mp3",
+        "size": 39212
+      }
+    ]
+  },
+  "/voice/steps/fried-rice-2.mp3": {
+    "size": 40940,
+    "parts": [
+      {
+        "key": "voice/fried-rice-2.mp3",
+        "size": 40940
+      }
+    ]
+  },
+  "/voice/steps/fried-rice-3.mp3": {
+    "size": 31916,
+    "parts": [
+      {
+        "key": "voice/fried-rice-3.mp3",
+        "size": 31916
+      }
+    ]
+  },
+  "/voice/steps/fuzhou-1.mp3": {
+    "size": 49196,
+    "parts": [
+      {
+        "key": "voice/fuzhou-1.mp3",
+        "size": 49196
+      }
+    ]
+  },
+  "/voice/steps/fuzhou-2.mp3": {
+    "size": 39980,
+    "parts": [
+      {
+        "key": "voice/fuzhou-2.mp3",
+        "size": 39980
+      }
+    ]
+  },
+  "/voice/steps/fuzhou-3.mp3": {
+    "size": 50540,
+    "parts": [
+      {
+        "key": "voice/fuzhou-3.mp3",
+        "size": 50540
+      }
+    ]
+  },
+  "/voice/steps/guobaorou-1.mp3": {
+    "size": 36140,
+    "parts": [
+      {
+        "key": "voice/guobaorou-1.mp3",
+        "size": 36140
+      }
+    ]
+  },
+  "/voice/steps/guobaorou-2.mp3": {
+    "size": 34988,
+    "parts": [
+      {
+        "key": "voice/guobaorou-2.mp3",
+        "size": 34988
+      }
+    ]
+  },
+  "/voice/steps/guobaorou-3.mp3": {
+    "size": 31724,
+    "parts": [
+      {
+        "key": "voice/guobaorou-3.mp3",
+        "size": 31724
+      }
+    ]
+  },
+  "/voice/steps/hotpot-1.mp3": {
+    "size": 33452,
+    "parts": [
+      {
+        "key": "voice/hotpot-1.mp3",
+        "size": 33452
+      }
+    ]
+  },
+  "/voice/steps/hotpot-2.mp3": {
+    "size": 26348,
+    "parts": [
+      {
+        "key": "voice/hotpot-2.mp3",
+        "size": 26348
+      }
+    ]
+  },
+  "/voice/steps/hotpot-3.mp3": {
+    "size": 29996,
+    "parts": [
+      {
+        "key": "voice/hotpot-3.mp3",
+        "size": 29996
+      }
+    ]
+  },
+  "/voice/steps/huimian-1.mp3": {
+    "size": 29804,
+    "parts": [
+      {
+        "key": "voice/huimian-1.mp3",
+        "size": 29804
+      }
+    ]
+  },
+  "/voice/steps/huimian-2.mp3": {
+    "size": 33452,
+    "parts": [
+      {
+        "key": "voice/huimian-2.mp3",
+        "size": 33452
+      }
+    ]
+  },
+  "/voice/steps/huimian-3.mp3": {
+    "size": 35372,
+    "parts": [
+      {
+        "key": "voice/huimian-3.mp3",
+        "size": 35372
+      }
+    ]
+  },
+  "/voice/steps/huoshao-1.mp3": {
+    "size": 25580,
+    "parts": [
+      {
+        "key": "voice/huoshao-1.mp3",
+        "size": 25580
+      }
+    ]
+  },
+  "/voice/steps/huoshao-2.mp3": {
+    "size": 37676,
+    "parts": [
+      {
+        "key": "voice/huoshao-2.mp3",
+        "size": 37676
+      }
+    ]
+  },
+  "/voice/steps/huoshao-3.mp3": {
+    "size": 34412,
+    "parts": [
+      {
+        "key": "voice/huoshao-3.mp3",
+        "size": 34412
+      }
+    ]
+  },
+  "/voice/steps/jianbing-1.mp3": {
+    "size": 37292,
+    "parts": [
+      {
+        "key": "voice/jianbing-1.mp3",
+        "size": 37292
+      }
+    ]
+  },
+  "/voice/steps/jianbing-2.mp3": {
+    "size": 39020,
+    "parts": [
+      {
+        "key": "voice/jianbing-2.mp3",
+        "size": 39020
+      }
+    ]
+  },
+  "/voice/steps/jianbing-3.mp3": {
+    "size": 38828,
+    "parts": [
+      {
+        "key": "voice/jianbing-3.mp3",
+        "size": 38828
+      }
+    ]
+  },
+  "/voice/steps/jiangxi-rice-1.mp3": {
+    "size": 31148,
+    "parts": [
+      {
+        "key": "voice/jiangxi-rice-1.mp3",
+        "size": 31148
+      }
+    ]
+  },
+  "/voice/steps/jiangxi-rice-2.mp3": {
+    "size": 33452,
+    "parts": [
+      {
+        "key": "voice/jiangxi-rice-2.mp3",
+        "size": 33452
+      }
+    ]
+  },
+  "/voice/steps/jiangxi-rice-3.mp3": {
+    "size": 27500,
+    "parts": [
+      {
+        "key": "voice/jiangxi-rice-3.mp3",
+        "size": 27500
+      }
+    ]
+  },
+  "/voice/steps/knife-1.mp3": {
+    "size": 35372,
+    "parts": [
+      {
+        "key": "voice/knife-1.mp3",
+        "size": 35372
+      }
+    ]
+  },
+  "/voice/steps/knife-2.mp3": {
+    "size": 38444,
+    "parts": [
+      {
+        "key": "voice/knife-2.mp3",
+        "size": 38444
+      }
+    ]
+  },
+  "/voice/steps/knife-3.mp3": {
+    "size": 46316,
+    "parts": [
+      {
+        "key": "voice/knife-3.mp3",
+        "size": 46316
+      }
+    ]
+  },
+  "/voice/steps/knife-4.mp3": {
+    "size": 42284,
+    "parts": [
+      {
+        "key": "voice/knife-4.mp3",
+        "size": 42284
+      }
+    ]
+  },
+  "/voice/steps/kungpao-1.mp3": {
+    "size": 33836,
+    "parts": [
+      {
+        "key": "voice/kungpao-1.mp3",
+        "size": 33836
+      }
+    ]
+  },
+  "/voice/steps/kungpao-2.mp3": {
+    "size": 38636,
+    "parts": [
+      {
+        "key": "voice/kungpao-2.mp3",
+        "size": 38636
+      }
+    ]
+  },
+  "/voice/steps/kungpao-3.mp3": {
+    "size": 34028,
+    "parts": [
+      {
+        "key": "voice/kungpao-3.mp3",
+        "size": 34028
+      }
+    ]
+  },
+  "/voice/steps/lanzhou-1.mp3": {
+    "size": 51500,
+    "parts": [
+      {
+        "key": "voice/lanzhou-1.mp3",
+        "size": 51500
+      }
+    ]
+  },
+  "/voice/steps/lanzhou-2.mp3": {
+    "size": 49004,
+    "parts": [
+      {
+        "key": "voice/lanzhou-2.mp3",
+        "size": 49004
+      }
+    ]
+  },
+  "/voice/steps/lanzhou-3.mp3": {
+    "size": 53804,
+    "parts": [
+      {
+        "key": "voice/lanzhou-3.mp3",
+        "size": 53804
+      }
+    ]
+  },
+  "/voice/steps/lanzhou-4.mp3": {
+    "size": 45356,
+    "parts": [
+      {
+        "key": "voice/lanzhou-4.mp3",
+        "size": 45356
+      }
+    ]
+  },
+  "/voice/steps/luosifen-1.mp3": {
+    "size": 29036,
+    "parts": [
+      {
+        "key": "voice/luosifen-1.mp3",
+        "size": 29036
+      }
+    ]
+  },
+  "/voice/steps/luosifen-2.mp3": {
+    "size": 40172,
+    "parts": [
+      {
+        "key": "voice/luosifen-2.mp3",
+        "size": 40172
+      }
+    ]
+  },
+  "/voice/steps/luosifen-3.mp3": {
+    "size": 30380,
+    "parts": [
+      {
+        "key": "voice/luosifen-3.mp3",
+        "size": 30380
+      }
+    ]
+  },
+  "/voice/steps/mapo-1.mp3": {
+    "size": 33260,
+    "parts": [
+      {
+        "key": "voice/mapo-1.mp3",
+        "size": 33260
+      }
+    ]
+  },
+  "/voice/steps/mapo-2.mp3": {
+    "size": 38828,
+    "parts": [
+      {
+        "key": "voice/mapo-2.mp3",
+        "size": 38828
+      }
+    ]
+  },
+  "/voice/steps/mapo-3.mp3": {
+    "size": 44780,
+    "parts": [
+      {
+        "key": "voice/mapo-3.mp3",
+        "size": 44780
+      }
+    ]
+  },
+  "/voice/steps/mapo-4.mp3": {
+    "size": 44396,
+    "parts": [
+      {
+        "key": "voice/mapo-4.mp3",
+        "size": 44396
+      }
+    ]
+  },
+  "/voice/steps/menzi-1.mp3": {
+    "size": 81836,
+    "parts": [
+      {
+        "key": "voice/menzi-1-186.mp3",
+        "size": 81836
+      }
+    ]
+  },
+  "/voice/steps/menzi-2.mp3": {
+    "size": 82796,
+    "parts": [
+      {
+        "key": "voice/menzi-2-186.mp3",
+        "size": 82796
+      }
+    ]
+  },
+  "/voice/steps/menzi-3.mp3": {
+    "size": 73580,
+    "parts": [
+      {
+        "key": "voice/menzi-3-186.mp3",
+        "size": 73580
+      }
+    ]
+  },
+  "/voice/steps/milk-tea-2.mp3": {
+    "size": 34220,
+    "parts": [
+      {
+        "key": "voice/milk-tea-2.mp3",
+        "size": 34220
+      }
+    ]
+  },
+  "/voice/steps/milk-tea-3.mp3": {
+    "size": 23084,
+    "parts": [
+      {
+        "key": "voice/milk-tea-3.mp3",
+        "size": 23084
+      }
+    ]
+  },
+  "/voice/steps/mooncake-1.mp3": {
+    "size": 35372,
+    "parts": [
+      {
+        "key": "voice/mooncake-1.mp3",
+        "size": 35372
+      }
+    ]
+  },
+  "/voice/steps/milk-tea-1.mp3": {
+    "size": 77420,
+    "parts": [
+      {
+        "key": "voice/milk-tea-1-186.mp3",
+        "size": 77420
+      }
+    ]
+  },
+  "/voice/steps/mooncake-2.mp3": {
+    "size": 27308,
+    "parts": [
+      {
+        "key": "voice/mooncake-2.mp3",
+        "size": 27308
+      }
+    ]
+  },
+  "/voice/steps/mooncake-3.mp3": {
+    "size": 36716,
+    "parts": [
+      {
+        "key": "voice/mooncake-3.mp3",
+        "size": 36716
+      }
+    ]
+  },
+  "/voice/steps/mutton-2.mp3": {
+    "size": 26540,
+    "parts": [
+      {
+        "key": "voice/mutton-2.mp3",
+        "size": 26540
+      }
+    ]
+  },
+  "/voice/steps/mutton-1.mp3": {
+    "size": 22892,
+    "parts": [
+      {
+        "key": "voice/mutton-1.mp3",
+        "size": 22892
+      }
+    ]
+  },
+  "/voice/steps/mutton-3.mp3": {
+    "size": 25580,
+    "parts": [
+      {
+        "key": "voice/mutton-3.mp3",
+        "size": 25580
+      }
+    ]
+  },
+  "/voice/steps/nang-2.mp3": {
+    "size": 24620,
+    "parts": [
+      {
+        "key": "voice/nang-2.mp3",
+        "size": 24620
+      }
+    ]
+  },
+  "/voice/steps/nang-1.mp3": {
+    "size": 28268,
+    "parts": [
+      {
+        "key": "voice/nang-1.mp3",
+        "size": 28268
+      }
+    ]
+  },
+  "/voice/steps/nang-3.mp3": {
+    "size": 29420,
+    "parts": [
+      {
+        "key": "voice/nang-3.mp3",
+        "size": 29420
+      }
+    ]
+  },
+  "/voice/steps/oyster-1.mp3": {
+    "size": 25388,
+    "parts": [
+      {
+        "key": "voice/oyster-1.mp3",
+        "size": 25388
+      }
+    ]
+  },
+  "/voice/steps/oyster-2.mp3": {
+    "size": 33644,
+    "parts": [
+      {
+        "key": "voice/oyster-2.mp3",
+        "size": 33644
+      }
+    ]
+  },
+  "/voice/steps/oyster-3.mp3": {
+    "size": 20588,
+    "parts": [
+      {
+        "key": "voice/oyster-3.mp3",
+        "size": 20588
+      }
+    ]
+  },
+  "/voice/steps/peng-1.mp3": {
+    "size": 38828,
+    "parts": [
+      {
+        "key": "voice/peng-1.mp3",
+        "size": 38828
+      }
+    ]
+  },
+  "/voice/steps/peng-2.mp3": {
+    "size": 48812,
+    "parts": [
+      {
+        "key": "voice/peng-2.mp3",
+        "size": 48812
+      }
+    ]
+  },
+  "/voice/steps/peng-3.mp3": {
+    "size": 41516,
+    "parts": [
+      {
+        "key": "voice/peng-3.mp3",
+        "size": 41516
+      }
+    ]
+  },
+  "/voice/steps/pineapple-bun-1.mp3": {
+    "size": 23852,
+    "parts": [
+      {
+        "key": "voice/pineapple-bun-1.mp3",
+        "size": 23852
+      }
+    ]
+  },
+  "/voice/steps/pineapple-bun-2.mp3": {
+    "size": 24812,
+    "parts": [
+      {
+        "key": "voice/pineapple-bun-2.mp3",
+        "size": 24812
+      }
+    ]
+  },
+  "/voice/steps/pineapple-bun-3.mp3": {
+    "size": 78764,
+    "parts": [
+      {
+        "key": "voice/pineapple-bun-3-186.mp3",
+        "size": 78764
+      }
+    ]
+  },
+  "/voice/steps/qinghai-1.mp3": {
+    "size": 17708,
+    "parts": [
+      {
+        "key": "voice/qinghai-1.mp3",
+        "size": 17708
+      }
+    ]
+  },
+  "/voice/steps/qinghai-2.mp3": {
+    "size": 37868,
+    "parts": [
+      {
+        "key": "voice/qinghai-2.mp3",
+        "size": 37868
+      }
+    ]
+  },
+  "/voice/steps/qinghai-3.mp3": {
+    "size": 25772,
+    "parts": [
+      {
+        "key": "voice/qinghai-3.mp3",
+        "size": 25772
+      }
+    ]
+  },
+  "/voice/steps/reganmian-1.mp3": {
+    "size": 25196,
+    "parts": [
+      {
+        "key": "voice/reganmian-1.mp3",
+        "size": 25196
+      }
+    ]
+  },
+  "/voice/steps/reganmian-2.mp3": {
+    "size": 30572,
+    "parts": [
+      {
+        "key": "voice/reganmian-2.mp3",
+        "size": 30572
+      }
+    ]
+  },
+  "/voice/steps/reganmian-3.mp3": {
+    "size": 30188,
+    "parts": [
+      {
+        "key": "voice/reganmian-3.mp3",
+        "size": 30188
+      }
+    ]
+  },
+  "/voice/steps/roujiamo-1.mp3": {
+    "size": 33644,
+    "parts": [
+      {
+        "key": "voice/roujiamo-1.mp3",
+        "size": 33644
+      }
+    ]
+  },
+  "/voice/steps/roujiamo-3.mp3": {
+    "size": 34604,
+    "parts": [
+      {
+        "key": "voice/roujiamo-3.mp3",
+        "size": 34604
+      }
+    ]
+  },
+  "/voice/steps/roujiamo-2.mp3": {
+    "size": 38636,
+    "parts": [
+      {
+        "key": "voice/roujiamo-2.mp3",
+        "size": 38636
+      }
+    ]
+  },
+  "/voice/steps/salted-duck-1.mp3": {
+    "size": 33068,
+    "parts": [
+      {
+        "key": "voice/salted-duck-1.mp3",
+        "size": 33068
+      }
+    ]
+  },
+  "/voice/steps/salted-duck-2.mp3": {
+    "size": 27116,
+    "parts": [
+      {
+        "key": "voice/salted-duck-2.mp3",
+        "size": 27116
+      }
+    ]
+  },
+  "/voice/steps/salted-duck-3.mp3": {
+    "size": 28844,
+    "parts": [
+      {
+        "key": "voice/salted-duck-3.mp3",
+        "size": 28844
+      }
+    ]
+  },
+  "/voice/steps/shengjian-1.mp3": {
+    "size": 23468,
+    "parts": [
+      {
+        "key": "voice/shengjian-1.mp3",
+        "size": 23468
+      }
+    ]
+  },
+  "/voice/steps/shengjian-2.mp3": {
+    "size": 24620,
+    "parts": [
+      {
+        "key": "voice/shengjian-2.mp3",
+        "size": 24620
+      }
+    ]
+  },
+  "/voice/steps/shengjian-3.mp3": {
+    "size": 29420,
+    "parts": [
+      {
+        "key": "voice/shengjian-3.mp3",
+        "size": 29420
+      }
+    ]
+  },
+  "/voice/steps/shumai-1.mp3": {
+    "size": 29228,
+    "parts": [
+      {
+        "key": "voice/shumai-1.mp3",
+        "size": 29228
+      }
+    ]
+  },
+  "/voice/steps/shumai-2.mp3": {
+    "size": 37676,
+    "parts": [
+      {
+        "key": "voice/shumai-2.mp3",
+        "size": 37676
+      }
+    ]
+  },
+  "/voice/steps/shumai-3.mp3": {
+    "size": 25004,
+    "parts": [
+      {
+        "key": "voice/shumai-3.mp3",
+        "size": 25004
+      }
+    ]
+  },
+  "/voice/steps/siwawa-1.mp3": {
+    "size": 30188,
+    "parts": [
+      {
+        "key": "voice/siwawa-1.mp3",
+        "size": 30188
+      }
+    ]
+  },
+  "/voice/steps/siwawa-3.mp3": {
+    "size": 26732,
+    "parts": [
+      {
+        "key": "voice/siwawa-3.mp3",
+        "size": 26732
+      }
+    ]
+  },
+  "/voice/steps/siwawa-2.mp3": {
+    "size": 27116,
+    "parts": [
+      {
+        "key": "voice/siwawa-2.mp3",
+        "size": 27116
+      }
+    ]
+  },
+  "/voice/steps/spicy-noodle-1.mp3": {
+    "size": 28076,
+    "parts": [
+      {
+        "key": "voice/spicy-noodle-1.mp3",
+        "size": 28076
+      }
+    ]
+  },
+  "/voice/steps/spicy-noodle-2.mp3": {
+    "size": 23852,
+    "parts": [
+      {
+        "key": "voice/spicy-noodle-2.mp3",
+        "size": 23852
+      }
+    ]
+  },
+  "/voice/steps/spicy-noodle-3.mp3": {
+    "size": 80492,
+    "parts": [
+      {
+        "key": "voice/spicy-noodle-3-186.mp3",
+        "size": 80492
+      }
+    ]
+  },
+  "/voice/steps/springroll-1.mp3": {
+    "size": 37676,
+    "parts": [
+      {
+        "key": "voice/springroll-1.mp3",
+        "size": 37676
+      }
+    ]
+  },
+  "/voice/steps/springroll-2.mp3": {
+    "size": 25964,
+    "parts": [
+      {
+        "key": "voice/springroll-2.mp3",
+        "size": 25964
+      }
+    ]
+  },
+  "/voice/steps/springroll-3.mp3": {
+    "size": 34988,
+    "parts": [
+      {
+        "key": "voice/springroll-3.mp3",
+        "size": 34988
+      }
+    ]
+  },
+  "/voice/steps/stinky-fish-1.mp3": {
+    "size": 27116,
+    "parts": [
+      {
+        "key": "voice/stinky-fish-1.mp3",
+        "size": 27116
+      }
+    ]
+  },
+  "/voice/steps/stinky-fish-2.mp3": {
+    "size": 23276,
+    "parts": [
+      {
+        "key": "voice/stinky-fish-2.mp3",
+        "size": 23276
+      }
+    ]
+  },
+  "/voice/steps/stinky-fish-3.mp3": {
+    "size": 28268,
+    "parts": [
+      {
+        "key": "voice/stinky-fish-3.mp3",
+        "size": 28268
+      }
+    ]
+  },
+  "/voice/steps/stir-noodle-1.mp3": {
+    "size": 29996,
+    "parts": [
+      {
+        "key": "voice/stir-noodle-1.mp3",
+        "size": 29996
+      }
+    ]
+  },
+  "/voice/steps/stir-noodle-3.mp3": {
+    "size": 31340,
+    "parts": [
+      {
+        "key": "voice/stir-noodle-3.mp3",
+        "size": 31340
+      }
+    ]
+  },
+  "/voice/steps/stir-noodle-2.mp3": {
+    "size": 20972,
+    "parts": [
+      {
+        "key": "voice/stir-noodle-2.mp3",
+        "size": 20972
+      }
+    ]
+  },
+  "/voice/steps/suanlafen-1.mp3": {
+    "size": 72428,
+    "parts": [
+      {
+        "key": "voice/suanlafen-1-186.mp3",
+        "size": 72428
+      }
+    ]
+  },
+  "/voice/steps/suanlafen-3.mp3": {
+    "size": 76652,
+    "parts": [
+      {
+        "key": "voice/suanlafen-3-186.mp3",
+        "size": 76652
+      }
+    ]
+  },
+  "/voice/steps/suanlafen-2.mp3": {
+    "size": 79916,
+    "parts": [
+      {
+        "key": "voice/suanlafen-2-186.mp3",
+        "size": 79916
+      }
+    ]
+  },
+  "/voice/steps/sweet-carp-1.mp3": {
+    "size": 30572,
+    "parts": [
+      {
+        "key": "voice/sweet-carp-1.mp3",
+        "size": 30572
+      }
+    ]
+  },
+  "/voice/steps/sweet-carp-2.mp3": {
+    "size": 33836,
+    "parts": [
+      {
+        "key": "voice/sweet-carp-2.mp3",
+        "size": 33836
+      }
+    ]
+  },
+  "/voice/steps/sweet-carp-3.mp3": {
+    "size": 26924,
+    "parts": [
+      {
+        "key": "voice/sweet-carp-3.mp3",
+        "size": 26924
+      }
+    ]
+  },
+  "/voice/steps/tanghulu-1.mp3": {
+    "size": 40172,
+    "parts": [
+      {
+        "key": "voice/tanghulu-1.mp3",
+        "size": 40172
+      }
+    ]
+  },
+  "/voice/steps/tanghulu-2.mp3": {
+    "size": 26924,
+    "parts": [
+      {
+        "key": "voice/tanghulu-2.mp3",
+        "size": 26924
+      }
+    ]
+  },
+  "/voice/steps/tanghulu-3.mp3": {
+    "size": 32108,
+    "parts": [
+      {
+        "key": "voice/tanghulu-3.mp3",
+        "size": 32108
+      }
+    ]
+  },
+  "/voice/steps/tangyuan-1.mp3": {
+    "size": 66092,
+    "parts": [
+      {
+        "key": "voice/tangyuan-1.mp3",
+        "size": 66092
+      }
+    ]
+  },
+  "/voice/steps/tangyuan-2.mp3": {
+    "size": 62828,
+    "parts": [
+      {
+        "key": "voice/tangyuan-2.mp3",
+        "size": 62828
+      }
+    ]
+  },
+  "/voice/steps/tsampa-1.mp3": {
+    "size": 26732,
+    "parts": [
+      {
+        "key": "voice/tsampa-1.mp3",
+        "size": 26732
+      }
+    ]
+  },
+  "/voice/steps/tsampa-2.mp3": {
+    "size": 24620,
+    "parts": [
+      {
+        "key": "voice/tsampa-2.mp3",
+        "size": 24620
+      }
+    ]
+  },
+  "/voice/steps/tsampa-3.mp3": {
+    "size": 27116,
+    "parts": [
+      {
+        "key": "voice/tsampa-3.mp3",
+        "size": 27116
+      }
+    ]
+  },
+  "/voice/steps/wenchang-1.mp3": {
+    "size": 19820,
+    "parts": [
+      {
+        "key": "voice/wenchang-1.mp3",
+        "size": 19820
+      }
+    ]
+  },
+  "/voice/steps/wenchang-2.mp3": {
+    "size": 28076,
+    "parts": [
+      {
+        "key": "voice/wenchang-2.mp3",
+        "size": 28076
+      }
+    ]
+  },
+  "/voice/steps/wenchang-3.mp3": {
+    "size": 26348,
+    "parts": [
+      {
+        "key": "voice/wenchang-3.mp3",
+        "size": 26348
+      }
+    ]
+  },
+  "/voice/steps/wok-1.mp3": {
+    "size": 53036,
+    "parts": [
+      {
+        "key": "voice/wok-1.mp3",
+        "size": 53036
+      }
+    ]
+  },
+  "/voice/steps/wok-2.mp3": {
+    "size": 41900,
+    "parts": [
+      {
+        "key": "voice/wok-2.mp3",
+        "size": 41900
+      }
+    ]
+  },
+  "/voice/steps/wok-4.mp3": {
+    "size": 41708,
+    "parts": [
+      {
+        "key": "voice/wok-4.mp3",
+        "size": 41708
+      }
+    ]
+  },
+  "/voice/steps/wok-3.mp3": {
+    "size": 48044,
+    "parts": [
+      {
+        "key": "voice/wok-3.mp3",
+        "size": 48044
+      }
+    ]
+  },
+  "/voice/steps/wok-prawn-1.mp3": {
+    "size": 32492,
+    "parts": [
+      {
+        "key": "voice/wok-prawn-1.mp3",
+        "size": 32492
+      }
+    ]
+  },
+  "/voice/steps/wok-prawn-3.mp3": {
+    "size": 23852,
+    "parts": [
+      {
+        "key": "voice/wok-prawn-3.mp3",
+        "size": 23852
+      }
+    ]
+  },
+  "/voice/steps/wok-prawn-2.mp3": {
+    "size": 37100,
+    "parts": [
+      {
+        "key": "voice/wok-prawn-2.mp3",
+        "size": 37100
+      }
+    ]
+  },
+  "/voice/steps/wonton-1.mp3": {
+    "size": 48620,
+    "parts": [
+      {
+        "key": "voice/wonton-1.mp3",
+        "size": 48620
+      }
+    ]
+  },
+  "/voice/steps/wonton-2.mp3": {
+    "size": 57068,
+    "parts": [
+      {
+        "key": "voice/wonton-2.mp3",
+        "size": 57068
+      }
+    ]
+  },
+  "/voice/steps/wonton-3.mp3": {
+    "size": 64556,
+    "parts": [
+      {
+        "key": "voice/wonton-3.mp3",
+        "size": 64556
+      }
+    ]
+  },
+  "/voice/steps/xiaolong-1.mp3": {
+    "size": 39596,
+    "parts": [
+      {
+        "key": "voice/xiaolong-1.mp3",
+        "size": 39596
+      }
+    ]
+  },
+  "/voice/steps/xiaolong-2.mp3": {
+    "size": 31916,
+    "parts": [
+      {
+        "key": "voice/xiaolong-2.mp3",
+        "size": 31916
+      }
+    ]
+  },
+  "/voice/steps/xiaolong-3.mp3": {
+    "size": 50540,
+    "parts": [
+      {
+        "key": "voice/xiaolong-3.mp3",
+        "size": 50540
+      }
+    ]
+  },
+  "/voice/steps/xiaolong-4.mp3": {
+    "size": 51116,
+    "parts": [
+      {
+        "key": "voice/xiaolong-4.mp3",
+        "size": 51116
+      }
+    ]
+  },
+  "/voice/steps/yunnan-1.mp3": {
+    "size": 34412,
+    "parts": [
+      {
+        "key": "voice/yunnan-1.mp3",
+        "size": 34412
+      }
+    ]
+  },
+  "/voice/steps/yunnan-2.mp3": {
+    "size": 35372,
+    "parts": [
+      {
+        "key": "voice/yunnan-2.mp3",
+        "size": 35372
+      }
+    ]
+  },
+  "/voice/steps/zhajiang-1.mp3": {
+    "size": 16364,
+    "parts": [
+      {
+        "key": "voice/zhajiang-1.mp3",
+        "size": 16364
+      }
+    ]
+  },
+  "/voice/steps/yunnan-3.mp3": {
+    "size": 48812,
+    "parts": [
+      {
+        "key": "voice/yunnan-3.mp3",
+        "size": 48812
+      }
+    ]
+  },
+  "/voice/steps/zhajiang-2.mp3": {
+    "size": 88364,
+    "parts": [
+      {
+        "key": "voice/zhajiang-2-186.mp3",
+        "size": 88364
+      }
+    ]
+  },
+  "/voice/steps/zongzi-1.mp3": {
+    "size": 58604,
+    "parts": [
+      {
+        "key": "voice/zongzi-1.mp3",
+        "size": 58604
+      }
+    ]
+  },
+  "/voice/steps/zhajiang-3.mp3": {
+    "size": 33452,
+    "parts": [
+      {
+        "key": "voice/zhajiang-3.mp3",
+        "size": 33452
+      }
+    ]
+  },
+  "/voice/steps/zongzi-2.mp3": {
+    "size": 62444,
+    "parts": [
+      {
+        "key": "voice/zongzi-2.mp3",
+        "size": 62444
+      }
+    ]
+  },
+  "/voice/steps/zongzi-3.mp3": {
+    "size": 64940,
+    "parts": [
+      {
+        "key": "voice/zongzi-3.mp3",
+        "size": 64940
+      }
+    ]
+  },
+  "/media/segment-duck-1-186-verified.mp4": {
+    "size": 1809803,
+    "parts": [
+      {
+        "key": "video/segment-duck-1-186-verified.mp4",
+        "size": 1809803
+      }
+    ]
+  },
+  "/media/segment-knife-2-186-verified.mp4": {
+    "size": 713764,
+    "parts": [
+      {
+        "key": "video/segment-knife-2-186-verified.mp4",
+        "size": 713764
+      }
+    ]
+  },
+  "/media/segment-duck-3-186-verified.mp4": {
+    "size": 1495080,
+    "parts": [
+      {
+        "key": "video/segment-duck-3-186-verified.mp4",
+        "size": 1495080
+      }
+    ]
+  },
+  "/media/segment-duck-2-186-verified.mp4": {
+    "size": 514244,
+    "parts": [
+      {
+        "key": "video/segment-duck-2-186-verified.mp4",
+        "size": 514244
+      }
+    ]
+  },
+  "/media/segment-knife-3-186-verified.mp4": {
+    "size": 519540,
+    "parts": [
+      {
+        "key": "video/segment-knife-3-186-verified.mp4",
+        "size": 519540
+      }
+    ]
+  },
+  "/media/segment-knife-4-186-verified.mp4": {
+    "size": 1043657,
+    "parts": [
+      {
+        "key": "video/segment-knife-4-186-verified.mp4",
+        "size": 1043657
+      }
+    ]
+  },
+  "/media/segment-kungpao-2-186-verified.mp4": {
+    "size": 2109975,
+    "parts": [
+      {
+        "key": "video/segment-kungpao-2-186-verified.mp4",
+        "size": 2109975
+      }
+    ]
+  },
+  "/media/segment-kungpao-3-186-verified.mp4": {
+    "size": 2263729,
+    "parts": [
+      {
+        "key": "video/segment-kungpao-3-186-verified.mp4",
+        "size": 2263729
+      }
+    ]
+  },
+  "/media/segment-fuzhou-1-186-verified.mp4": {
+    "size": 1746105,
+    "parts": [
+      {
+        "key": "video/segment-fuzhou-1-186-verified.mp4",
+        "size": 1746105
+      }
+    ]
+  },
+  "/media/segment-fuzhou-2-186-verified.mp4": {
+    "size": 420572,
+    "parts": [
+      {
+        "key": "video/segment-fuzhou-2-186-verified.mp4",
+        "size": 420572
+      }
+    ]
+  },
+  "/media/segment-yunnan-1-186-verified.mp4": {
+    "size": 959500,
+    "parts": [
+      {
+        "key": "video/segment-yunnan-1-186-verified.mp4",
+        "size": 959500
+      }
+    ]
+  },
+  "/media/segment-fuzhou-3-186-verified.mp4": {
+    "size": 1179129,
+    "parts": [
+      {
+        "key": "video/segment-fuzhou-3-186-verified.mp4",
+        "size": 1179129
+      }
+    ]
+  },
+  "/media/segment-yunnan-2-186-verified.mp4": {
+    "size": 1568267,
+    "parts": [
+      {
+        "key": "video/segment-yunnan-2-186-verified.mp4",
+        "size": 1568267
+      }
+    ]
+  },
+  "/media/segment-spicy-noodle-3-186-verified.mp4": {
+    "size": 1118600,
+    "parts": [
+      {
+        "key": "video/segment-spicy-noodle-3-186-verified.mp4",
+        "size": 1118600
+      }
+    ]
+  },
+  "/media/segment-yunnan-3-186-verified.mp4": {
+    "size": 1660492,
+    "parts": [
+      {
+        "key": "video/segment-yunnan-3-186-verified.mp4",
+        "size": 1660492
+      }
+    ]
+  },
+  "/media/segment-braised-tofu-2-186-verified.mp4": {
+    "size": 1749080,
+    "parts": [
+      {
+        "key": "video/segment-braised-tofu-2-186-verified.mp4",
+        "size": 1749080
+      }
+    ]
+  },
+  "/media/segment-braised-tofu-3-186-verified.mp4": {
+    "size": 1232942,
+    "parts": [
+      {
+        "key": "video/segment-braised-tofu-3-186-verified.mp4",
+        "size": 1232942
+      }
+    ]
+  },
+  "/media/segment-char-siu-noodle-3-186-verified.mp4": {
+    "size": 1151461,
+    "parts": [
+      {
+        "key": "video/segment-char-siu-noodle-3-186-verified.mp4",
+        "size": 1151461
+      }
+    ]
+  },
+  "/media/segment-luosifen-2-186-verified.mp4": {
+    "size": 1025148,
+    "parts": [
+      {
+        "key": "video/segment-luosifen-2-186-verified.mp4",
+        "size": 1025148
+      }
+    ]
+  },
+  "/media/segment-luosifen-3-186-verified.mp4": {
+    "size": 623857,
+    "parts": [
+      {
+        "key": "video/segment-luosifen-3-186-verified.mp4",
+        "size": 623857
+      }
+    ]
+  },
+  "/media/segment-guobaorou-1-186-verified.mp4": {
+    "size": 2256705,
+    "parts": [
+      {
+        "key": "video/segment-guobaorou-1-186-verified.mp4",
+        "size": 2256705
+      }
+    ]
+  },
+  "/media/segment-guobaorou-2-186-verified.mp4": {
+    "size": 2561000,
+    "parts": [
+      {
+        "key": "video/segment-guobaorou-2-186-verified.mp4",
+        "size": 2561000
+      }
+    ]
+  },
+  "/media/segment-guobaorou-3-186-verified.mp4": {
+    "size": 2385776,
+    "parts": [
+      {
+        "key": "video/segment-guobaorou-3-186-verified.mp4",
+        "size": 2385776
+      }
+    ]
+  },
+  "/media/segment-huimian-2-186-verified.mp4": {
+    "size": 765727,
+    "parts": [
+      {
+        "key": "video/segment-huimian-2-186-verified.mp4",
+        "size": 765727
+      }
+    ]
+  },
+  "/media/segment-huimian-3-186-verified.mp4": {
+    "size": 1466044,
+    "parts": [
+      {
+        "key": "video/segment-huimian-3-186-verified.mp4",
+        "size": 1466044
+      }
+    ]
+  },
+  "/media/segment-fish-chili-2-186-verified.mp4": {
+    "size": 1654379,
+    "parts": [
+      {
+        "key": "video/segment-fish-chili-2-186-verified.mp4",
+        "size": 1654379
+      }
+    ]
+  },
+  "/media/segment-reganmian-3-186-verified.mp4": {
+    "size": 956142,
+    "parts": [
+      {
+        "key": "video/segment-reganmian-3-186-verified.mp4",
+        "size": 956142
+      }
+    ]
+  },
+  "/media/segment-fish-chili-1-186-verified.mp4": {
+    "size": 2418981,
+    "parts": [
+      {
+        "key": "video/segment-fish-chili-1-186-verified.mp4",
+        "size": 2418981
+      }
+    ]
+  },
+  "/media/segment-fish-chili-3-186-verified.mp4": {
+    "size": 2538894,
+    "parts": [
+      {
+        "key": "video/segment-fish-chili-3-186-verified.mp4",
+        "size": 2538894
+      }
+    ]
+  },
+  "/media/segment-menzi-1-186-verified.mp4": {
+    "size": 874727,
+    "parts": [
+      {
+        "key": "video/segment-menzi-1-186-verified.mp4",
+        "size": 874727
+      }
+    ]
+  },
+  "/media/segment-menzi-3-186-verified.mp4": {
+    "size": 626359,
+    "parts": [
+      {
+        "key": "video/segment-menzi-3-186-verified.mp4",
+        "size": 626359
+      }
+    ]
+  },
+  "/media/segment-cold-noodle-1-186-verified.mp4": {
+    "size": 1231020,
+    "parts": [
+      {
+        "key": "video/segment-cold-noodle-1-186-verified.mp4",
+        "size": 1231020
+      }
+    ]
+  },
+  "/media/segment-menzi-2-186-verified.mp4": {
+    "size": 610602,
+    "parts": [
+      {
+        "key": "video/segment-menzi-2-186-verified.mp4",
+        "size": 610602
+      }
+    ]
+  },
+  "/media/segment-cold-noodle-2-186-verified.mp4": {
+    "size": 670270,
+    "parts": [
+      {
+        "key": "video/segment-cold-noodle-2-186-verified.mp4",
+        "size": 670270
+      }
+    ]
+  },
+  "/media/segment-cold-noodle-3-186-verified.mp4": {
+    "size": 780297,
+    "parts": [
+      {
+        "key": "video/segment-cold-noodle-3-186-verified.mp4",
+        "size": 780297
+      }
+    ]
+  },
+  "/media/segment-huoshao-3-186-verified.mp4": {
+    "size": 557707,
+    "parts": [
+      {
+        "key": "video/segment-huoshao-3-186-verified.mp4",
+        "size": 557707
+      }
+    ]
+  },
+  "/media/segment-huoshao-1-186-verified.mp4": {
+    "size": 1982079,
+    "parts": [
+      {
+        "key": "video/segment-huoshao-1-186-verified.mp4",
+        "size": 1982079
+      }
+    ]
+  },
+  "/media/segment-huoshao-2-186-verified.mp4": {
+    "size": 2262788,
+    "parts": [
+      {
+        "key": "video/segment-huoshao-2-186-verified.mp4",
+        "size": 2262788
+      }
+    ]
+  },
+  "/media/segment-milk-tea-1-186-verified.mp4": {
+    "size": 1019423,
+    "parts": [
+      {
+        "key": "video/segment-milk-tea-1-186-verified.mp4",
+        "size": 1019423
+      }
+    ]
+  },
+  "/media/segment-stinky-fish-2-186-verified.mp4": {
+    "size": 2001549,
+    "parts": [
+      {
+        "key": "video/segment-stinky-fish-2-186-verified.mp4",
+        "size": 2001549
+      }
+    ]
+  },
+  "/media/segment-stinky-fish-1-186-verified.mp4": {
+    "size": 1810243,
+    "parts": [
+      {
+        "key": "video/segment-stinky-fish-1-186-verified.mp4",
+        "size": 1810243
+      }
+    ]
+  },
+  "/media/segment-stinky-fish-3-186-verified.mp4": {
+    "size": 1887530,
+    "parts": [
+      {
+        "key": "video/segment-stinky-fish-3-186-verified.mp4",
+        "size": 1887530
+      }
+    ]
+  },
+  "/media/segment-jiangxi-rice-1-186-verified.mp4": {
+    "size": 704606,
+    "parts": [
+      {
+        "key": "video/segment-jiangxi-rice-1-186-verified.mp4",
+        "size": 704606
+      }
+    ]
+  },
+  "/media/segment-jiangxi-rice-2-186-verified.mp4": {
+    "size": 728906,
+    "parts": [
+      {
+        "key": "video/segment-jiangxi-rice-2-186-verified.mp4",
+        "size": 728906
+      }
+    ]
+  },
+  "/media/segment-jiangxi-rice-3-186-verified.mp4": {
+    "size": 1092864,
+    "parts": [
+      {
+        "key": "video/segment-jiangxi-rice-3-186-verified.mp4",
+        "size": 1092864
+      }
+    ]
+  },
+  "/media/segment-sweet-carp-1-186-verified.mp4": {
+    "size": 1725030,
+    "parts": [
+      {
+        "key": "video/segment-sweet-carp-1-186-verified.mp4",
+        "size": 1725030
+      }
+    ]
+  },
+  "/media/segment-sweet-carp-3-186-verified.mp4": {
+    "size": 1525257,
+    "parts": [
+      {
+        "key": "video/segment-sweet-carp-3-186-verified.mp4",
+        "size": 1525257
+      }
+    ]
+  },
+  "/media/segment-wenchang-1-186-verified.mp4": {
+    "size": 1533810,
+    "parts": [
+      {
+        "key": "video/segment-wenchang-1-186-verified.mp4",
+        "size": 1533810
+      }
+    ]
+  },
+  "/media/segment-wenchang-2-186-verified.mp4": {
+    "size": 872821,
+    "parts": [
+      {
+        "key": "video/segment-wenchang-2-186-verified.mp4",
+        "size": 872821
+      }
+    ]
+  },
+  "/media/segment-siwawa-1-186-verified.mp4": {
+    "size": 726539,
+    "parts": [
+      {
+        "key": "video/segment-siwawa-1-186-verified.mp4",
+        "size": 726539
+      }
+    ]
+  },
+  "/media/segment-wenchang-3-186-verified.mp4": {
+    "size": 1252850,
+    "parts": [
+      {
+        "key": "video/segment-wenchang-3-186-verified.mp4",
+        "size": 1252850
+      }
+    ]
+  },
+  "/media/segment-siwawa-2-186-verified.mp4": {
+    "size": 1464736,
+    "parts": [
+      {
+        "key": "video/segment-siwawa-2-186-verified.mp4",
+        "size": 1464736
+      }
+    ]
+  },
+  "/media/segment-siwawa-3-186-verified.mp4": {
+    "size": 994340,
+    "parts": [
+      {
+        "key": "video/segment-siwawa-3-186-verified.mp4",
+        "size": 994340
+      }
+    ]
+  },
+  "/media/segment-tsampa-1-186-verified.mp4": {
+    "size": 2081609,
+    "parts": [
+      {
+        "key": "video/segment-tsampa-1-186-verified.mp4",
+        "size": 2081609
+      }
+    ]
+  },
+  "/media/segment-qinghai-3-186-verified.mp4": {
+    "size": 1152190,
+    "parts": [
+      {
+        "key": "video/segment-qinghai-3-186-verified.mp4",
+        "size": 1152190
+      }
+    ]
+  },
+  "/media/segment-qinghai-2-186-verified.mp4": {
+    "size": 778332,
+    "parts": [
+      {
+        "key": "video/segment-qinghai-2-186-verified.mp4",
+        "size": 778332
+      }
+    ]
+  },
+  "/media/segment-mutton-1-186-verified.mp4": {
+    "size": 877841,
+    "parts": [
+      {
+        "key": "video/segment-mutton-1-186-verified.mp4",
+        "size": 877841
+      }
+    ]
+  },
+  "/media/segment-mutton-2-186-verified.mp4": {
+    "size": 904598,
+    "parts": [
+      {
+        "key": "video/segment-mutton-2-186-verified.mp4",
+        "size": 904598
+      }
+    ]
+  },
+  "/media/segment-mutton-3-186-verified.mp4": {
+    "size": 1425387,
+    "parts": [
+      {
+        "key": "video/segment-mutton-3-186-verified.mp4",
+        "size": 1425387
+      }
+    ]
+  },
+  "/media/segment-pineapple-bun-3-186-verified.mp4": {
+    "size": 511906,
+    "parts": [
+      {
+        "key": "video/segment-pineapple-bun-3-186-verified.mp4",
+        "size": 511906
+      }
+    ]
+  },
+  "/media/segment-pineapple-bun-2-186-verified.mp4": {
+    "size": 812847,
+    "parts": [
+      {
+        "key": "video/segment-pineapple-bun-2-186-verified.mp4",
+        "size": 812847
+      }
+    ]
+  },
+  "/media/segment-dandan-1-186-verified.mp4": {
+    "size": 1279329,
+    "parts": [
+      {
+        "key": "video/segment-dandan-1-186-verified.mp4",
+        "size": 1279329
+      }
+    ]
+  },
+  "/media/segment-dandan-3-186-verified.mp4": {
+    "size": 1211854,
+    "parts": [
+      {
+        "key": "video/segment-dandan-3-186-verified.mp4",
+        "size": 1211854
+      }
+    ]
+  },
+  "/media/segment-buddha-2-186-verified.mp4": {
+    "size": 641473,
+    "parts": [
+      {
+        "key": "video/segment-buddha-2-186-verified.mp4",
+        "size": 641473
+      }
+    ]
+  },
+  "/media/segment-buddha-1-186-verified.mp4": {
+    "size": 2578983,
+    "parts": [
+      {
+        "key": "video/segment-buddha-1-186-verified.mp4",
+        "size": 2578983
+      }
+    ]
+  },
+  "/media/segment-buddha-3-186-verified.mp4": {
+    "size": 2797067,
+    "parts": [
+      {
+        "key": "video/segment-buddha-3-186-verified.mp4",
+        "size": 2797067
+      }
+    ]
+  },
+  "/media/segment-salted-duck-2-186-verified.mp4": {
+    "size": 1038931,
+    "parts": [
+      {
+        "key": "video/segment-salted-duck-2-186-verified.mp4",
+        "size": 1038931
+      }
+    ]
+  },
+  "/media/segment-salted-duck-1-186-verified.mp4": {
+    "size": 1228567,
+    "parts": [
+      {
+        "key": "video/segment-salted-duck-1-186-verified.mp4",
+        "size": 1228567
+      }
+    ]
+  },
+  "/media/segment-dongpo-1-186-verified.mp4": {
+    "size": 1156288,
+    "parts": [
+      {
+        "key": "video/segment-dongpo-1-186-verified.mp4",
+        "size": 1156288
+      }
+    ]
+  },
+  "/media/segment-salted-duck-3-186-verified.mp4": {
+    "size": 1106389,
+    "parts": [
+      {
+        "key": "video/segment-salted-duck-3-186-verified.mp4",
+        "size": 1106389
+      }
+    ]
+  },
+  "/media/segment-dongpo-2-186-verified.mp4": {
+    "size": 2347253,
+    "parts": [
+      {
+        "key": "video/segment-dongpo-2-186-verified.mp4",
+        "size": 2347253
+      }
+    ]
+  },
+  "/media/segment-dongpo-3-186-verified.mp4": {
+    "size": 3659644,
+    "parts": [
+      {
+        "key": "video/segment-dongpo-3-186-verified.mp4",
+        "size": 3659644
+      }
+    ]
+  },
+  "/media/segment-shengjian-3-186-verified.mp4": {
+    "size": 3042280,
+    "parts": [
+      {
+        "key": "video/segment-shengjian-3-186-verified.mp4",
+        "size": 3042280
+      }
+    ]
+  },
+  "/media/segment-suanlafen-1-186-verified.mp4": {
+    "size": 851796,
+    "parts": [
+      {
+        "key": "video/segment-suanlafen-1-186-verified.mp4",
+        "size": 851796
+      }
+    ]
+  },
+  "/media/segment-suanlafen-2-186-verified.mp4": {
+    "size": 573373,
+    "parts": [
+      {
+        "key": "video/segment-suanlafen-2-186-verified.mp4",
+        "size": 573373
+      }
+    ]
+  },
+  "/media/segment-suanlafen-3-186-verified.mp4": {
+    "size": 1352148,
+    "parts": [
+      {
+        "key": "video/segment-suanlafen-3-186-verified.mp4",
+        "size": 1352148
+      }
+    ]
+  },
+  "/media/segment-zhajiang-2-186-verified.mp4": {
+    "size": 1090762,
+    "parts": [
+      {
+        "key": "video/segment-zhajiang-2-186-verified.mp4",
+        "size": 1090762
+      }
+    ]
+  }
+}

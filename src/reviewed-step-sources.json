@@ -1,0 +1,1344 @@
+{
+  "lanzhou-1": {
+    "sourceMedia": "mix-dough-video",
+    "start": 2.0,
+    "end": 13.0,
+    "match": "T",
+    "observation": "面粉和水混合的真实动作，展示面坯制备前段。"
+  },
+  "lanzhou-2": {
+    "sourceMedia": "lamian-video",
+    "start": 1.0,
+    "end": 8.0,
+    "match": "D",
+    "observation": "手工拉面时面坯整理和双手伸展。"
+  },
+  "lanzhou-3": {
+    "sourceMedia": "lamian-video",
+    "start": 9.0,
+    "end": 20.5,
+    "match": "D",
+    "observation": "真实手工拉面连续抻拉，面条逐步细分。"
+  },
+  "lanzhou-4": {
+    "sourceMedia": "noodle-water-verified",
+    "start": 2.0,
+    "end": 12.0,
+    "match": "T",
+    "observation": "小麦面条入锅后拨散和熟化的实际操作。"
+  },
+  "xiaolong-1": {
+    "sourceMedia": "rolling-video",
+    "start": 0.0,
+    "end": 5.5,
+    "match": "T",
+    "observation": "真实圆形面皮擀制动作，展示面皮制胚的共用手法。"
+  },
+  "wok-1": {
+    "sourceMedia": "wok-prep-verified",
+    "start": 1.0,
+    "end": 13.0,
+    "match": "D",
+    "observation": "实际中式炒制前的蒜料切配。"
+  },
+  "wok-2": {
+    "sourceMedia": "wok-video",
+    "start": 2.0,
+    "end": 13.0,
+    "match": "D",
+    "observation": "实际炒锅中食材投料和初炒。"
+  },
+  "wok-3": {
+    "sourceMedia": "wok-video",
+    "start": 22.0,
+    "end": 36.0,
+    "match": "D",
+    "observation": "实际中式炒锅锅铲翻动，食材持续接触锅面。"
+  },
+  "wok-4": {
+    "sourceMedia": "wok-video",
+    "start": 59.0,
+    "end": 71.0,
+    "match": "D",
+    "observation": "锅内烹调末段，观察汁液与食材受热状态。"
+  },
+  "peng-1": {
+    "sourceMedia": "peng-video",
+    "start": 0.0,
+    "end": 4.5,
+    "match": "D",
+    "observation": "彭州真实面食挤压设备、面料与操作者。"
+  },
+  "peng-2": {
+    "sourceMedia": "peng-video",
+    "start": 3.5,
+    "end": 8.8,
+    "match": "D",
+    "observation": "真实挤压面食成形过程。"
+  },
+  "peng-3": {
+    "sourceMedia": "peng-video",
+    "start": 8.0,
+    "end": 13.0,
+    "match": "D",
+    "observation": "真实面条出条及承接动作。"
+  },
+  "mapo-1": {
+    "sourceMedia": "reviewed-source-mapo-wanggang",
+    "ranges": [
+      [
+        4,
+        13
+      ],
+      [
+        14,
+        26
+      ]
+    ],
+    "match": "D",
+    "observation": "王刚厨师长实际切嫩豆腐为整齐方块，放入碗内并倒入热盐水浸泡，用筷子观察豆腐完整度。",
+    "revision": "wanggang"
+  },
+  "dimsum-1": {
+    "sourceMedia": "rolling-video",
+    "start": 0.0,
+    "end": 5.5,
+    "match": "T",
+    "observation": "真实中式点心共用的圆形面皮擀制。"
+  },
+  "dimsum-2": {
+    "sourceMedia": "filling-video",
+    "start": 1.0,
+    "end": 12.0,
+    "match": "T",
+    "observation": "实际面点包入馅料，展示托皮和包馅动作。"
+  },
+  "dimsum-3": {
+    "sourceMedia": "dumpling-steam",
+    "start": 1.0,
+    "end": 10.5,
+    "match": "T",
+    "observation": "实际面点入竹制蒸笼，观察夹持与排布。"
+  },
+  "fried-rice-2": {
+    "sourceMedia": "rice-wok-video",
+    "start": 0.4,
+    "end": 7.0,
+    "match": "D",
+    "observation": "实际炒饭的旺火翻炒与米粒拨散。"
+  },
+  "fried-rice-3": {
+    "sourceMedia": "rice-finished-verified",
+    "start": 0.2,
+    "end": 14.0,
+    "match": "D",
+    "observation": "真实火腿蛋炒饭的米粒、配料和成品色泽。"
+  },
+  "zongzi-1": {
+    "sourceMedia": "zongzi-prep-verified",
+    "start": 1.5,
+    "end": 9.0,
+    "match": "D",
+    "observation": "实际糯米、粽叶和馅料准备。"
+  },
+  "zongzi-2": {
+    "sourceMedia": "zongzi-prep-verified",
+    "start": 9.0,
+    "end": 25.5,
+    "match": "D",
+    "observation": "实际折叶形成容器，加入糯米和馅料。"
+  },
+  "zongzi-3": {
+    "sourceMedia": "zongzi-prep-verified",
+    "start": 26.0,
+    "end": 38.0,
+    "match": "D",
+    "observation": "实际粽叶收拢、折边并以绳束固定。"
+  },
+  "wonton-1": {
+    "sourceMedia": "wonton-prep-verified",
+    "start": 1.0,
+    "end": 11.0,
+    "match": "D",
+    "observation": "实际馄饨皮摆平、置馅和皮面状态。"
+  },
+  "wonton-2": {
+    "sourceMedia": "wonton-prep-verified",
+    "start": 13.0,
+    "end": 31.0,
+    "match": "D",
+    "observation": "实际馄饨折合、按压封口和两端成形。"
+  },
+  "wonton-3": {
+    "sourceMedia": "wonton-boil-verified",
+    "start": 28.0,
+    "end": 54.0,
+    "match": "D",
+    "observation": "实际馄饨入汤煮制，观察沸腾和馄饨皮熟化。"
+  },
+  "buns-1": {
+    "sourceMedia": "buns-steam-verified",
+    "start": 5.0,
+    "end": 23.0,
+    "match": "T",
+    "observation": "真实中式发面面坯揉制和表面状态，展示包子制坯的共同操作。"
+  },
+  "dumpling-1": {
+    "sourceMedia": "reviewed-source-dumpling-peopo",
+    "start": 88,
+    "end": 112.5,
+    "ranges": [
+      [
+        88,
+        112.5
+      ]
+    ],
+    "match": "D",
+    "observation": "山东水饺手作教学，圆面剂在案板上转动并擀薄，可观察皮边和中心厚薄。"
+  },
+  "dumpling-2": {
+    "sourceMedia": "reviewed-source-dumpling-peopo",
+    "start": 128,
+    "end": 151.5,
+    "ranges": [
+      [
+        128,
+        151.5
+      ]
+    ],
+    "match": "D",
+    "observation": "北方水饺教学，学员在面皮内放馅并以手指沿皮边捏合。"
+  },
+  "hotpot-3": {
+    "sourceMedia": "hotpot-dip",
+    "start": 0.3,
+    "end": 7.2,
+    "match": "D",
+    "observation": "真实火锅涮食场景，观察筷子夹持和锅中状态。"
+  },
+  "springroll-3": {
+    "sourceMedia": "reviewed-source-springroll-fry",
+    "start": 0.2,
+    "end": 8.8,
+    "ranges": [
+      [
+        0.2,
+        8.8
+      ]
+    ],
+    "match": "D",
+    "observation": "真实春卷在油炸篮中炸成金黄，提升炸篮观察外皮定型和沥油。"
+  },
+  "wok-prawn-2": {
+    "sourceMedia": "reviewed-source-prawn-wok-nadin",
+    "start": 0.3,
+    "end": 17.5,
+    "ranges": [
+      [
+        0.3,
+        17.5
+      ]
+    ],
+    "match": "D",
+    "observation": "真实虾仁和青红椒等配料在中式炒锅中颠翻，可见高温炒制与配料状态。"
+  },
+  "cucumber-1": {
+    "sourceMedia": "cucumber-cut",
+    "start": 0.4,
+    "end": 8.7,
+    "match": "D",
+    "observation": "实际黄瓜在案板上的切前整理和刀工。"
+  },
+  "cucumber-2": {
+    "sourceMedia": "cucumber-dice",
+    "start": 1.0,
+    "end": 13.8,
+    "match": "D",
+    "observation": "实际黄瓜切块，观察尺寸和断面。"
+  },
+  "spicy-noodle-2": {
+    "sourceMedia": "noodle-water-verified",
+    "start": 1.5,
+    "end": 13.0,
+    "match": "T",
+    "observation": "真实小麦面条入沸水和拨散的操作。"
+  },
+  "braised-tofu-1": {
+    "sourceMedia": "tofu-cut-video",
+    "start": 9.0,
+    "end": 19.0,
+    "match": "T",
+    "observation": "真实豆腐切块，观察刀面与豆腐形态。"
+  },
+  "char-siu-noodle-2": {
+    "sourceMedia": "noodle-water-verified",
+    "start": 8.0,
+    "end": 21.5,
+    "match": "T",
+    "observation": "真实汤面煮制的共用工序，面条随沸水舒展。"
+  },
+  "stir-noodle-2": {
+    "sourceMedia": "noodle-fry-video",
+    "start": 1.0,
+    "end": 12.0,
+    "match": "D",
+    "observation": "实际锅中面条翻炒与提起铺回动作。"
+  },
+  "reganmian-1": {
+    "sourceMedia": "noodle-water-verified",
+    "start": 24.0,
+    "end": 33.5,
+    "match": "T",
+    "observation": "实际小麦面条煮熟、拨散与沥水过程。"
+  },
+  "dandan-2": {
+    "sourceMedia": "noodle-water-verified",
+    "start": 6.0,
+    "end": 17.0,
+    "match": "T",
+    "observation": "真实面条煮制过程，展示煮面的共用工序。"
+  },
+  "zhajiang-1": {
+    "sourceMedia": "cucumber-cut",
+    "start": 0.3,
+    "end": 8.7,
+    "match": "T",
+    "observation": "实际菜码中黄瓜的整理与切配。"
+  },
+  "zhajiang-3": {
+    "sourceMedia": "noodle-water-verified",
+    "start": 23.0,
+    "end": 33.5,
+    "match": "T",
+    "observation": "实际面条熟化后沥水，作为炸酱面组配前的共同操作。"
+  },
+  "tangyuan-1": {
+    "sourceMedia": "reviewed-source-tangyuan-shanghai",
+    "start": 42.8,
+    "end": 30.2,
+    "ranges": [
+      [
+        42.8,
+        46.6
+      ],
+      [
+        26.9,
+        30.2
+      ]
+    ],
+    "match": "D",
+    "observation": "上海宁波汤团店师傅整理已揉合的白色糯米粉团，并以掌指整理小份粉皮，可观察糯米团柔韧、无明显开裂的状态。加水过程未入镜。"
+  },
+  "tangyuan-2": {
+    "sourceMedia": "reviewed-source-tangyuan-shanghai",
+    "start": 30,
+    "end": 40.1,
+    "ranges": [
+      [
+        30,
+        40.1
+      ]
+    ],
+    "match": "D",
+    "observation": "汤团店师傅托住糯米粉皮，把馅料放在中央，手指收拢并搓圆；真实汤圆包制。"
+  },
+  "tangyuan-3": {
+    "sourceMedia": "reviewed-source-tangyuan-shanghai",
+    "start": 121.7,
+    "end": 155.8,
+    "ranges": [
+      [
+        121.7,
+        128.6
+      ],
+      [
+        151.8,
+        155.8
+      ]
+    ],
+    "match": "D",
+    "observation": "实际圆形汤团在沸水中浮动，师傅用勺拨动、捞入白瓷碗，观察汤圆表皮及出锅完整状态。"
+  },
+  "roujiamo-1": {
+    "sourceMedia": "reviewed-source-roujiamo-xian",
+    "start": 45.1,
+    "end": 81.8,
+    "ranges": [
+      [
+        45.1,
+        48.8
+      ],
+      [
+        77.5,
+        81.8
+      ]
+    ],
+    "match": "D",
+    "observation": "西安肉夹馍传承人团队分剂并擀制圆馍坯，观察馍坯厚薄和圆形。"
+  },
+  "roujiamo-2": {
+    "sourceMedia": "reviewed-source-roujiamo-xian",
+    "start": 49.0,
+    "end": 58.7,
+    "ranges": [
+      [
+        49.0,
+        51.8
+      ],
+      [
+        52,
+        58.7
+      ]
+    ],
+    "match": "D",
+    "observation": "实际烙馍平板翻烙圆馍，肉块进入卤锅并在熟肉案台上观察汁液。"
+  },
+  "roujiamo-3": {
+    "sourceMedia": "reviewed-source-roujiamo-xian",
+    "start": 109.6,
+    "end": 114.7,
+    "ranges": [
+      [
+        109.6,
+        114.7
+      ]
+    ],
+    "match": "D",
+    "observation": "实际将斩好的腊汁熟肉夹入剖开的圆馍，并浇入少量肉汁。"
+  },
+  "dumpling-3": {
+    "sourceMedia": "reviewed-source-dumpling-peopo",
+    "start": 181.4,
+    "end": 203.8,
+    "ranges": [
+      [
+        181.4,
+        203.8
+      ]
+    ],
+    "match": "D",
+    "observation": "手工水饺从托板滑入沸水，操作人员用勺拨动，观察饺体熟化。"
+  },
+  "xiaolong-2": {
+    "sourceMedia": "reviewed-source-xiaolong-peopo2",
+    "start": 24.9,
+    "end": 104.5,
+    "ranges": [
+      [
+        24.9,
+        27.9
+      ],
+      [
+        100.1,
+        104.5
+      ]
+    ],
+    "match": "T",
+    "observation": "台湾店家小笼包现场，真实猪肉馅与薄皮放馅动作，可观察集中馅料和留边，未展示南翔具体汤冻比例。"
+  },
+  "xiaolong-3": {
+    "sourceMedia": "reviewed-source-xiaolong-peopo2",
+    "start": 28.2,
+    "end": 106.8,
+    "ranges": [
+      [
+        28.2,
+        31.8
+      ],
+      [
+        101.0,
+        102.8
+      ],
+      [
+        104.0,
+        106.8
+      ]
+    ],
+    "match": "T",
+    "observation": "同为小笼包的台湾地方版本，制作者手托包坯并收合面皮，旁边竹笼内可见圆形收口。此为共用包制收口动作。"
+  },
+  "xiaolong-4": {
+    "sourceMedia": "reviewed-source-xiaolong-peopo2",
+    "start": 32,
+    "end": 114.7,
+    "ranges": [
+      [
+        32,
+        42.5
+      ],
+      [
+        109,
+        114.7
+      ]
+    ],
+    "match": "T",
+    "observation": "实际小笼包蒸笼、蒸汽和上笼操作；台湾店家版本，供小笼类共用蒸制作业观察。"
+  },
+  "buns-3": {
+    "sourceMedia": "reviewed-source-bao-steam-anh",
+    "start": 0.2,
+    "end": 7.1,
+    "ranges": [
+      [
+        0.2,
+        7.1
+      ]
+    ],
+    "match": "D",
+    "observation": "锅内圆形白色发面包子蒸熟后掀开锅盖，观察水蒸汽和膨松表皮。"
+  },
+  "mooncake-1": {
+    "sourceMedia": "reviewed-source-mooncake-peopo2",
+    "start": 196,
+    "end": 225,
+    "ranges": [
+      [
+        196,
+        210
+      ],
+      [
+        215,
+        225
+      ]
+    ],
+    "match": "D",
+    "observation": "中秋月饼手作教学，分份面皮压平后放入圆形馅料，沿边包合并整理坯体。"
+  },
+  "mooncake-3": {
+    "sourceMedia": "reviewed-source-mooncake-xinjiang",
+    "start": 70.9,
+    "end": 102.4,
+    "ranges": [
+      [
+        70.9,
+        80.4
+      ],
+      [
+        96.6,
+        102.4
+      ]
+    ],
+    "match": "D",
+    "observation": "新疆奶皮子月饼实际烘烤生产线，观察月饼装盘、烘制后的烤色和纹样。"
+  },
+  "tanghulu-1": {
+    "sourceMedia": "reviewed-source-tanghulu-peopo",
+    "start": 7,
+    "end": 12.8,
+    "ranges": [
+      [
+        7,
+        12.8
+      ]
+    ],
+    "match": "D",
+    "observation": "草莓糖葫芦现场，鲜草莓作为实际裹糖果料被选取、整理并置于操作桌。"
+  },
+  "tanghulu-2": {
+    "sourceMedia": "reviewed-source-tanghulu-peopo",
+    "start": 10,
+    "end": 80.1,
+    "ranges": [
+      [
+        10,
+        12.8
+      ],
+      [
+        76.8,
+        80.1
+      ]
+    ],
+    "match": "D",
+    "observation": "现场实际处理草莓与竹签，后段展示已经穿好、排列稳定的草莓串。"
+  },
+  "tanghulu-3": {
+    "sourceMedia": "reviewed-source-tanghulu-peopo",
+    "start": 53.9,
+    "end": 127,
+    "ranges": [
+      [
+        53.9,
+        59
+      ],
+      [
+        113.9,
+        120.2
+      ],
+      [
+        123,
+        127
+      ]
+    ],
+    "match": "D",
+    "observation": "真实糖葫芦体验的糖液加热、草莓串操作及冷却后的红亮糖衣成品。"
+  },
+  "nang-1": {
+    "sourceMedia": "reviewed-source-nang-cns",
+    "ranges": [
+      [
+        21,
+        23.6
+      ],
+      [
+        76.9,
+        82.6
+      ],
+      [
+        85.8,
+        91.5
+      ]
+    ],
+    "match": "D",
+    "observation": "喀什窝窝馕师傅取出并揉整实际面团，手工分剂并整理坯体。可观察小麦面团块形和真实用力动作。"
+  },
+  "nang-2": {
+    "sourceMedia": "reviewed-source-nang-cns",
+    "ranges": [
+      [
+        35,
+        38.9
+      ],
+      [
+        41.4,
+        43.8
+      ],
+      [
+        91.2,
+        94
+      ],
+      [
+        121.8,
+        126.8
+      ]
+    ],
+    "match": "D",
+    "observation": "喀什馕坊实际拍压圆馕坯，专用戳花工具按压中心，手托面坯整理边缘。"
+  },
+  "nang-3": {
+    "sourceMedia": "reviewed-source-nang-cns",
+    "ranges": [
+      [
+        46.5,
+        53.8
+      ],
+      [
+        136,
+        148.7
+      ],
+      [
+        175.4,
+        179.5
+      ]
+    ],
+    "match": "D",
+    "observation": "实际馕坑加热、师傅将窝窝馕坯送入炉内并观察贴壁，后段展示出馕后的金黄色外表。"
+  },
+  "oyster-2": {
+    "sourceMedia": "reviewed-source-oyster-yang",
+    "ranges": [
+      [
+        0.4,
+        8.8
+      ]
+    ],
+    "match": "D",
+    "observation": "台湾夜市实际蚵仔煎在平锅中持续受热、翻动，画面可见凝结的蛋浆层与青菜等组配，初始调浆未入镜。"
+  },
+  "oyster-3": {
+    "sourceMedia": "reviewed-source-oyster-yang",
+    "ranges": [
+      [
+        1,
+        3.4
+      ],
+      [
+        8.1,
+        13.1
+      ]
+    ],
+    "match": "D",
+    "observation": "实际锅铲翻起蚵仔煎，整理已成形的煎饼并铲入白色餐盘；酱汁浇淋未入镜。"
+  },
+  "springroll-1": {
+    "sourceMedia": "reviewed-source-springroll-kinmen",
+    "ranges": [
+      [
+        26.1,
+        30.1
+      ],
+      [
+        38,
+        53.7
+      ],
+      [
+        97,
+        101.7
+      ]
+    ],
+    "match": "T",
+    "observation": "实际金门润饼薄皮和蔬菜丝馅料准备，观察切配、薄皮叠放与馅料组织；炸春卷与润饼共用的备皮理馅观察。"
+  },
+  "springroll-2": {
+    "sourceMedia": "reviewed-source-springroll-kinmen",
+    "ranges": [
+      [
+        90,
+        96.6
+      ],
+      [
+        102,
+        110.6
+      ],
+      [
+        186.6,
+        189.6
+      ]
+    ],
+    "match": "T",
+    "observation": "金门润饼使用薄皮包入蔬菜馅并折卷，展示同一类中式薄皮包卷动作；未展示炸春卷的油炸封口。"
+  },
+  "mooncake-2": {
+    "sourceMedia": "reviewed-source-mooncake-peopo2",
+    "ranges": [
+      [
+        226.4,
+        235.5
+      ]
+    ],
+    "match": "D",
+    "observation": "月饼DIY现场，完成包馅的饼坯放入方格模，手部料理者按压整形。画面未展示传统纹样模的脱模。"
+  },
+  "egg-tart-2": {
+    "sourceMedia": "reviewed-source-pastel-de-nata-lusa",
+    "ranges": [
+      [
+        17.5,
+        22.7
+      ],
+      [
+        27,
+        31
+      ],
+      [
+        50.2,
+        53.3
+      ]
+    ],
+    "match": "T",
+    "observation": "葡萄牙糕点师用容器混合挞馅并搅拌，真实液态馅灌入挞壳；本地橡子粉风味，与澳门配方有区别。",
+    "revision": "lusa"
+  },
+  "knife-1": {
+    "sourceMedia": "reviewed-source-dough-nilov",
+    "ranges": [
+      [
+        11,
+        23.3
+      ]
+    ],
+    "match": "T",
+    "observation": "实际小麦面团在面案上反复压揉；展示共用揉制动作，刀削面专用硬面坯与静置过程未在画面中确证。"
+  },
+  "huimian-1": {
+    "sourceMedia": "reviewed-source-dough-nilov",
+    "ranges": [
+      [
+        1,
+        5.9
+      ],
+      [
+        11.5,
+        23.2
+      ]
+    ],
+    "match": "T",
+    "observation": "真实小麦面团揉合、补粉与连续揉压，供烩面面坯揉制共用动作观察；没有展示河南烩面的特定醒面配方。"
+  },
+  "qinghai-1": {
+    "sourceMedia": "reviewed-source-dough-nilov",
+    "ranges": [
+      [
+        10.6,
+        22.6
+      ]
+    ],
+    "match": "T",
+    "observation": "实际小麦面团的双手按压及揉合动作，可观察面料连贯状态；青海羊肉面片专用面坯配方尚需专项录像。"
+  },
+  "milk-tea-2": {
+    "sourceMedia": "milk-pour",
+    "ranges": [
+      [
+        0.25,
+        7.8
+      ]
+    ],
+    "match": "T",
+    "observation": "实际将奶品倒入茶汤，茶色由深转浅并融合，供蒙古奶茶加入奶品的物理状态参考；非蒙古炉煮奶茶现场。"
+  },
+  "buns-2": {
+    "sourceMedia": "reviewed-source-xiaolong-peopo2",
+    "ranges": [
+      [
+        28.1,
+        32.3
+      ],
+      [
+        101.1,
+        106.8
+      ]
+    ],
+    "match": "T",
+    "observation": "真实中式小笼包手托皮张放馅并收口，同为包馅蒸制面点的共用收口动作；普通发面包子的面坯发酵未入镜。"
+  },
+  "shengjian-2": {
+    "sourceMedia": "reviewed-source-xiaolong-peopo2",
+    "ranges": [
+      [
+        28.1,
+        32.3
+      ],
+      [
+        101.1,
+        106.8
+      ]
+    ],
+    "match": "T",
+    "observation": "中式猪肉包馅面点的实际托皮、放馅与手指收合，供生煎包的捏合包制参考；没有展示生煎煎制。"
+  },
+  "shengjian-1": {
+    "sourceMedia": "buns-steam-verified",
+    "ranges": [
+      [
+        5.4,
+        19.6
+      ],
+      [
+        24,
+        39.8
+      ]
+    ],
+    "match": "T",
+    "observation": "实际中式发面面团手工揉合并分剂整形，供生煎包面坯的共用作业参考，未展示专用发酵比例和馅料。"
+  },
+  "spicy-noodle-1": {
+    "sourceMedia": "noodle-water-verified",
+    "ranges": [
+      [
+        0.15,
+        5.5
+      ]
+    ],
+    "match": "T",
+    "observation": "实际小麦面条在盘中理顺后入锅，观察入水前后的面条粗细与条体分散；不涉及红油调味。"
+  },
+  "oyster-1": {
+    "sourceMedia": "reviewed-source-oyster-prep",
+    "ranges": [
+      [
+        0.3,
+        7.2
+      ]
+    ],
+    "match": "T",
+    "observation": "真实生蚝开壳和原料准备，观察鲜牡蛎的处理；蚵仔煎淀粉浆尚未入镜。"
+  },
+  "cucumber-3": {
+    "sourceMedia": "reviewed-source-cucumber-dressing",
+    "ranges": [
+      [
+        2.4,
+        7.5
+      ],
+      [
+        11,
+        16.2
+      ]
+    ],
+    "match": "T",
+    "observation": "真实黄瓜块与番茄等配菜拌合，观察调味汁附着于黄瓜；非中式专用蒜汁配方。"
+  },
+  "kungpao-1": {
+    "sourceMedia": "reviewed-source-chicken-dice-kiwi",
+    "ranges": [
+      [
+        2.1,
+        12.2
+      ],
+      [
+        18.9,
+        28.2
+      ]
+    ],
+    "match": "T",
+    "observation": "真实将鸡胸肉条切成相近尺寸的肉丁，可观察握刀、稳定刀口和等大切配；宫保鸡丁专用腌制及辅料未入镜。"
+  },
+  "luosifen-1": {
+    "sourceMedia": "reviewed-source-luosifen-cns",
+    "ranges": [
+      [
+        64.2,
+        72.2
+      ],
+      [
+        75.4,
+        78.5
+      ],
+      [
+        86.4,
+        89.3
+      ]
+    ],
+    "match": "D",
+    "observation": "真实柳州螺蛳粉生产过程资料，可见黄色条状配料整理、米粉成形和成批米粉状态；未记录开水浸润及家庭备料的完整顺序。"
+  },
+  "wok-prawn-1": {
+    "sourceMedia": "reviewed-source-shrimp-shell",
+    "ranges": [
+      [
+        0.4,
+        19.4
+      ]
+    ],
+    "match": "T",
+    "observation": "真实鲜虾剥壳与原料整理，观察虾形态和完整性，配料切配未入镜。"
+  },
+  "hotpot-1": {
+    "sourceMedia": "reviewed-source-hotpot-seafood",
+    "ranges": [
+      [
+        1,
+        10
+      ],
+      [
+        12,
+        19
+      ],
+      [
+        23,
+        29
+      ]
+    ],
+    "match": "T",
+    "observation": "真实红汤火锅汤液受热沸腾、食材进入汤锅；观察红汤状态与热量变化。底料的炒制和配比未入镜，未核实川渝配方。"
+  },
+  "duck-4": {
+    "sourceMedia": "reviewed-source-duck-courtyard",
+    "ranges": [
+      [
+        14,
+        22
+      ],
+      [
+        26,
+        43
+      ],
+      [
+        52,
+        55
+      ]
+    ],
+    "match": "T",
+    "observation": "六福万怡酒店专业厨师用刀连续分离片皮鸭皮肉并摆盘，可观察具体切片方向、皮面完整和厚度。粤式片皮鸭实拍，供北京烤鸭共用片制手法观察。",
+    "revision": "courtyard"
+  },
+  "mapo-2": {
+    "sourceMedia": "reviewed-source-mapo-wanggang",
+    "ranges": [
+      [
+        63,
+        78
+      ],
+      [
+        79,
+        95
+      ]
+    ],
+    "match": "D",
+    "observation": "实际热锅入牛肉末煸炒至香，加入豆瓣酱及豆豉等底味后翻炒；镜头可见锅温、油脂和底料状态。"
+  },
+  "mapo-3": {
+    "sourceMedia": "reviewed-source-mapo-wanggang",
+    "ranges": [
+      [
+        96,
+        104
+      ],
+      [
+        108,
+        118
+      ]
+    ],
+    "match": "D",
+    "observation": "原片实际烧汁准备、放入豆腐轻推并小火烧制，豆腐块与红油汁接触，锅中逐步呈现暖红色。"
+  },
+  "mapo-4": {
+    "sourceMedia": "reviewed-source-mapo-wanggang",
+    "ranges": [
+      [
+        119,
+        127
+      ],
+      [
+        129,
+        135
+      ],
+      [
+        138,
+        145
+      ],
+      [
+        151,
+        163
+      ]
+    ],
+    "match": "D",
+    "observation": "实际水淀粉分次勾芡，持锅轻推和观察汁液，最后出锅装盘并撒料。"
+  },
+  "jianbing-1": {
+    "sourceMedia": "reviewed-source-jianbing-shandong",
+    "ranges": [
+      [
+        3,
+        16
+      ]
+    ],
+    "match": "T",
+    "observation": "山东杂粮煎饼经营者舀取已调好的面浆，放至受热的圆鏊，可见面浆浓稠程度、镜面蒸汽和凝结；未记录调浆配比，供天津煎饼果子共用状态判断。"
+  },
+  "jianbing-2": {
+    "sourceMedia": "reviewed-source-jianbing-shandong",
+    "ranges": [
+      [
+        12,
+        29
+      ],
+      [
+        32,
+        55
+      ]
+    ],
+    "match": "T",
+    "observation": "实际经营者用刮板在圆鏊上摊匀面浆，磕鸡蛋并铺展蛋液；山东杂粮煎饼与天津煎饼果子共用摊制动作。"
+  },
+  "jianbing-3": {
+    "sourceMedia": "reviewed-source-jianbing-shandong",
+    "ranges": [
+      [
+        101,
+        136
+      ]
+    ],
+    "match": "T",
+    "observation": "实际煎饼揭起、折叠，涂入酱料、放入脆片并卷合分切；山东杂粮煎饼实拍，天津风味配料有所不同。"
+  },
+  "braised-pork-1": {
+    "sourceMedia": "reviewed-source-braised-pork-cns",
+    "ranges": [
+      [
+        31.5,
+        38.7
+      ]
+    ],
+    "match": "T",
+    "observation": "上海金山传统年菜制作者实际整理并切配五花肉，切面可见肥瘦层次与块形；原菜另有风鳗成分，选取肉料镜头。"
+  },
+  "braised-pork-2": {
+    "sourceMedia": "reviewed-source-braised-pork-cns",
+    "ranges": [
+      [
+        51.5,
+        59.2
+      ]
+    ],
+    "match": "T",
+    "observation": "实际五花肉放入锅中，加入液态调味料及深色酱汁；上海红烧年菜的上色动作与普通红烧肉共用。"
+  },
+  "braised-pork-3": {
+    "sourceMedia": "reviewed-source-braised-pork-cns",
+    "ranges": [
+      [
+        59.3,
+        69.7
+      ]
+    ],
+    "match": "T",
+    "observation": "实际揭锅盖、红烧汁与肉块沸腾和出锅分盛，观察汁液附着及成形；原菜同时包含风鳗。"
+  },
+  "shumai-1": {
+    "sourceMedia": "reviewed-source-shumai-commons",
+    "ranges": [
+      [
+        1,
+        12
+      ],
+      [
+        18,
+        23
+      ]
+    ],
+    "match": "D",
+    "observation": "真实制作广式风格烧卖，摊贩取薄皮并舀匀猪肉虾馅，展示皮张及馅料体积与组织。"
+  },
+  "shumai-2": {
+    "sourceMedia": "reviewed-source-shumai-commons",
+    "ranges": [
+      [
+        21,
+        32
+      ],
+      [
+        39,
+        49
+      ],
+      [
+        53,
+        62
+      ]
+    ],
+    "match": "D",
+    "observation": "真实广式风格烧卖手托薄皮、填馅并聚拢捏塑成开口，镜头可见成坯站立排列。"
+  },
+  "shumai-3": {
+    "sourceMedia": "reviewed-source-shumai-commons",
+    "ranges": [
+      [
+        64.5,
+        73.8
+      ],
+      [
+        94,
+        101
+      ]
+    ],
+    "match": "T",
+    "observation": "实拍竹笼内熟制完成的广式风格烧卖排列和开口形态，供蒸制结果观察；原片未展示加热、水蒸气与蒸制时间。"
+  },
+  "reganmian-2": {
+    "sourceMedia": "reviewed-source-reganmian-cns",
+    "ranges": [
+      [
+        6.5,
+        11.4
+      ],
+      [
+        109.6,
+        114
+      ],
+      [
+        122.5,
+        126.5
+      ]
+    ],
+    "match": "D",
+    "observation": "真实热干面摊料碗中的佐菜和不同调味汁，经营者用勺取用、加入面碗；画面展示酱料取用与组配，未展示芝麻酱原料调制比例。"
+  },
+  "egg-tart-1": {
+    "sourceMedia": "reviewed-source-pastel-de-nata-lusa",
+    "ranges": [
+      [
+        35,
+        38.7
+      ],
+      [
+        39.7,
+        44
+      ]
+    ],
+    "match": "T",
+    "observation": "专业糕点师将挞皮放入金属模具，用手指按压周边和杯底成形；葡萄牙本地葡式蛋挞，与澳门葡式挞皮手法相通。"
+  },
+  "egg-tart-3": {
+    "sourceMedia": "reviewed-source-pastel-de-nata-lusa",
+    "ranges": [
+      [
+        53.5,
+        61.3
+      ],
+      [
+        65.5,
+        72.6
+      ]
+    ],
+    "match": "T",
+    "observation": "真实烤炉操作后糕点师取出整盘熟制蛋挞，可见外壳膨松、蛋奶馅表面焦斑与出炉状态；原片为葡萄牙地区葡式蛋挞。"
+  },
+  "changfen-1": {
+    "sourceMedia": "reviewed-source-changfen-chowbus",
+    "ranges": [
+      [
+        3.5,
+        10.4
+      ],
+      [
+        11.2,
+        16.5
+      ]
+    ],
+    "match": "D",
+    "observation": "专业厨房真实刷涂托盘、舀取白色米浆并铺展，加入肉馅，观察米浆流动及馅料组织；原片未展示调浆比例。"
+  },
+  "changfen-2": {
+    "sourceMedia": "reviewed-source-changfen-chowbus",
+    "ranges": [
+      [
+        7.3,
+        11
+      ],
+      [
+        17,
+        31.2
+      ]
+    ],
+    "match": "D",
+    "observation": "真实米浆在托盘中流动铺展，厨师推入屉式蒸制设备，抽出蒸熟的半透明粉皮。"
+  },
+  "changfen-3": {
+    "sourceMedia": "reviewed-source-changfen-chowbus",
+    "ranges": [
+      [
+        34.5,
+        43.5
+      ],
+      [
+        44,
+        49.2
+      ]
+    ],
+    "match": "D",
+    "observation": "专业厨师用刮板刮起熟肠粉、卷合肉馅并呈现完整装盘成品，清楚观察皮层。"
+  },
+  "tsampa-2": {
+    "sourceMedia": "reviewed-source-tibetan-tsampa-cns",
+    "ranges": [
+      [
+        85.5,
+        90.8
+      ]
+    ],
+    "match": "T",
+    "observation": "藏族专业糕点师使用青稞糌粑粉、酥油和本地馅料配方，画面实拍手工和机械揉合成团。原报道为青稞月饼馅，酥油茶添加环节未出现。"
+  },
+  "tsampa-3": {
+    "sourceMedia": "reviewed-source-tibetan-tsampa-cns",
+    "ranges": [
+      [
+        7,
+        10.2
+      ],
+      [
+        51,
+        56.5
+      ],
+      [
+        107.6,
+        109.7
+      ]
+    ],
+    "match": "T",
+    "observation": "藏族专业糕点师实际手工搓揉及称量已揉成团的青稞糌粑馅，画面可见团块、馅料状态；原料用于藏式月饼。"
+  },
+  "sweet-carp-2": {
+    "sourceMedia": "reviewed-source-commercial-fish-frying",
+    "ranges": [
+      [
+        0.35,
+        10.8
+      ]
+    ],
+    "match": "T",
+    "observation": "真实餐厅整鱼炸制后出油槽与沥油，观察鱼身定形与滴油；未核实为鲤鱼，糖醋鲤鱼专用花刀和挂糊未入镜。"
+  },
+  "stir-noodle-3": {
+    "sourceMedia": "reviewed-source-chef-fried-noodle-plating",
+    "ranges": [
+      [
+        15.2,
+        27.6
+      ]
+    ],
+    "match": "D",
+    "observation": "厨师完成炒面翻炒，将含蔬菜的面条盛入白盘，展示成品色泽、分布和装盘状态。"
+  },
+  "hotpot-2": {
+    "sourceMedia": "reviewed-source-fish-fillet-knife",
+    "ranges": [
+      [
+        1.2,
+        12.5
+      ],
+      [
+        14.5,
+        22.0
+      ]
+    ],
+    "match": "T",
+    "observation": "真实鲜鱼肉切成相近厚度薄片，可观察刀口、切片厚度与整理状态；此为火锅可用鱼片的同原料切配动作，未展示整套火锅配菜。"
+  },
+  "stir-noodle-1": {
+    "sourceMedia": "reviewed-source-wok-noodle-ingredient-loading",
+    "ranges": [
+      [
+        0.2,
+        6.5
+      ]
+    ],
+    "match": "T",
+    "observation": "街边厨师操作炒锅，先见已经切配的蔬菜，随后加入分散面条，观察面条及配料整理状态；原始切菜和沥水动作未入镜。"
+  },
+  "char-siu-noodle-1": {
+    "sourceMedia": "reviewed-source-roast-pork-noodle-cut",
+    "ranges": [
+      [
+        0.12,
+        4.35
+      ]
+    ],
+    "match": "T",
+    "observation": "真实餐饮摊档将熟烧猪肉切成汤面配料薄片，观察肉片厚度和整齐度；越南烧肉汤粉，非已确认粤式叉烧配方。"
+  },
+  "milk-tea-3": {
+    "sourceMedia": "reviewed-source-milk-tea-serving",
+    "ranges": [
+      [
+        53.0,
+        63.65
+      ]
+    ],
+    "match": "T",
+    "observation": "店家将已加热的奶茶从容器倒进独立杯中，真实分饮动作；印度坦都里奶茶，蒙古奶茶专用盐调味未入镜。"
+  },
+  "pineapple-bun-1": {
+    "sourceMedia": "reviewed-source-baker-bread-dough",
+    "ranges": [
+      [
+        10.8,
+        27.4
+      ]
+    ],
+    "match": "T",
+    "observation": "专业面包工坊实拍，手部整理及揉圆面坯，观察面团表面、形态和张力；没有证明是香港菠萝包专用配方或酥皮覆盖。"
+  },
+  "wok-prawn-3": {
+    "sourceMedia": "reviewed-source-shrimp-dish-finishing",
+    "ranges": [
+      [
+        0.08,
+        3.0
+      ]
+    ],
+    "match": "T",
+    "observation": "真实熟虾成品的酱汁附着和撒芝麻调味动作，观察虾形态及汁液光泽；未展示炒锅到盘中的转移过程。"
+  },
+  "fried-rice-1": {
+    "sourceMedia": "reviewed-source-chinese-fried-rice-ingredients",
+    "ranges": [
+      [
+        4.5,
+        22.0
+      ]
+    ],
+    "match": "T",
+    "observation": "真实中式炒饭教程依次展示米饭、彩椒丁、火腿丁及其他切配好的食材和分碗整理，观察米粒与配料粒度；具体扬州传统配方未确认。"
+  }
+}

@@ -1,0 +1,5611 @@
+[
+  {
+    "id": "study-lanzhou-1",
+    "archive": "lanzhou",
+    "title": "面筋与饧面",
+    "text": "小麦面团的延展性来自面粉中的蛋白质在吸水、揉合后形成的网络。揉面使结构连贯，饧面使紧绷处逐渐松弛。试抻时原本均匀的面段应一起变长，局部变细后容易先断。必要时重新整理粗坯并静置。",
+    "source": "#/detail/lanzhou",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-lanzhou-2",
+    "archive": "lanzhou",
+    "title": "面型与出扣",
+    "text": "抻拉时两手对称向外移动，在保持条身均匀的前提下逐步对折。选择粗面或细面取决于目标面型，不能只按扣数推断实际直径。每一次折叠前检查分丝、端部黏连和粗细变化。",
+    "source": "#/detail/lanzhou",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-lanzhou-3",
+    "archive": "lanzhou",
+    "title": "汤面组配",
+    "text": "拉面与汤底应分别掌握。面条下锅后观察沸水恢复和面丝舒展，及时拨散。出锅沥水可以减少面水对原汤的稀释。兰州牛肉面常以牛肉与清汤为特色，具体配料按店家传统变化。",
+    "source": "#/detail/lanzhou",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-duck-1",
+    "archive": "duck",
+    "title": "鸭坯与皮面",
+    "text": "挂炉前关注鸭坯形态、皮面是否均匀干爽。表面过湿会影响受热时水分蒸发和皮层形成。处理皮面需保持完整，避免局部破损或过度牵扯。",
+    "source": "#/detail/duck",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-duck-2",
+    "archive": "duck",
+    "title": "挂炉热量与烤色",
+    "text": "挂炉烤样的色泽来自表面受热和水分变化，鸭身各部位厚薄不同。观察炉内位置和烤色是否均匀，记录每次翻调后的变化。皮色不能独立作为熟化的唯一判据。",
+    "source": "#/detail/duck",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-duck-3",
+    "archive": "duck",
+    "title": "片鸭观察",
+    "text": "片制时鸭身应固定，刀具锋利，刀路连贯。片形既要考虑皮肉层次，也要避免挤压皮面或撕裂。学习时比较不同部位的厚薄、走刀角度与成片完整性。",
+    "source": "#/detail/duck",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-xiaolong-1",
+    "archive": "xiaolong",
+    "title": "薄皮与汤汁",
+    "text": "小笼馒头外皮承担包裹汤汁和肉馅的结构作用。擀皮时观察中心和边缘厚薄，保持面皮可弯折且不易破裂。肉馅与皮冻的比例各家工艺不同，学习中重点观察包坯稳定和熟后汤汁。",
+    "source": "#/detail/xiaolong",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-xiaolong-2",
+    "archive": "xiaolong",
+    "title": "褶皱与收口",
+    "text": "托皮的手支撑圆坯，另一手连续引导边缘形成褶皱。放馅需留出干净边缘，收尾时观察褶间是否有缝和坯体受力是否过度。遇到漏馅先排查皮厚、留边和收口。",
+    "source": "#/detail/xiaolong",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-xiaolong-3",
+    "archive": "xiaolong",
+    "title": "蒸制与出笼",
+    "text": "小笼包入蒸笼时保持间距，避免膨胀后互相粘连。观察蒸汽与外皮由生至熟的变化，取出时避免碰破底部薄皮。汤汁形态需要结合馅料和蒸制过程判断。",
+    "source": "#/detail/xiaolong",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-knife-1",
+    "archive": "knife",
+    "title": "硬面坯",
+    "text": "刀削面需要能够在削刀作用下维持形状的面坯。面坯太软可能拖黏，过硬或外层干裂又容易出现破碎面片。试削前观察表面平整、条坯稳固与切口状态。",
+    "source": "#/detail/knife",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-knife-2",
+    "archive": "knife",
+    "title": "削刀与面片",
+    "text": "稳定面坯后以连续走刀形成薄而有厚度差的面片，削出的面片应自然落入煮锅。先练习平稳刀路与安全持坯，避免用单次过大的力量补偿不良角度。",
+    "source": "#/detail/knife",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-knife-3",
+    "archive": "knife",
+    "title": "煮熟与汤汁",
+    "text": "刀削面片的中部与边缘厚薄不同，入水后分批拨散，观察面片是否舒展且中心熟化。沥去多余面水，再和卤汁或汤底组配，避免面片在碗中粘成团。",
+    "source": "#/detail/knife",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wok-1",
+    "archive": "wok",
+    "title": "备料和入锅顺序",
+    "text": "旺火短时炒制要求预先完成大小统一的切配与调味。不同食材含水量、熟化时间有差异，按需要分批投料可以减少热量被大量冷食材同时带走。",
+    "source": "#/detail/wok",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wok-2",
+    "archive": "wok",
+    "title": "锅内热传递",
+    "text": "炒锅中食材受锅面、油膜和蒸汽共同作用。翻动使锅内各处食材轮换接触受热面。锅铲主要承担拨散与翻动，颠锅动作应与食材量、锅具重量和站姿配合。",
+    "source": "#/detail/wok",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wok-3",
+    "archive": "wok",
+    "title": "判断与补救",
+    "text": "锅内明显积水时应检查食材是否沥水、投料先后、分量与热量。发现部分食材焦化时及时调整热源和翻动，并避免用过多水冲淡成品味汁。",
+    "source": "#/detail/wok",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-peng-1",
+    "archive": "peng",
+    "title": "面坯与挤压",
+    "text": "挤压成形需要面团可连续通过成形孔，过干会断裂或难以推出，过湿易黏连。整理面料时观察是否均匀，避免硬块和过大的气隙。",
+    "source": "#/detail/peng",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-peng-2",
+    "archive": "peng",
+    "title": "成形设备",
+    "text": "推压之前确认进料与出料部位稳妥。连续出条时观察孔口各条粗细和速度是否变化，异常时停止操作检查面料和设备，不能用手伸入正在工作的部位。",
+    "source": "#/detail/peng",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-peng-3",
+    "archive": "peng",
+    "title": "出条与熟化",
+    "text": "承接新成形面条时避免拉扯或堆叠粘连。根据目标面条粗细观察熟化，在装盘之前确认条体连续、表面均匀且无明显生硬芯。",
+    "source": "#/detail/peng",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-mapo-1",
+    "archive": "mapo",
+    "title": "豆腐结构",
+    "text": "豆腐经切块后容易在搅拌时破碎。建议使用轻推、摇锅等方式帮助豆腐均匀接触味汁，减少铲缘直接切断豆腐。嫩豆腐和较结实豆腐的处理力度需要区别。",
+    "source": "#/detail/mapo",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-mapo-2",
+    "archive": "mapo",
+    "title": "麻辣底味",
+    "text": "麻婆豆腐的肉末、辣椒、豆瓣与香味调料形成复合风味。先观察底料在油中受热后的颜色和香气，再加入豆腐与汤汁，让酱色逐渐附着。花椒香味也会随受热条件变化。",
+    "source": "#/detail/mapo",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-mapo-3",
+    "archive": "mapo",
+    "title": "芡汁判断",
+    "text": "淀粉浆需先混匀，逐步加入热汤汁。浓度变化应能在豆腐表面观察到，过稀时附着弱，过稠会影响口感。检查豆腐边缘完整再出锅，避免用大力反复翻搅。",
+    "source": "#/detail/mapo",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-kungpao-1",
+    "archive": "kungpao",
+    "title": "鸡丁与辅料",
+    "text": "将鸡肉切成大小接近的丁，可以缩小各块受热差异。干辣椒、葱段、花生等辅料分别准备，避免在快炒时临时切配而错过投料时机。",
+    "source": "#/detail/kungpao",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-kungpao-2",
+    "archive": "kungpao",
+    "title": "快炒和咸甜酸辣",
+    "text": "宫保鸡丁以鸡丁、辣椒及花生为典型组合，味汁需要预先混合并根据地方版本调整。炒制时观察鸡肉表面由生至熟的变化，注意干椒颜色，避免过度焦化。",
+    "source": "#/detail/kungpao",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-kungpao-3",
+    "archive": "kungpao",
+    "title": "花生质地",
+    "text": "花生需要保持适当的脆感，且成品味汁有适度附着。观察鸡丁是否均匀裹汁、辅料是否完整，花生受潮或长时间浸汁可能失去松脆口感。",
+    "source": "#/detail/kungpao",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dimsum-1",
+    "archive": "dimsum",
+    "title": "面皮类别",
+    "text": "广式茶点种类繁多，点心皮可以采用小麦面团、米浆或澄面等不同原料。各类皮的延展性和透明度差异明显，擀皮、收褶与蒸制方式取决于具体点心。",
+    "source": "#/detail/dimsum",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dimsum-2",
+    "archive": "dimsum",
+    "title": "馅心与包制",
+    "text": "拌馅关注粒度、黏合与水分，虾类、肉类或蔬菜馅需要不同处理。托住皮张时将馅集中在中部，保持边缘清洁，依点心要求收拢或保留开口。",
+    "source": "#/detail/dimsum",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dimsum-3",
+    "archive": "dimsum",
+    "title": "摆笼与外形",
+    "text": "蒸制点心须留空间观察膨胀，避免挤压相邻点心。出笼时皮面花纹、透明度和表面干湿应与该点心特征对应，不宜以所有点心同一标准打分。",
+    "source": "#/detail/dimsum",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-fried-rice-1",
+    "archive": "fried-rice",
+    "title": "饭粒和切配",
+    "text": "米饭过湿易结团，过干则不易获得均匀油润状态。鸡蛋与配菜整理后再开始旺火炒制，配料通常切得较小，以便与饭粒均匀混合。",
+    "source": "#/detail/fried-rice",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-fried-rice-2",
+    "archive": "fried-rice",
+    "title": "炒制时米粒分散",
+    "text": "入锅后用锅铲不断拨散饭团，让米粒轮流接触锅面。观察蛋粒和配菜混合是否均匀，防止局部受热不均或大量配菜水分令锅内变湿。",
+    "source": "#/detail/fried-rice",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-fried-rice-3",
+    "archive": "fried-rice",
+    "title": "成品观察",
+    "text": "炒饭的米粒应大体独立且配料分布均匀。扬州风味强调米、蛋与多样辅料的搭配，材料因版本而异。成品不宜仅靠表面的油亮程度判断炒制质量。",
+    "source": "#/detail/fried-rice",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-braised-pork-1",
+    "archive": "braised-pork",
+    "title": "五花肉切配",
+    "text": "观察五花肉的肥瘦与皮层结构，切块大小应相近，保证后续受热相对一致。前处理时保持块形完整，避免把肉块切成过薄碎片。",
+    "source": "#/detail/braised-pork",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-braised-pork-2",
+    "archive": "braised-pork",
+    "title": "烧制上色",
+    "text": "红烧风味由调味汁、肉香与受热过程共同形成。观察肉块表面逐渐着色，保持调味汁能接触各块，不必靠高温持续急炒来追求颜色。",
+    "source": "#/detail/braised-pork",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-braised-pork-3",
+    "archive": "braised-pork",
+    "title": "焖煮和收汁",
+    "text": "焖煮使肉块逐步软化，阶段末端观察肉块结构、汤汁浓度和油水状态。收汁时适度翻动或浇淋，使各面附着均匀，防止粘锅和肉块破碎。",
+    "source": "#/detail/braised-pork",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-zongzi-1",
+    "archive": "zongzi",
+    "title": "糯米与粽叶",
+    "text": "糯米的状态影响包后膨胀和熟制口感，需按具体粽子种类准备。粽叶可弯折且无裂口，叠合处保持稳定，包裹前清洁并检查尺寸。",
+    "source": "#/detail/zongzi",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-zongzi-2",
+    "archive": "zongzi",
+    "title": "折叶与装馅",
+    "text": "先将叶片折成能够承装糯米的形状，观察底角是否漏米。装入米和馅后保留折叶空间，分布均匀，避免将叶片拉得太紧而破裂。",
+    "source": "#/detail/zongzi",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-zongzi-3",
+    "archive": "zongzi",
+    "title": "束绳与煮制",
+    "text": "收叶贴合后以绳固定各折面，观察整体是否松散、尖角是否漏米。不同大小与包法影响煮制过程，完成后拆叶时米体应保持形态，具体熟制时间依原料和尺寸调整。",
+    "source": "#/detail/zongzi",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-mooncake-1",
+    "archive": "mooncake",
+    "title": "饼皮和馅心",
+    "text": "不同月饼采用糖浆皮、酥皮等不同体系。包馅时关注皮馅软硬是否协调，避免收口处过厚，保持球坯表面光整，适于下一步压模。",
+    "source": "#/detail/mooncake",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-mooncake-2",
+    "archive": "mooncake",
+    "title": "模具和花纹",
+    "text": "将完整饼坯放入清洁的月饼模具，观察施压是否均匀及纹样是否清晰。粘模时检查坯体水分、面皮黏度和脱模手法，避免反复挤压导致花纹变形。",
+    "source": "#/detail/mooncake",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-mooncake-3",
+    "archive": "mooncake",
+    "title": "烘焙和成品",
+    "text": "月饼受热时皮色、边缘与花纹都会发生变化。不同皮制和馅料需要各自烘焙安排，不能以一种烤色推定全部月饼的质量。出炉后观察变形、裂纹和表面完整性。",
+    "source": "#/detail/mooncake",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-tangyuan-1",
+    "archive": "tangyuan",
+    "title": "糯米粉与面团",
+    "text": "糯米粉吸水后形成柔软且可捏合的粉团。加水与揉合以面团状态判断，局部过湿会黏手，过干的边缘容易出现裂隙。糯米粉的结构与小麦面团不同。",
+    "source": "#/detail/tangyuan",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-tangyuan-2",
+    "archive": "tangyuan",
+    "title": "包馅搓圆",
+    "text": "取份粉团压成皮张，将馅放在中心后逐渐收拢开口。用掌面轻轻搓圆使封口融合，观察外壁有无裂纹及厚薄异常。流动性馅料更需完整封口。",
+    "source": "#/detail/tangyuan",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-tangyuan-3",
+    "archive": "tangyuan",
+    "title": "煮制变化",
+    "text": "汤圆入锅后随熟化状态变化，轻拨使其离开锅底，观察浮动和表皮形态。浮起是重要现象，但具体熟化还要结合大小和馅心，不能仅凭漂浮判断所有汤圆已熟。",
+    "source": "#/detail/tangyuan",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wonton-1",
+    "archive": "wonton",
+    "title": "皮张与馅",
+    "text": "馄饨皮一般较薄，形状和包法因地方而异。提前分离面皮，放馅后留出可折合区域，水分过多会使薄皮难以保持形态。",
+    "source": "#/detail/wonton",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wonton-2",
+    "archive": "wonton",
+    "title": "折合手法",
+    "text": "根据方形或其他皮张形状折叠，先固定包含馅心的部位，再处理边角。观察封边是否连续，避免馅料挤出或边角撕裂。",
+    "source": "#/detail/wonton",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wonton-3",
+    "archive": "wonton",
+    "title": "入汤与盛装",
+    "text": "馄饨入沸水后轻轻拨动，重点观察薄皮舒展和馅心熟化。将熟制馄饨与已准备的汤底和配料组合，避免长时间浸泡造成皮张软烂。",
+    "source": "#/detail/wonton",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-buns-1",
+    "archive": "buns",
+    "title": "发面观察",
+    "text": "包子面团需具备包制所需的延展性与发酵后的蓬松结构。分剂后保持面坯湿润，观察面皮既能展薄又能支撑馅料。",
+    "source": "#/detail/buns",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-buns-2",
+    "archive": "buns",
+    "title": "包馅与收口",
+    "text": "以手掌承托面皮，馅心放中央，沿边提褶并逐渐缩小开口。观察底部是否薄弱、顶端收口是否紧合以及表面有无明显裂口。",
+    "source": "#/detail/buns",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-buns-3",
+    "archive": "buns",
+    "title": "蒸熟和回缩",
+    "text": "蒸制过程关注蒸汽稳定、包坯体积变化和摆放间隔。出笼表皮若明显凹陷，需结合发酵、皮馅状态及加热过程排查，不能单凭外观诊断具体原因。",
+    "source": "#/detail/buns",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dumpling-1",
+    "archive": "dumpling",
+    "title": "饺皮厚薄",
+    "text": "水饺面皮挤压和擀制后需要兼顾中心承重和边缘捏合。圆皮过薄容易破损，边缘过厚会影响熟后口感。",
+    "source": "#/detail/dumpling",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dumpling-2",
+    "archive": "dumpling",
+    "title": "捏边和排气",
+    "text": "放馅时保持皮边干净，折合后沿边连续按压，检查是否有漏接处。包制时避免在馅料周围包入过多空隙，观察坯体是否稳定。",
+    "source": "#/detail/dumpling",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dumpling-3",
+    "archive": "dumpling",
+    "title": "水煮与破皮",
+    "text": "饺子入水后轻拨避免粘锅，观察饺体浮动、面皮舒展和馅心熟化。破皮可能与皮张、水分、封口、沸腾程度或碰撞有关，应分环节排查。",
+    "source": "#/detail/dumpling",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-fuzhou-1",
+    "archive": "fuzhou",
+    "title": "燕皮和普通面皮",
+    "text": "福州肉燕的特征是以肉料加工成燕皮，再参与包制。它与纯小麦馄饨皮的原料组成不同，因此肉料的捶打、粉料结合和薄片成形是辨识关键。",
+    "source": "#/detail/fuzhou",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-fuzhou-2",
+    "archive": "fuzhou",
+    "title": "折合包馅",
+    "text": "加工完成的燕皮须能承载肉馅并折合。以较柔的力度整理边缘，关注薄皮完整和包坯稳定，勿用厚皮饺子的评价方式替代燕皮形态。",
+    "source": "#/detail/fuzhou",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-fuzhou-3",
+    "archive": "fuzhou",
+    "title": "汤中熟化",
+    "text": "肉燕入汤煮制后观察皮张、馅心以及成品层次。选择可看清燕皮和肉馅的画面用于学习，普通馄饨只能用于比较折合动作。",
+    "source": "#/detail/fuzhou",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-yunnan-1",
+    "archive": "yunnan",
+    "title": "米线的结构",
+    "text": "过桥米线使用米制条状主食，米线与小麦面条的组织不同。整理时观察米线连续性、粗细和黏连，组配前保持适宜的口感状态。",
+    "source": "#/detail/yunnan",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-yunnan-2",
+    "archive": "yunnan",
+    "title": "热汤和配菜",
+    "text": "过桥米线以汤料、米线和配菜的组合为核心。不同店家选材和呈现方式有差异，观察汤体与器皿的实际情况。对生熟配料及熟化过程需要谨慎分辨。",
+    "source": "#/detail/yunnan",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-yunnan-3",
+    "archive": "yunnan",
+    "title": "上桌与食用",
+    "text": "组配时各项材料的种类和状态清楚可见，汤、米线和配菜按技艺要求结合。学习中区分米线成形技术、汤料准备及餐桌组配，避免只凭一碗成品推断制作方法。",
+    "source": "#/detail/yunnan",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-hotpot-1",
+    "archive": "hotpot",
+    "title": "汤底类别",
+    "text": "火锅底料有清汤、红汤等多种风味，加入汤液后注意调味料分散、油水状态和持续受热。不同地域火锅的味型和调料组成不能混称。",
+    "source": "#/detail/hotpot",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-hotpot-2",
+    "archive": "hotpot",
+    "title": "切配和上桌",
+    "text": "肉片、豆制品和蔬菜按食材性质整理成适合涮煮的形态。熟化时间和厚度有关，生熟器具、原料摆放和夹取方式需要清楚区分。",
+    "source": "#/detail/hotpot",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-hotpot-3",
+    "archive": "hotpot",
+    "title": "涮煮和观察",
+    "text": "锅内投入食材后汤温随分量变化，应观察重新沸腾和食材熟化状态。根据食材种类取出食用，避免只看颜色判断所有原料熟度。",
+    "source": "#/detail/hotpot",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-springroll-1",
+    "archive": "springroll",
+    "title": "卷皮与馅",
+    "text": "中式炸春卷通常需能够折卷的薄皮及适宜的馅料。馅料过湿易使皮张软破，整理馅料粒度与含水状态后再准备包卷。",
+    "source": "#/detail/springroll",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-springroll-2",
+    "archive": "springroll",
+    "title": "折边封合",
+    "text": "放馅后先整理两侧，再从靠近馅心处紧密卷起。末端封合要检查是否贴稳及两端是否露馅。过紧可能挤破薄皮，过松则不易保持圆柱形。",
+    "source": "#/detail/springroll",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-springroll-3",
+    "archive": "springroll",
+    "title": "油炸外层",
+    "text": "油炸阶段观察春卷皮的起泡、定型和颜色变化，防止卷体散开或碰撞。炸后沥去表面油，观察形状完整和外层脆度，不宜仅靠深色判断熟化。",
+    "source": "#/detail/springroll",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-tanghulu-1",
+    "archive": "tanghulu",
+    "title": "水果和串签",
+    "text": "传统山楂糖葫芦也有草莓等果品变化。水果表面水分会影响糖衣附着，准备时清洁、沥干，并去除明显破损部分。穿签应稳定且便于手持。",
+    "source": "#/detail/tanghulu",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-tanghulu-2",
+    "archive": "tanghulu",
+    "title": "糖液变化",
+    "text": "糖液受热会经历水分蒸发和浓度变化。应观察黏稠度、气泡及包裹果品的状态，避免在沸腾糖液附近徒手触碰。不同环境和工具会影响操作节奏。",
+    "source": "#/detail/tanghulu",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-tanghulu-3",
+    "archive": "tanghulu",
+    "title": "糖衣凝结",
+    "text": "裹糖后让坯体在适当条件下冷却定型，观察糖层是否均匀、透明且附着稳定。出现黏手、流糖或结晶时可从糖液状态、果面水分与冷却环境排查。",
+    "source": "#/detail/tanghulu",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-shumai-1",
+    "archive": "shumai",
+    "title": "开口点心",
+    "text": "烧卖以开口形态为重要外形特征之一。北方糯米烧卖、南方肉虾烧卖的馅料和皮形各有特点，不能仅凭褶皱判断属于同一种地方工艺。",
+    "source": "#/detail/shumai",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-shumai-2",
+    "archive": "shumai",
+    "title": "托皮塑形",
+    "text": "将馅置于皮张中央，以手指整理边缘及腰部，使其维持开口与稳定底部。注意皮边与馅心的高度关系，避免边缘被完全封闭或坯体倒塌。",
+    "source": "#/detail/shumai",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-shumai-3",
+    "archive": "shumai",
+    "title": "上笼与蒸制",
+    "text": "摆放烧卖时保持开口向上、底部稳定，留出必要间距。蒸后观察皮张与馅料是否保持外形、是否出现渗漏或塌陷。",
+    "source": "#/detail/shumai",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wok-prawn-1",
+    "archive": "wok-prawn",
+    "title": "虾的切配",
+    "text": "整虾与去壳虾仁适用于不同炒制。虾仁整理后观察清洁、外形和表面水分，配料尽量适于短时间受热。避免锅内瞬间积水影响翻炒。",
+    "source": "#/detail/wok-prawn",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wok-prawn-2",
+    "archive": "wok-prawn",
+    "title": "变色与翻动",
+    "text": "虾在受热中颜色和形态会逐步变化，锅铲应使虾均匀接触热量。观察配料投放顺序和汁液变化，不能只靠某一只虾的颜色判断整锅熟化。",
+    "source": "#/detail/wok-prawn",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wok-prawn-3",
+    "archive": "wok-prawn",
+    "title": "出锅与附着",
+    "text": "酱汁在虾表面应适度附着，成品虾的外形保留完整。过度受热会影响质地，故应在观察熟化后完成调味与装盘。",
+    "source": "#/detail/wok-prawn",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-cucumber-1",
+    "archive": "cucumber",
+    "title": "切前整理",
+    "text": "凉拌黄瓜选取状态新鲜的黄瓜，清洁后观察表皮、截面和含水。拍裂、切块或切片会形成不同接触面积，应依目标口感整理。",
+    "source": "#/detail/cucumber",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-cucumber-2",
+    "archive": "cucumber",
+    "title": "切配大小",
+    "text": "切块时保持大体均匀，拍裂会产生不规则断面，有利于调味汁接触。若汁液大量析出，应结合整理方式和拌制时间调整。",
+    "source": "#/detail/cucumber",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-cucumber-3",
+    "archive": "cucumber",
+    "title": "调味和拌合",
+    "text": "蒜汁等调料可以先行混合，再使黄瓜各断面接触调味汁。观察是否均匀附着，长时间放置可能出现出水和口感变化。",
+    "source": "#/detail/cucumber",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-spicy-noodle-1",
+    "archive": "spicy-noodle",
+    "title": "面条选型",
+    "text": "红油拌面可使用不同粗细的小麦面条，各类面条挂汁能力不同。煮前观察条体是否有黏连和破断，使投放时容易散开。",
+    "source": "#/detail/spicy-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-spicy-noodle-2",
+    "archive": "spicy-noodle",
+    "title": "熟化与沥水",
+    "text": "出面前依据实际面条粗细观察熟化，沥去多余煮面水。较多水分会稀释油性调味与其他味汁，影响浓度和附着。",
+    "source": "#/detail/spicy-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-spicy-noodle-3",
+    "archive": "spicy-noodle",
+    "title": "红油组配",
+    "text": "将红油、咸酸等调味按实际配方混合，加入熟面后均匀提拌。观察面条上的油汁是否分散和覆盖，其他配料应与面条一起形成整体口感。",
+    "source": "#/detail/spicy-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-braised-tofu-1",
+    "archive": "braised-tofu",
+    "title": "原料属性",
+    "text": "豆腐含水量和质地因种类而异，选择适合烧制的块形。切块后注意完整性，必要时按工艺进行预处理，避免带入过多水分。",
+    "source": "#/detail/braised-tofu",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-braised-tofu-2",
+    "archive": "braised-tofu",
+    "title": "酱汁与浸润",
+    "text": "豆腐进入味汁后使各面接触液体，以轻推或缓慢翻动保留形状。观察汤汁颜色、热状态及豆腐表面，用味汁调节替代频繁搅拌。",
+    "source": "#/detail/braised-tofu",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-braised-tofu-3",
+    "archive": "braised-tofu",
+    "title": "浓度和成品",
+    "text": "适当浓度的酱汁能够覆在豆腐外层。过稀容易在盘底汇集，过浓则可能影响豆腐口感。装盘时观察整体块形、色泽和汁液比例。",
+    "source": "#/detail/braised-tofu",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-char-siu-noodle-1",
+    "archive": "char-siu-noodle",
+    "title": "叉烧与配料",
+    "text": "叉烧汤面的烧味配料已完成单独制备。切片应便于入口并保留肉料形态，厚薄与摆放方式影响一碗面的视觉和口感。",
+    "source": "#/detail/char-siu-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-char-siu-noodle-2",
+    "archive": "char-siu-noodle",
+    "title": "面与汤分离",
+    "text": "面条熟制后单独沥水，再同汤底组合，可减少煮面水对味汁的影响。不同类型的小麦面有不同的熟化和弹性观察标准。",
+    "source": "#/detail/char-siu-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-char-siu-noodle-3",
+    "archive": "char-siu-noodle",
+    "title": "组配呈现",
+    "text": "加入叉烧、面与汤后观察肉片、面条和配菜排列。叉烧风味、汤面口感和实际烧味制作知识分别有独立工序，切片成品不能证明全过程。",
+    "source": "#/detail/char-siu-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-stir-noodle-1",
+    "archive": "stir-noodle",
+    "title": "配料与条体",
+    "text": "炒面所用面条应易于拨散，常见配料依蔬菜、肉类的熟化时间整理大小。面条太湿可能使炒制时积水与黏锅。",
+    "source": "#/detail/stir-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-stir-noodle-2",
+    "archive": "stir-noodle",
+    "title": "翻炒和松散",
+    "text": "使用锅铲拨起或翻动面条，使其轮流接触热面，同时注意条体不要全部断碎。锅内食材和调味汁逐步混合，减少局部调味浓淡差异。",
+    "source": "#/detail/stir-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-stir-noodle-3",
+    "archive": "stir-noodle",
+    "title": "装盘火候",
+    "text": "成品面应有适度汁液附着，配料分布均匀，观察表面及条体完整。过多游离水、明显焦糊或大团黏连提示需要回查入锅状态和翻炒操作。",
+    "source": "#/detail/stir-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-roujiamo-1",
+    "archive": "roujiamo",
+    "title": "白吉馍坯",
+    "text": "小麦面团分剂后经整形和烙烤形成便于剖开的圆馍。不同馍的发酵与烙烤方式有差异，观察坯体厚薄、边缘和烙后结构。",
+    "source": "#/detail/roujiamo",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-roujiamo-2",
+    "archive": "roujiamo",
+    "title": "腊汁熟肉",
+    "text": "肉夹馍的肉料经过卤煮和调味形成独特香味。观察熟肉软硬与可斩切程度，按实际口感保留肥瘦组合和适当肉汁。",
+    "source": "#/detail/roujiamo",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-roujiamo-3",
+    "archive": "roujiamo",
+    "title": "剖馍夹肉",
+    "text": "圆馍开口需能承托熟肉，避免切断两侧结构。斩肉后填入并视情况加入肉汁，成品既保留馍的形态，又能使肉馅在夹层均匀分布。",
+    "source": "#/detail/roujiamo",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-luosifen-1",
+    "archive": "luosifen",
+    "title": "干榨米粉",
+    "text": "柳州螺蛳粉以米制粉条为主食，通常与螺蛳汤、酸笋等搭配。米粉的复水和熟化影响条体韧度，整理时观察粗细、黏连和含水状态。",
+    "source": "#/detail/luosifen",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-luosifen-2",
+    "archive": "luosifen",
+    "title": "螺汤与酸香",
+    "text": "螺蛳汤提供鲜味和汤底特色，酸笋为典型酸香配料，腐竹和木耳等提供不同质地。汤底与各配料先分别准备，再按实际技艺组合。",
+    "source": "#/detail/luosifen",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-luosifen-3",
+    "archive": "luosifen",
+    "title": "装碗结构",
+    "text": "熟米粉与汤液组合后加入酸笋、腐竹等配料，观察粉条舒展和配料层次。螺蛳粉的地方特征应由汤底、米粉与配料共同体现。",
+    "source": "#/detail/luosifen",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-guobaorou-1",
+    "archive": "guobaorou",
+    "title": "里脊肉片和挂糊",
+    "text": "猪里脊切片后关注厚度，使受热和外层定形较一致。淀粉浆应围绕肉片形成适度包覆，避免局部完全裸露或严重堆积。",
+    "source": "#/detail/guobaorou",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-guobaorou-2",
+    "archive": "guobaorou",
+    "title": "油炸定形",
+    "text": "肉片下锅后观察外层由软浆变成稳定外壳的过程，减少粘连和反复翻折。部分地方版本采用复炸形成外层质地，仍需结合具体配方和操作条件。",
+    "source": "#/detail/guobaorou",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-guobaorou-3",
+    "archive": "guobaorou",
+    "title": "糖醋汁与脆度",
+    "text": "炸肉与糖醋汁结合时观察汁液附着和外壳状态。裹汁过久可能影响酥脆，过厚又会掩盖肉片形态。出锅应留意肉片分离。",
+    "source": "#/detail/guobaorou",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-jianbing-1",
+    "archive": "jianbing",
+    "title": "浆料和鏊面",
+    "text": "传统天津煎饼馃子的面浆有豆面等原料体系，浆体流动状态影响摊制厚薄。鏊面热量过高或过低都会影响展开与凝结。",
+    "source": "#/detail/jianbing",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-jianbing-2",
+    "archive": "jianbing",
+    "title": "摊浆摊蛋",
+    "text": "倒浆后用工具向外推展成连续薄饼，鸡蛋与饼面同步结合。观察边缘是否破损、厚度是否有明显差别，以及蛋液是否均匀分布。",
+    "source": "#/detail/jianbing",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-jianbing-3",
+    "archive": "jianbing",
+    "title": "加馃与折卷",
+    "text": "传统天津风味常见馃子或馃篦与酱料的组合，饼皮须能包住内料。收折时观察整体稳定和馃子质地，避免把其他地方薄饼误称为天津版本。",
+    "source": "#/detail/jianbing",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-huimian-1",
+    "archive": "huimian",
+    "title": "面坯与醒面",
+    "text": "河南烩面通常把小麦面制成便于后续拉宽的坯片。观察醒后面坯延展性，拉前调整形状与受力点，减少局部颈缩和断面。",
+    "source": "#/detail/huimian",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-huimian-2",
+    "archive": "huimian",
+    "title": "宽面抻拉",
+    "text": "宽面成形重视宽度和厚度变化，双手由坯端逐步协调牵拉。与兰州细拉面的反复出扣不同，烩面强调宽片形态和汤面组配。",
+    "source": "#/detail/huimian",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-huimian-3",
+    "archive": "huimian",
+    "title": "羊汤与入锅",
+    "text": "传统烩面常用羊肉汤，面片拉好后入汤熟化，再与肉、蔬菜及其他配料结合。注意汤底、面条状态和碗中配料层次。",
+    "source": "#/detail/huimian",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-reganmian-1",
+    "archive": "reganmian",
+    "title": "碱面和预处理",
+    "text": "武汉热干面地方工艺强调面条熟化后仍可分散，后续复热和拌制需方便进行。面条水分与表面状态会影响芝麻酱附着。",
+    "source": "#/detail/reganmian",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-reganmian-2",
+    "archive": "reganmian",
+    "title": "芝麻酱调制",
+    "text": "芝麻酱具有独特香气和稠度，调制时观察均匀性和流动性。咸味、香辛料及萝卜丁等配料按当地风格调整，酱层应能分散到面条上。",
+    "source": "#/detail/reganmian",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-reganmian-3",
+    "archive": "reganmian",
+    "title": "复热和热拌",
+    "text": "面条复热后沥去多余水分，趁热与芝麻酱和配料组配。观察条体是否结团、酱料是否均匀，成品属于干拌式面食而非大量汤汁的汤面。",
+    "source": "#/detail/reganmian",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-fish-chili-1",
+    "archive": "fish-chili",
+    "title": "鱼头整理",
+    "text": "剁椒鱼头选取能够平稳摆放的鱼头，处理时观察骨架、皮肉形态和切面，保持器皿和原料稳定。",
+    "source": "#/detail/fish-chili",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-fish-chili-2",
+    "archive": "fish-chili",
+    "title": "剁椒铺覆",
+    "text": "剁椒提供鲜辣、咸香等风味，辅以葱姜等配料。铺覆时注意分布及鱼头各部分的受热条件，观察鱼头与调味料的相对位置。",
+    "source": "#/detail/fish-chili",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-fish-chili-3",
+    "archive": "fish-chili",
+    "title": "蒸制汁液",
+    "text": "蒸汽与鱼头接触后形成熟化过程，器皿内汁液和调味料随加热融合。观察成品肉质与鱼头结构，不只以剁椒颜色判断结果。",
+    "source": "#/detail/fish-chili",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-menzi-1",
+    "archive": "menzi",
+    "title": "淀粉浆凝结",
+    "text": "焖子的地方做法以淀粉浆形成能够切块的凝胶体为重要基础。浆料混匀后经受热和成形，观察是否有未混开的团块以及冷却后的结构。",
+    "source": "#/detail/menzi",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-menzi-2",
+    "archive": "menzi",
+    "title": "切块和平煎",
+    "text": "成形坯切成大小相近的块状，平锅煎时观察贴锅面的变化和块体完整性。翻动过早可能破损，需结合实际外层定形。",
+    "source": "#/detail/menzi",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-menzi-3",
+    "archive": "menzi",
+    "title": "蒜汁与芝麻酱",
+    "text": "大连焖子常采用蒜汁、芝麻酱等配料。煎好后以味汁均匀覆盖块面，关注外层与内部的不同口感、调味浓度和块形。",
+    "source": "#/detail/menzi",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-cold-noodle-1",
+    "archive": "cold-noodle",
+    "title": "面条冷却",
+    "text": "延吉拌冷面的面条根据当地做法选用适合凉食的条体。熟化后按实际工艺冷却并沥水，观察是否粘连及条体弹性。",
+    "source": "#/detail/cold-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-cold-noodle-2",
+    "archive": "cold-noodle",
+    "title": "配料和酸辣调味",
+    "text": "蔬菜及其他配料需整理成便于同面条混合的形状。酱汁兼顾酸、辣等地方风味，先观察浓度再拌入。",
+    "source": "#/detail/cold-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-cold-noodle-3",
+    "archive": "cold-noodle",
+    "title": "拌合呈现",
+    "text": "冷面与配料均匀组配，使味汁接触条体。延吉风味与台湾凉面、日式冷面等都有不同配方，比较时注明地域差异。",
+    "source": "#/detail/cold-noodle",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-huoshao-1",
+    "archive": "huoshao",
+    "title": "火烧坯和外壳",
+    "text": "驴肉火烧包含特定面制火烧与熟驴肉夹馅体系。面坯整理、烙烤后形成便于剖开的外壳，观察厚薄、层次和完整性。",
+    "source": "#/detail/huoshao",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-huoshao-2",
+    "archive": "huoshao",
+    "title": "驴肉熟制切配",
+    "text": "夹馅必须确认使用熟驴肉。肉的卤煮、香辛料搭配和切配各有地方工艺，不能用牛肉、猪肉或肉夹馍的画面来证明驴肉加工。",
+    "source": "#/detail/huoshao",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-huoshao-3",
+    "archive": "huoshao",
+    "title": "夹制与汁液",
+    "text": "火烧打开后放入适量熟驴肉，观察馅料分布与外壳受力。卤汁的添加会影响馅料湿润和壳体质地，应以实际食用风格调整。",
+    "source": "#/detail/huoshao",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-milk-tea-1",
+    "archive": "milk-tea",
+    "title": "砖茶煮制",
+    "text": "蒙古奶茶具有草原茶饮文化特征，常由砖茶、水、奶品和盐等组成。煮茶时观察茶汤颜色和茶叶状态，具体茶浓度随习惯变化。",
+    "source": "#/detail/milk-tea",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-milk-tea-2",
+    "archive": "milk-tea",
+    "title": "茶汤与奶品",
+    "text": "茶汤同奶品结合后颜色与质地变化，受热时观察液面和均匀性。蒙古奶茶与港式奶茶、甜奶茶的文化和工艺各不相同。",
+    "source": "#/detail/milk-tea",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-milk-tea-3",
+    "archive": "milk-tea",
+    "title": "咸味和待客",
+    "text": "蒙古族奶茶常与日常饮食和待客习俗相联系，部分家庭按口味加入盐等调味。实际饮用可与地方乳制品或面点组合，分装时观察汤液均匀。",
+    "source": "#/detail/milk-tea",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-stinky-fish-1",
+    "archive": "stinky-fish",
+    "title": "鳜鱼和腌鲜",
+    "text": "臭鳜鱼的地方特色来自规范的鳜鱼处理及腌鲜工艺。应区别传统风味与腐败，原料需来源可靠。不可仅用气味或外表自行判断安全性。",
+    "source": "#/detail/stinky-fish",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-stinky-fish-2",
+    "archive": "stinky-fish",
+    "title": "鱼体烧制",
+    "text": "处理后的鳜鱼保持鱼体完整，同葱姜等调味料及味汁结合。观察翻动、浇汁和锅内热状态，减少鱼身破散。",
+    "source": "#/detail/stinky-fish",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-stinky-fish-3",
+    "archive": "stinky-fish",
+    "title": "收汁和鱼形",
+    "text": "烧制后鱼肉结构、鱼皮及汁液附着构成观察重点。出锅应尽量保存鱼身形态，不能以其他鱼种的普通煎制画面代替鳜鱼专项技艺。",
+    "source": "#/detail/stinky-fish",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-jiangxi-rice-1",
+    "archive": "jiangxi-rice",
+    "title": "小罐组配",
+    "text": "南昌瓦罐煨汤多使用小陶罐承装汤料，按肉类或蔬菜等食材性质组合。食材与加水量应匹配罐体，注意罐沿与盖合状态。",
+    "source": "#/detail/jiangxi-rice",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-jiangxi-rice-2",
+    "archive": "jiangxi-rice",
+    "title": "持续煨制",
+    "text": "瓦罐通过持续加热使汤料逐步熟化，工序关注热源、器皿及汤液变化。旺火快炒与缓慢煨汤的操作目的不同，不能以普通汤锅煮沸外观推断瓦罐过程。",
+    "source": "#/detail/jiangxi-rice",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-jiangxi-rice-3",
+    "archive": "jiangxi-rice",
+    "title": "出罐和汤品",
+    "text": "完成煨制后取出小罐，观察原料、汤体和罐口状态。取罐应使用合适工具，避免在热罐和蒸汽附近徒手操作。",
+    "source": "#/detail/jiangxi-rice",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-sweet-carp-1",
+    "archive": "sweet-carp",
+    "title": "鲤鱼刀纹",
+    "text": "糖醋鲤鱼通常保留整体鱼形，处理后按技艺设计刀纹。注意部位厚薄、刀口深浅和鱼身连接，避免因切得过深影响完整性。",
+    "source": "#/detail/sweet-carp",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-sweet-carp-2",
+    "archive": "sweet-carp",
+    "title": "油炸定形",
+    "text": "鱼体经过适当挂糊或处理后进入油炸阶段，观察外层定形及鱼身姿态。油温和鱼体厚薄共同影响过程，勿将其他鱼的烤制误认为这项技艺。",
+    "source": "#/detail/sweet-carp",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-sweet-carp-3",
+    "archive": "sweet-carp",
+    "title": "糖醋汁浇覆",
+    "text": "糖醋汁的流动与附着是观察重点，浇汁时兼顾刀纹、整体鱼形和成品色泽。过量味汁或长时间浸泡会影响外层口感。",
+    "source": "#/detail/sweet-carp",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wenchang-1",
+    "archive": "wenchang",
+    "title": "鸡体与原料",
+    "text": "文昌鸡是海南具有地方特色的鸡类原料及饮食文化。白切等常见食用方式重视鸡体整理与保留皮肉状态，其他烹制版本需注明。",
+    "source": "#/detail/wenchang",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wenchang-2",
+    "archive": "wenchang",
+    "title": "浸煮熟化",
+    "text": "浸煮鸡体时观察汤液受热、鸡体完整和各部位熟化。鸡的大小、部位厚薄与熟制情况有关，不以皮色作为唯一判断。",
+    "source": "#/detail/wenchang",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-wenchang-3",
+    "archive": "wenchang",
+    "title": "斩件和蘸味",
+    "text": "熟鸡斩件时固定案板和鸡体，观察不同部位切块和摆放，尽量保持鸡皮和肉层。蘸汁通常另行准备，根据地方习惯搭配。",
+    "source": "#/detail/wenchang",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-siwawa-1",
+    "archive": "siwawa",
+    "title": "薄皮和配菜",
+    "text": "贵阳丝娃娃强调薄饼与多种细丝配菜的组合。饼皮需可弯折，蔬菜丝整理得细长便于包裹，观察原料色泽和含水。",
+    "source": "#/detail/siwawa",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-siwawa-2",
+    "archive": "siwawa",
+    "title": "装馅折叠",
+    "text": "手托薄饼，将不同配菜放在中央逐渐收合成小包形，注意底部承托和开口。丝娃娃食用时通常保留可加入调料的开口。",
+    "source": "#/detail/siwawa",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-siwawa-3",
+    "archive": "siwawa",
+    "title": "蘸汁组合",
+    "text": "蘸汁与配菜的组合形成酸辣等地方风味。组配时观察汁液进入折好的薄饼后能否保持形态，避免过量液体破坏皮张。",
+    "source": "#/detail/siwawa",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-tsampa-1",
+    "archive": "tsampa",
+    "title": "青稞和粉料",
+    "text": "藏式糌粑通常由炒熟的青稞磨成粉，在高原饮食中具有重要地位。观察粉料颗粒与干燥状态，区分青稞粉与小麦粉、糯米粉等其他粉料。",
+    "source": "#/detail/tsampa",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-tsampa-2",
+    "archive": "tsampa",
+    "title": "酥油茶和调和",
+    "text": "以青稞粉配合酥油茶等液体逐渐调和。加液与搅拌的顺序会影响粉团湿润度，观察是否有未混匀的干粉或过湿区域。",
+    "source": "#/detail/tsampa",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-tsampa-3",
+    "archive": "tsampa",
+    "title": "手工捏团",
+    "text": "用手指将粉料和液体逐步搓捏成团，关注团体能否保持形态。糌粑与糯米糍粑是不同的食材和技艺，后者捶打糯米的实拍不能代替糌粑。",
+    "source": "#/detail/tsampa",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-qinghai-1",
+    "archive": "qinghai",
+    "title": "和面与醒坯",
+    "text": "羊肉面片用小麦面团整理成便于扯片的柔韧坯体。观察面坯能否伸展，避免表皮干裂或过湿黏手。",
+    "source": "#/detail/qinghai",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-qinghai-2",
+    "archive": "qinghai",
+    "title": "手扯小片",
+    "text": "与长条抻面不同，面片工序以手指从坯条扯成小片为主。每片厚薄与大小尽量相近，便于在汤中同时熟化。",
+    "source": "#/detail/qinghai",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-qinghai-3",
+    "archive": "qinghai",
+    "title": "羊汤与组配",
+    "text": "面片和羊肉汤构成青海地方风味，入汤后观察小片舒展及汤底、肉类和蔬菜配合。具体配料随地区家庭和店家变化。",
+    "source": "#/detail/qinghai",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-mutton-1",
+    "archive": "mutton",
+    "title": "羊肉和切配",
+    "text": "宁夏手抓羊肉常强调当地羊肉原料和肉块形态。前处理关注部位、骨肉关系和块形，便于后续清煮及分食。",
+    "source": "#/detail/mutton",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-mutton-2",
+    "archive": "mutton",
+    "title": "清煮的观察",
+    "text": "羊肉入汤后留意汤液热状态、肉质变化和各块熟化。清煮风格重视原料本味与香辛料的平衡，不需要靠大量浓酱遮盖肉质。",
+    "source": "#/detail/mutton",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-mutton-3",
+    "archive": "mutton",
+    "title": "分切和蘸味",
+    "text": "熟羊肉按食用需求分切，观察骨肉分离、肉块完整及摆盘。调味汁或配料随地方食俗变化，不能用烤羊肉或牛肉的实拍证明手抓制作。",
+    "source": "#/detail/mutton",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-nang-1",
+    "archive": "nang",
+    "title": "面坯的发酵",
+    "text": "新疆馕的面坯主要以面粉等材料制备，依具体种类进行和面、醒面及分剂。观察面团的柔韧性与分剂后的表面状态。",
+    "source": "#/detail/nang",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-nang-2",
+    "archive": "nang",
+    "title": "馕坯与戳花",
+    "text": "圆形馕坯常由拍压整形形成边缘与中心的厚薄差，部分种类使用专门的戳花工具形成纹样。观察中心和边缘的定型，避免把其他烤饼误称为馕。",
+    "source": "#/detail/nang",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-nang-3",
+    "archive": "nang",
+    "title": "馕坑烤制",
+    "text": "传统馕坑需要预热，馕坯贴入内壁后受热烘焙。观察贴壁、热量和馕表面逐步显色的变化；出馕须借助工具，避免靠近高温炉壁。",
+    "source": "#/detail/nang",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-pineapple-bun-1",
+    "archive": "pineapple-bun",
+    "title": "包身面团",
+    "text": "香港菠萝包的包身通常是发酵面包面团，其柔软膨松结构与表面酥皮不同。面坯分份后注意形态稳定，等待酥皮覆盖。",
+    "source": "#/detail/pineapple-bun",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-pineapple-bun-2",
+    "archive": "pineapple-bun",
+    "title": "酥皮的厚薄",
+    "text": "菠萝包表面酥皮由另制的材料体系形成，与包身组合。覆盖时观察厚度是否均匀、边缘是否贴合；某些版本会压出网格。",
+    "source": "#/detail/pineapple-bun",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-pineapple-bun-3",
+    "archive": "pineapple-bun",
+    "title": "烘烤裂纹",
+    "text": "受热后包身膨胀，酥皮表面逐渐显现裂纹和烤色。菠萝包名称常与表面纹理相联系，不能仅凭名称推断配方含有菠萝馅。",
+    "source": "#/detail/pineapple-bun",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-egg-tart-1",
+    "archive": "egg-tart",
+    "title": "挞皮层次",
+    "text": "葡式蛋挞通常以层酥类皮张承载蛋奶馅。压模时观察挞壁厚度、底部和层次完整性，避免过度压实影响后续烤制。",
+    "source": "#/detail/egg-tart",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-egg-tart-2",
+    "archive": "egg-tart",
+    "title": "蛋奶馅填装",
+    "text": "将蛋液与乳品等混合后观察均匀性、气泡和流动状态，填入挞壳时保留合理空间，避免溢出遮住边缘层次。",
+    "source": "#/detail/egg-tart",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-egg-tart-3",
+    "archive": "egg-tart",
+    "title": "烘烤观察",
+    "text": "蛋挞受热时挞皮膨起、蛋奶馅凝结，葡式风格常见表面烤色斑点。观察挞皮层次以及馅体状态，实际熟制条件取决于器具与尺寸。",
+    "source": "#/detail/egg-tart",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-oyster-1",
+    "archive": "oyster",
+    "title": "鲜蚵与浆料",
+    "text": "台湾蚵仔煎常用蚵仔、淀粉浆、鸡蛋和青菜等材料。蚵仔整理后注意形态和水分，淀粉浆应均匀，避免将普通煎蛋误认作蚵仔煎。",
+    "source": "#/detail/oyster",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-oyster-2",
+    "archive": "oyster",
+    "title": "平锅凝结",
+    "text": "平锅上蚵仔、蛋和淀粉浆随热量变化形成不同区域，观察浆层由流动变为凝结。青菜及蛋液的位置和先后随当地做法变化。",
+    "source": "#/detail/oyster",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-oyster-3",
+    "archive": "oyster",
+    "title": "翻面与酱汁",
+    "text": "待底层形成可翻动的结构后以锅铲整理外缘，翻动和取出时尽量保持完整。成品常与酱汁组合，其口感来自蚵肉、凝结浆层及蛋的不同质地。",
+    "source": "#/detail/oyster",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dandan-1",
+    "archive": "dandan",
+    "title": "肉臊加工",
+    "text": "担担面的肉臊与芽菜等配料可单独炒制，观察肉粒分散、受热及香味变化。与普通整块红烧肉的形态和烹调方式不同。",
+    "source": "#/detail/dandan",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dandan-2",
+    "archive": "dandan",
+    "title": "煮面及沥水",
+    "text": "面条熟化后沥去多余水分，使调味和肉臊能适度附着。条体粗细及软硬需要与所采用的地方配方匹配。",
+    "source": "#/detail/dandan",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dandan-3",
+    "archive": "dandan",
+    "title": "味汁和组配",
+    "text": "担担面常结合肉臊、芽菜、辣椒油等配料形成复合味道，组配时观察面条、味汁和臊子的分布。汤拌比例因不同版本而有差异。",
+    "source": "#/detail/dandan",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-buddha-1",
+    "archive": "buddha",
+    "title": "海味干货",
+    "text": "佛跳墙工艺包含多种食材分别处理，干货品类不同，处理方式与熟化状态也不同。学习时先辨别实际原料和各自需要的准备环节。",
+    "source": "#/detail/buddha",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-buddha-2",
+    "archive": "buddha",
+    "title": "入罐及层次",
+    "text": "将各类处理好的原料按实际要求与汤料组配，在器皿中安排位置。不同传统配方并不完全相同，不能凭普通炖肉或海鲜汤推断佛跳墙原料齐全。",
+    "source": "#/detail/buddha",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-buddha-3",
+    "archive": "buddha",
+    "title": "煨制和出品",
+    "text": "煨制强调汤料和多类原料持续受热与风味融合。观察汤液、原料质地和器皿状态，成品评价兼顾汤与各原料层次。",
+    "source": "#/detail/buddha",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-changfen-1",
+    "archive": "changfen",
+    "title": "米浆与馅",
+    "text": "广式肠粉需要适于摊展的米浆，与小麦面团成形不同。米浆静置后可能出现沉降，制作前观察混合均匀，以及馅料粒度与含水。",
+    "source": "#/detail/changfen",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-changfen-2",
+    "archive": "changfen",
+    "title": "蒸盘上的凝结",
+    "text": "米浆倒入托盘或对应器具后铺展成层，受蒸汽作用逐步凝结。关注厚薄一致、边缘完整及馅料摆放，不能用普通小麦饼代替米浆蒸制。",
+    "source": "#/detail/changfen",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-changfen-3",
+    "archive": "changfen",
+    "title": "刮板卷起",
+    "text": "凝结后的粉皮用刮板或相应工具起卷，避免反复撕扯。装盘后观察粉皮柔滑、卷形及调味汁的附着与分布。",
+    "source": "#/detail/changfen",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-salted-duck-1",
+    "archive": "salted-duck",
+    "title": "腌制与鸭体",
+    "text": "盐水鸭包括鸭体整理、盐味浸润及后续煮制。观察鸭体完整、皮肉层次和腌制均匀性，需依据明确工艺和规范食材进行。",
+    "source": "#/detail/salted-duck",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-salted-duck-2",
+    "archive": "salted-duck",
+    "title": "煮制和熟化",
+    "text": "鸭坯经过腌制后进行煮制，观察锅内热状态以及鸭体结构变化。盐水鸭的皮面和肉质不同于挂炉烤鸭的烤皮效果。",
+    "source": "#/detail/salted-duck",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-salted-duck-3",
+    "archive": "salted-duck",
+    "title": "熟鸭分切",
+    "text": "待熟鸭适于切配时按部位分切并摆盘，关注切块完整、骨肉关系及皮面。南京盐水鸭也称桂花鸭的地方食俗与时令文化相关。",
+    "source": "#/detail/salted-duck",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dongpo-1",
+    "archive": "dongpo",
+    "title": "方形五花肉块",
+    "text": "东坡肉常以保留皮层和肥瘦层次的较大方形五花肉块为特征。整理块形时关注比例及边角，使其后续长时间焖制仍可保持结构。",
+    "source": "#/detail/dongpo",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dongpo-2",
+    "archive": "dongpo",
+    "title": "酒、酱汁与上色",
+    "text": "东坡肉的味汁与肉块在受热过程中逐步结合。调味配方因地方和传承版本变化，观察表面色泽与酱汁附着时避免过度翻动肉块。",
+    "source": "#/detail/dongpo",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-dongpo-3",
+    "archive": "dongpo",
+    "title": "慢焖成形",
+    "text": "长时间温和加热帮助肉块软化，出品需要检查方块形态、皮肉层次和汁液状态。普通切成碎块的红烧肉成品不足以证明东坡肉方块工艺。",
+    "source": "#/detail/dongpo",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-shengjian-1",
+    "archive": "shengjian",
+    "title": "面坯与馅心",
+    "text": "上海生煎馒头常由面团与猪肉等馅料组成，面皮体系和馅料含汁状态因店家版本不同。面坯需适于包制及后续平锅熟化。",
+    "source": "#/detail/shengjian",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-shengjian-2",
+    "archive": "shengjian",
+    "title": "包坯收口",
+    "text": "手托面皮后集中馅料并连续捏合，观察底部与收口是否稳定。生煎的摆放方式依工艺而异，重点在馅心包覆、坯体完整及大小均匀。",
+    "source": "#/detail/shengjian",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-shengjian-3",
+    "archive": "shengjian",
+    "title": "煎蒸熟化",
+    "text": "平锅中兼有锅底接触加热与水汽熟化，观察水油状态和底面变色。成品通常具有底部酥香、上部柔软的组合质地，注意取出时包体完整。",
+    "source": "#/detail/shengjian",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-suanlafen-1",
+    "archive": "suanlafen",
+    "title": "红薯粉和浸润",
+    "text": "重庆酸辣粉常用红薯等淀粉制成的粉条，条体在浸润和熟化时会发生软硬与透明度变化。辨识粉条时区别米粉、麦面与淀粉条。",
+    "source": "#/detail/suanlafen",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-suanlafen-2",
+    "archive": "suanlafen",
+    "title": "酸辣味汁",
+    "text": "酸辣粉的特色是酸、辣以及香味配料的组合，汤底和调料通常分别准备。观察味汁稀稠和辣油分布，配料按地方做法选择。",
+    "source": "#/detail/suanlafen",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-suanlafen-3",
+    "archive": "suanlafen",
+    "title": "熟粉和装碗",
+    "text": "粉条熟化后沥去多余水分并与酸辣汤汁组配，观察条体不断裂、不过度黏结以及配料分层。不同粉条粗细需相应观察熟化。",
+    "source": "#/detail/suanlafen",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-zhajiang-1",
+    "archive": "zhajiang",
+    "title": "面码整理",
+    "text": "北京炸酱面常有多种新鲜蔬菜菜码，切成适合与面条混合的形状。肉丁与面酱属于单独处理的酱料部分，应与菜码分别准备。",
+    "source": "#/detail/zhajiang",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-zhajiang-2",
+    "archive": "zhajiang",
+    "title": "酱料炒制",
+    "text": "炒制肉丁与面酱的过程中观察肉料受热、酱汁油水状态和附着。持续加热时注意锅底，避免局部焦化与酱料浓度失衡。",
+    "source": "#/detail/zhajiang",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "study-zhajiang-3",
+    "archive": "zhajiang",
+    "title": "干拌组配",
+    "text": "熟面沥水后加入适量炸酱与菜码，分散拌合，使面条、酱和清爽配菜均匀组合。炸酱面与汤面不同，味汁的浓度和每份用量对口感影响明显。",
+    "source": "#/detail/zhajiang",
+    "sourceTitle": "食艺有数整理研习资料 · 原创技艺说明",
+    "kind": "instruction"
+  },
+  {
+    "id": "source-cn-cooking",
+    "title": "中餐烹饪技艺与食俗的国家级项目资料",
+    "text": "2021年中餐烹饪技艺与食俗列入第五批国家级非遗代表性项目，项目编号Ⅷ-269，申报单位为中国烹饪协会。其内涵包括原料选择、切配、烹调和享用等文化实践。中餐的方法包括蒸煮、炒炸、煎烤、炖煨、拌炝与腌卤等多种方式。该项目是综合性文化项目，不能据此认为平台的每一道菜都对应独立国家级项目。",
+    "source": "https://www.ihchina.cn/Article/Index/detail?id=23583",
+    "archives": [
+      "wok",
+      "dimsum",
+      "duck",
+      "mapo"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-mapo-history",
+    "title": "成都麻婆豆腐与郫县豆瓣",
+    "text": "中国非物质文化遗产网刊载的川菜访谈回忆了成都万福桥附近旧式麻婆豆腐店的现场烹制。原料包括新制豆腐、郫县豆瓣和鲜牛肉，成品注重鲜嫩、香滑和温度。该文强调川菜并非只有麻辣味，并以清鲜类菜肴说明复合风味的多样性。",
+    "source": "https://www.ihchina.cn/project_details/10586/",
+    "archives": [
+      "mapo",
+      "wok"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-tofu",
+    "title": "豆腐传统加工：凝固与成形",
+    "text": "国家级传统豆腐技艺资料以黄豆为基础，记录浸泡、磨碎、分离、煮浆、凝固及成形等步骤。八公山相关项目记录石磨、铁锅、包单、筛及成形工具等。鲜豆腐、豆干、腐皮等不同产品从原料加工与成形条件发展而来。",
+    "source": "https://www.ihchina.cn/Article/Index/detail?id=14756",
+    "archives": [
+      "mapo",
+      "braised-tofu"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-fu-yen",
+    "title": "福州肉燕燕皮加工及地方非遗",
+    "text": "《非遗里的中国》福建专题记述传统燕皮制作从猪后腿肉捶打处理开始，去筋后配合粉料加工，经过擀、拍形成薄片，再切为方形燕皮。这说明肉燕以肉制成的燕皮区别于一般面粉馄饨皮。",
+    "source": "https://www.ihchina.cn/project_details/27167.html",
+    "archives": [
+      "fuzhou"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-fu-yen-heritage",
+    "title": "福州同利肉燕与三坊七巷",
+    "text": "2023年中国文化报的非遗街区报道记录同利肉燕老铺与三坊七巷的关联，并介绍第四代传承人将展示馆延伸至福州长乐机场。该案例展示传统饮食工艺借助展示空间、城市街区和旅游传播延续。",
+    "source": "https://www.ihchina.cn/news_1_details/28769.html",
+    "archives": [
+      "fuzhou"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-luosifen-ich",
+    "title": "柳州螺蛳粉的原料与米粉技艺",
+    "text": "柳州螺蛳粉制作技艺是国家级米粉制作技艺相关项目。官方资料说明石螺用于熬汤，干榨粉为主要米食，酸笋、腐竹和木耳等形成不同滋味及口感。柳州的稻谷、水资源与地方自然环境影响原料发展。",
+    "source": "https://www.ihchina.cn/project_details/23595",
+    "archives": [
+      "luosifen"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-nang-ich",
+    "title": "新疆馕制作技艺",
+    "text": "新疆馕制作技艺于2021年作为传统面食制作技艺的扩展项目列入第五批国家级名录。官方资料列举油馕、糖馕、肉馕及芝麻馕等种类。工序包括和面醒面、分剂、制坯、压花、预热馕坑、调温及贴壁烤制。",
+    "source": "https://www.ihchina.cn/art/detail/id/23796.html",
+    "archives": [
+      "nang"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-mutton-ich",
+    "title": "宁夏手抓羊肉的地域原料文化",
+    "text": "国家级宁夏手抓羊肉制作技艺资料指出手抓羊肉流行于我国西北多民族饮食中。宁夏地理、草场以及地方羊的种群特点为这项饮食技艺提供原料基础。该风味的形成与畜牧生产和当地饮食习惯相关。",
+    "source": "https://www.ihchina.cn/project_details/23799.html",
+    "archives": [
+      "mutton",
+      "qinghai"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-buddha-ich",
+    "title": "聚春园佛跳墙制作技艺",
+    "text": "聚春园佛跳墙制作技艺是国家级传统技艺项目，资料述及福州聚春园传承发展传统佛跳墙制作工艺，影响广泛。食材选择、组合与煨制的技艺传承体现闽菜汤品及海味加工文化。",
+    "source": "https://www.ihchina.cn/project_details/14668.html",
+    "archives": [
+      "buddha"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-buddha-creator",
+    "title": "佛跳墙选料和煨制传承",
+    "text": "代表性传承人罗世伟的官方资料记载其在聚春园佛跳墙的选料和煨制方面完善现代制作规范，并制定量化标准。该案例说明复合汤品的原料处理、煨制条件及工艺标准化具有关联。",
+    "source": "https://www.ihchina.cn/art/detail/id/3180.html",
+    "archives": [
+      "buddha"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-huimian-zhengzhou",
+    "title": "郑州烩面的汤底与宽面",
+    "text": "郑州市官方美食介绍记录烩面以羊肉、羊骨制作汤，面粉经和揉后手工拉为有宽度的条状面，配以羊肉、黄花菜、木耳等。就此可识别烩面以汤、面片和配菜为整体的制作路径。",
+    "source": "https://www.zhengzhou.gov.cn/view43/6581491.jhtml",
+    "archives": [
+      "huimian"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-reganmian-wuchang",
+    "title": "武汉过早与热干面",
+    "text": "武昌区政府的汉味早点介绍将热干面列为武汉过早的重要食品，其食用习惯与地方生活节奏和气候有关。热干面体现便于组配和快速食用的地域饮食传统。",
+    "source": "https://www.wuchang.gov.cn/zjwc/wcly/chi/hwzd/202103/t20210324_1655434.html",
+    "archives": [
+      "reganmian"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-guobaorou-chifeng",
+    "title": "赤峰锅包肉与地方口味",
+    "text": "赤峰市文旅资料描述其地方锅包肉采用猪里脊切片、淀粉包覆、两次油炸、最后调味的做法。该版本突出咸鲜和蒜香并有一定甜酸，说明东北地区同类菜肴的实际味型存在地方差别。",
+    "source": "https://wlj.chifeng.gov.cn/zwxx/wlzx/202507/t20250730_2632983.html",
+    "archives": [
+      "guobaorou"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-jianbing-tj",
+    "title": "天津早点文化与煎饼馃子",
+    "text": "天津政务网报道的津味早点文化旅游节包括煎饼馃子、锅巴菜和豆腐脑等传统早餐，并组织制作观摩。煎饼馃子与天津日常早餐文化、地方手艺和饮食记忆紧密联系。",
+    "source": "https://www.tj.gov.cn/sy/tjxw/202404/t20240424_6608638.html",
+    "archives": [
+      "jianbing"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-pineapple-hk",
+    "title": "香港菠萝包制作技艺调查",
+    "text": "香港非物质文化遗产普查建议清单对菠萝包制作分别介绍菠萝皮和包身，前者含油脂、蛋、低筋面粉等材料，包身用高筋面粉、水、酵母与糖等。两部分组合后烘焙形成特色表面与面包层。",
+    "source": "https://www.districtcouncils.gov.hk/central/doc/2012_2015/common/clsac/831/20130919-CLSAC-Paper-38-2013-Annex-II.pdf#page=40",
+    "archives": [
+      "pineapple-bun"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-egg-macao",
+    "title": "澳门葡式蛋挞的饮食传播",
+    "text": "澳门旅游局在土生菜及葡国菜文化介绍中收录葡挞，反映葡式蛋挞传入澳门后成为当地受欢迎的食品之一。它构成澳门多元饮食文化中的烘焙点心代表。",
+    "source": "https://www.macaotourism.gov.mo/zh-hans/article/taste-of-macao/macanese-and-portuguese-dishes",
+    "archives": [
+      "egg-tart"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-shengjian-shanghai",
+    "title": "上海传统工艺目录中的生煎馒头",
+    "text": "上海市文化和旅游局公布的第一批传统工艺振兴目录记录南翔小笼馒头制作技艺及黄浦区生煎馒头制作技艺。两种面点分别具有独立的地域工艺和传承背景。",
+    "source": "https://whlyj.sh.gov.cn/wlyw/20201224/f4d14eac4fd2469aa218db7eb5bfc64d.html",
+    "archives": [
+      "shengjian",
+      "xiaolong"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-fuchun",
+    "title": "扬州传统茶点的面团与馅心",
+    "text": "富春茶点代表性传承人徐永珍的官方资料记载其掌握水调面、油酥面、擀捏蒸等技艺，强调发酵面团柔软度及点心馅的选料、刀工、加工和调味。此资料可用于比较传统中式面点的共用工艺。",
+    "source": "https://www.ihchina.cn/ccr_detail/3174/",
+    "archives": [
+      "buns",
+      "dimsum",
+      "dumpling"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-salted-duck-festival",
+    "title": "南京盐水鸭与时令文化",
+    "text": "非遗网的地方中秋美食介绍提及南京盐水鸭与桂花时节的饮食文化，民间亦称桂花鸭。这里的时令名称反映地方饮食习俗，不能仅从名称推断食材一定添加桂花。",
+    "source": "https://www.ihchina.cn/art/detail/id/10214.html",
+    "archives": [
+      "salted-duck"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "source-tibet-tsampa",
+    "title": "西藏非遗与糌粑加工",
+    "text": "中国非物质文化遗产网的西藏非遗生活专题介绍糌粑相关传统谷物加工与饮食实践。糌粑作为藏族生活中的食品，与高原地区青稞生产、加工和日常饮食相关。",
+    "source": "https://www.ihchina.cn/project_details/10441.html",
+    "archives": [
+      "tsampa"
+    ],
+    "sourceTitle": "官方文化与文旅资料整理",
+    "kind": "reference"
+  },
+  {
+    "id": "technique-wheat-starch",
+    "title": "小麦面团与淀粉浆的区别",
+    "text": "小麦面团可以形成面筋网络，常利用揉、饧和拉伸塑形；红薯或其他淀粉浆受水和热作用形成凝胶结构，适于焖子及粉条等不同食品。米浆蒸制和糯米粉捏合也有各自的材料属性。比较技艺时必须先确认原料。",
+    "source": "#/archives",
+    "archives": [
+      "lanzhou",
+      "knife",
+      "huimian",
+      "qinghai",
+      "menzi",
+      "changfen",
+      "oyster",
+      "suanlafen"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-dough-rest",
+    "title": "饧面、发酵与面团状态",
+    "text": "饧面重视面团在静置时水分和受力状态的调整；发酵则包含微生物产生气体和面团结构变化。拉面等工艺主要关注延展性，发酵包子和面包还需要蓬松结构。不同面点不能套用同一静置标准。",
+    "source": "#/archives",
+    "archives": [
+      "lanzhou",
+      "knife",
+      "huimian",
+      "buns",
+      "shengjian",
+      "nang"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-fold-method",
+    "title": "面点收口动作比较",
+    "text": "小笼和包子常逐步捏褶收拢圆形面皮；水饺通常沿折合边连续捏紧；馄饨由薄皮折合；春卷通过纵向包卷和两边封边；烧卖则常保留顶部开口。应依据目标形态判断动作成功。",
+    "source": "#/archives",
+    "archives": [
+      "xiaolong",
+      "buns",
+      "dumpling",
+      "wonton",
+      "springroll",
+      "shumai",
+      "fuzhou"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-noodle-shapes",
+    "title": "削、拉、扯、挤的面食成形",
+    "text": "刀削通过削刀连续走刀产生面片，兰州拉面依双手拉伸和对折形成长丝，烩面拉展为宽条，面片以手扯成小片，挤压面借助孔口连续出条。工具、原料状态、成形轨迹和成品截面是四项判断依据。",
+    "source": "#/archives",
+    "archives": [
+      "knife",
+      "lanzhou",
+      "huimian",
+      "qinghai",
+      "peng"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-damp-filling",
+    "title": "馅料水分与皮张破裂",
+    "text": "水分偏高的馅料会增加皮张受力和粘合难度，尤其在薄皮、封边或油炸包卷中。先观察皮的厚薄、馅心量、边缘是否干净，再检查包制力度与受热。不能将所有破皮情况归因于皮太薄。",
+    "source": "#/archives",
+    "archives": [
+      "xiaolong",
+      "buns",
+      "dumpling",
+      "springroll",
+      "wonton",
+      "mooncake"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-sauce-cling",
+    "title": "味汁附着与收汁状态",
+    "text": "味汁附着与水分、油脂、淀粉浓度及加热过程有关。豆腐重视轻推维持块形，红烧肉关注慢焖后裹汁，炸制肉片和鲤鱼则兼顾外层定形与浇汁。过度收汁可能导致浓稠或粘锅。",
+    "source": "#/archives",
+    "archives": [
+      "mapo",
+      "braised-tofu",
+      "braised-pork",
+      "dongpo",
+      "guobaorou",
+      "sweet-carp"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-pan-steam",
+    "title": "蒸、煎与煎蒸的差异",
+    "text": "蒸制通过蒸汽传热，常观察皮张、馅料和膨胀；平煎主要由锅面接触传热形成底部颜色；煎蒸还利用锅内水汽进行熟化。生煎与蒸包子的关键差异包括底部受热与成品质地。",
+    "source": "#/archives",
+    "archives": [
+      "dimsum",
+      "buns",
+      "xiaolong",
+      "shengjian",
+      "shumai",
+      "changfen"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-frying-shell",
+    "title": "挂糊、炸制和外壳形成",
+    "text": "挂糊通过浆料包覆原料，油炸形成受热外层；春卷已由卷皮包裹，炸制中观察皮面固定；锅包肉与糖醋鲤鱼则观察挂糊与肉片或鱼体的结合。炸制后加入味汁的方式会影响外层口感。",
+    "source": "#/archives",
+    "archives": [
+      "guobaorou",
+      "sweet-carp",
+      "springroll"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-steamed-rice",
+    "title": "米浆、米线和米粉工艺比较",
+    "text": "肠粉重在将米浆摊薄蒸凝并卷起，米线和米粉则先形成条状主食，之后熟化并与汤料配菜组合。过桥米线和螺蛳粉的汤底、配料以及文化背景不同，不能将任意米粉视频当成对应工序。",
+    "source": "#/archives",
+    "archives": [
+      "changfen",
+      "yunnan",
+      "luosifen"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-sweet-dough",
+    "title": "糯米粉、青稞粉与发酵小麦面",
+    "text": "汤圆外皮主要是糯米粉制成的粉团，糌粑以炒熟青稞磨粉并与酥油茶等调和，包子和菠萝包使用小麦面团发酵成形。原料、加工状态和最终质地形成方式各有区别。",
+    "source": "#/archives",
+    "archives": [
+      "tangyuan",
+      "tsampa",
+      "buns",
+      "pineapple-bun"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-whole-fish",
+    "title": "鱼类整形、改刀、蒸与炸",
+    "text": "剁椒鱼头关注鱼头整理与蒸制，臭鳜鱼以规范处理后的鳜鱼烧制为特色，糖醋鲤鱼重点包括鲤鱼改刀、油炸定形和糖醋浇汁。影像辨识应确认鱼种或可见部位以及具体加热方式。",
+    "source": "#/archives",
+    "archives": [
+      "fish-chili",
+      "stinky-fish",
+      "sweet-carp"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-duck-chicken",
+    "title": "整禽烤制、浸煮和切配",
+    "text": "挂炉烤鸭通过炉内烤炙形成皮层特征，盐水鸭经过腌制和煮制，白切文昌鸡强调鸡体浸煮及斩件。即使成品都需要切配，各自的原料和受热工序也有明确差异。",
+    "source": "#/archives",
+    "archives": [
+      "duck",
+      "salted-duck",
+      "wenchang"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-pork-braise",
+    "title": "红烧肉与东坡肉的结构比较",
+    "text": "两者常使用五花肉并形成酱汁风味。东坡肉尤其重视较大方形肉块、皮层与肥瘦层次及慢焖后完整性。红烧肉块形和味型更多样。学习时可比较切配、上色、熟化、收汁和装盘形态。",
+    "source": "#/archives",
+    "archives": [
+      "braised-pork",
+      "dongpo"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-regional-cold",
+    "title": "热干面、红油拌面与延吉冷面",
+    "text": "这几类面食都可能有拌制动作，但温度、面条材料和味汁有差别。热干面重芝麻酱和热拌，红油拌面重油汁，延吉冷面有地方酸辣风味和凉食状态，炸酱面及担担面还各有肉酱肉臊体系。",
+    "source": "#/archives",
+    "archives": [
+      "reganmian",
+      "spicy-noodle",
+      "cold-noodle",
+      "zhajiang",
+      "dandan"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-soup-service",
+    "title": "汤料单独制作与组配",
+    "text": "汤和主食可以分别制备再组合。观察汤的来源、热状态与味型，主食的熟化、沥水及最终配料分布。汤料制作画面与成品食用画面能回答的问题不同，不能混用为加工证据。",
+    "source": "#/archives",
+    "archives": [
+      "lanzhou",
+      "yunnan",
+      "luosifen",
+      "char-siu-noodle",
+      "huimian",
+      "qinghai",
+      "wonton"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-pastry-shape",
+    "title": "糕饼压模、酥皮覆盖及挞壳成形",
+    "text": "月饼先包馅后压印纹样；菠萝包将独立制作的酥皮覆盖在面包坯上；葡式蛋挞则用挞皮承装流动蛋奶馅。它们都经过烘烤，但模具目的、结构与烤后状态不同。",
+    "source": "#/archives",
+    "archives": [
+      "mooncake",
+      "pineapple-bun",
+      "egg-tart"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-wrapped-leaf",
+    "title": "粽叶包裹与薄皮包裹",
+    "text": "粽子依靠叶片折合及束绳固定糯米；春卷使用薄皮折卷和封合；丝娃娃多保留添加汁液的开口；水饺以面皮捏边。应分别观察承托、包料、封合与成坯稳定性。",
+    "source": "#/archives",
+    "archives": [
+      "zongzi",
+      "springroll",
+      "siwawa",
+      "dumpling"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-fresh-rice",
+    "title": "糯米、粳米与炒饭原料",
+    "text": "糯米及糯米粉适于形成粘连结构，粽子和汤圆分别利用颗粒与粉团的性质。炒饭强调米粒分散、配料均匀与锅中状态。不同米类食品的目标口感决定处理方式。",
+    "source": "#/archives",
+    "archives": [
+      "fried-rice",
+      "zongzi",
+      "tangyuan"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-street-food",
+    "title": "街头面点的工序观察",
+    "text": "街头食品常在有限空间内完成连续的备料、加热、组配和出品。研习时可记录工具、投料顺序、可见状态及成品，不从街头售卖画面推断未展示的前期加工。",
+    "source": "#/archives",
+    "archives": [
+      "jianbing",
+      "oyster",
+      "roujiamo",
+      "huoshao",
+      "shengjian"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-video-evidence",
+    "title": "用实拍核对菜品与技艺",
+    "text": "影像对照时先确认菜品或食材身份，再观察具体动作、器具、时间和状态变化。相同手部动作不能自动证明地方技艺相同；缺乏前后工序的片段只能作为该可见环节的证据。技术说明来自档案与研习资料，实拍结论应限于可见画面。",
+    "source": "#/archives",
+    "archives": [
+      "duck",
+      "knife",
+      "mapo",
+      "tsampa",
+      "fuzhou"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-practice-observe",
+    "title": "姿态分析如何用于烹饪练习",
+    "text": "视频姿态检测可以估计身体关键点、手腕活动和肘部角度，适用于观察位置变化与动作连续性。食材质量、刀口与手部细节、味型和熟度仍须结合实际视频画面与工序知识判断。多人遮挡、近景手部或无人体全身画面会降低姿态可见性。",
+    "source": "#/archives",
+    "archives": [
+      "lanzhou",
+      "knife",
+      "wok",
+      "xiaolong",
+      "dumpling"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-compare-broth",
+    "title": "炖、煨与清煮",
+    "text": "慢炖和煨制通常关注持续加热下肉和汤的逐步变化，清煮偏重原料本味。佛跳墙、瓦罐汤与东坡肉器皿、原料和成品不同，汤品不能仅以浓度评判，肉类也不能仅靠上色判断。",
+    "source": "#/archives",
+    "archives": [
+      "buddha",
+      "jiangxi-rice",
+      "mutton",
+      "dongpo"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-taste-regions",
+    "title": "川菜、湘菜与粤菜的观察维度",
+    "text": "川菜包含多种复合味型，麻辣只是其中一种；湘菜实例可观察剁椒调味与蒸制；粤式点心和海鲜实例可关注原料质地、精细成形及加热。各地菜系内部存在风格变化，不能把地域概念简化成单一味道。",
+    "source": "#/archives",
+    "archives": [
+      "mapo",
+      "kungpao",
+      "dandan",
+      "fish-chili",
+      "dimsum",
+      "changfen",
+      "wok-prawn"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "technique-safe-visual",
+    "title": "熟化状态与视觉观察的边界",
+    "text": "从视频或图片可以描述可见的颜色、表面变化、蒸汽、形态和汁液，但不能凭单帧颜色确认所有食材内部已经安全熟化。实际练习需遵守食材和器具使用规范，必要时采用适当测量并结合明确工艺。",
+    "source": "#/archives",
+    "archives": [
+      "duck",
+      "wenchang",
+      "oyster",
+      "hotpot",
+      "fish-chili"
+    ],
+    "sourceTitle": "食艺有数跨技艺比较 · 原创教学整理",
+    "kind": "instruction"
+  },
+  {
+    "id": "recognition-dish-001",
+    "food": "番茄炒蛋",
+    "aliases": [
+      "西红柿炒鸡蛋",
+      "炒西红柿鸡蛋"
+    ],
+    "title": "番茄炒蛋 · 识别与食艺知识",
+    "text": "番茄炒蛋（西红柿炒鸡蛋、炒西红柿鸡蛋）。红色略软的番茄块与黄色炒蛋块混合，常有少量红色番茄汁包覆蛋瓣。一般使用番茄、鸡蛋和基础调味。区别于番茄蛋花汤的明显汤液及细碎蛋花。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-002",
+    "food": "鱼香肉丝",
+    "aliases": [
+      "鱼香肉丝"
+    ],
+    "title": "鱼香肉丝 · 识别与食艺知识",
+    "text": "鱼香肉丝（鱼香肉丝）。细猪肉丝常与木耳丝、笋丝或其他蔬菜丝搭配，汁色红棕，有一定芡汁附着。鱼香味来自调味组合，菜名不必然含鱼肉。仅凭红油无法区分其他炒肉丝。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-003",
+    "food": "回锅肉",
+    "aliases": [
+      "四川回锅肉"
+    ],
+    "title": "回锅肉 · 识别与食艺知识",
+    "text": "回锅肉（四川回锅肉）。常见大片或较细的带皮五花肉切片，受热后边缘微卷，配青蒜或椒类、豆瓣味汁。与红烧肉大块形态不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-004",
+    "food": "水煮鱼",
+    "aliases": [
+      "沸腾鱼",
+      "水煮鱼片"
+    ],
+    "title": "水煮鱼 · 识别与食艺知识",
+    "text": "水煮鱼（沸腾鱼、水煮鱼片）。白色薄鱼片位于红色辣油汤液中，表面常有干辣椒和花椒，也可能有豆芽等底菜。与酸菜鱼的酸菜、淡黄色汤底区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-005",
+    "food": "水煮肉片",
+    "aliases": [
+      "川味水煮肉片"
+    ],
+    "title": "水煮肉片 · 识别与食艺知识",
+    "text": "水煮肉片（川味水煮肉片）。薄肉片置于辣味汤汁和底菜中，常覆盖辣椒、花椒等调料。若肉片颜色不清，只从外观不能确认猪肉或牛肉。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-006",
+    "food": "酸菜鱼",
+    "aliases": [
+      "酸菜鱼片"
+    ],
+    "title": "酸菜鱼 · 识别与食艺知识",
+    "text": "酸菜鱼（酸菜鱼片）。薄鱼片与较明显的酸菜叶、梗同在浅黄或灰黄汤中，部分版本有辣椒。与红油水煮鱼的色彩和配料不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-007",
+    "food": "辣子鸡",
+    "aliases": [
+      "重庆辣子鸡",
+      "歌乐山辣子鸡"
+    ],
+    "title": "辣子鸡 · 识别与食艺知识",
+    "text": "辣子鸡（重庆辣子鸡、歌乐山辣子鸡）。鸡肉小块混在大量干辣椒中，颜色偏红棕，可能有芝麻、花椒。与宫保鸡丁的花生和较明显酱汁区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-008",
+    "food": "夫妻肺片",
+    "aliases": [
+      "川味肺片"
+    ],
+    "title": "夫妻肺片 · 识别与食艺知识",
+    "text": "夫妻肺片（川味肺片）。薄切牛肉或杂碎片拌油性红汁，常见辣椒油、花生末、香菜。名称不能证明实际使用某种内脏。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-009",
+    "food": "口水鸡",
+    "aliases": [
+      "口水鸡凉菜"
+    ],
+    "title": "口水鸡 · 识别与食艺知识",
+    "text": "口水鸡（口水鸡凉菜）。熟鸡斩件浇红油、花椒、蒜等调味，常见完整鸡皮和浅色肉层。与棒棒鸡细丝、白切鸡另蘸酱的呈现方式区分。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-010",
+    "food": "棒棒鸡",
+    "aliases": [
+      "四川棒棒鸡"
+    ],
+    "title": "棒棒鸡 · 识别与食艺知识",
+    "text": "棒棒鸡（四川棒棒鸡）。常见鸡丝或撕鸡片与红油、芝麻等调料拌合，摆盘可能搭配黄瓜。与口水鸡的块状斩件有所区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-011",
+    "food": "干煸四季豆",
+    "aliases": [
+      "干煸豆角"
+    ],
+    "title": "干煸四季豆 · 识别与食艺知识",
+    "text": "干煸四季豆（干煸豆角）。四季豆表皮皱起、有少量焦色，可能搭配肉末、干辣椒和蒜末。与清炒四季豆更光滑的外观不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-012",
+    "food": "干锅花菜",
+    "aliases": [
+      "干锅菜花"
+    ],
+    "title": "干锅花菜 · 识别与食艺知识",
+    "text": "干锅花菜（干锅菜花）。花菜小朵表面出现焦色，可能搭配肉片、干辣椒、青椒，锅中游离汤汁通常较少。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-013",
+    "food": "干锅土豆片",
+    "aliases": [
+      "干锅洋芋片"
+    ],
+    "title": "干锅土豆片 · 识别与食艺知识",
+    "text": "干锅土豆片（干锅洋芋片）。土豆片或块表面微焦，配辣椒、香葱、肉料等，常以小锅盛放。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-014",
+    "food": "泡椒凤爪",
+    "aliases": [
+      "泡椒鸡爪"
+    ],
+    "title": "泡椒凤爪 · 识别与食艺知识",
+    "text": "泡椒凤爪（泡椒鸡爪）。整只或分段鸡爪与浅色泡椒液组合，通常能见关节和皮层。仅凭颜色不能判断加工是否按规范完成。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-015",
+    "food": "剁椒蒸排骨",
+    "aliases": [
+      "剁椒排骨"
+    ],
+    "title": "剁椒蒸排骨 · 识别与食艺知识",
+    "text": "剁椒蒸排骨（剁椒排骨）。小排骨块与细剁椒、蒜等调料蒸制，见骨段及裹汁。与剁椒鱼头的鱼体骨架区别明显。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-016",
+    "food": "酸辣土豆丝",
+    "aliases": [
+      "炒土豆丝"
+    ],
+    "title": "酸辣土豆丝 · 识别与食艺知识",
+    "text": "酸辣土豆丝（炒土豆丝）。细长浅黄土豆丝与红绿椒丝，常保持清爽色泽，表面油亮。区别于金针菇的菌柄与腌制萝卜丝。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-017",
+    "food": "京酱肉丝",
+    "aliases": [
+      "京味肉丝"
+    ],
+    "title": "京酱肉丝 · 识别与食艺知识",
+    "text": "京酱肉丝（京味肉丝）。细猪肉丝裹深棕甜面酱味汁，常与葱丝、薄饼或豆腐皮搭配。与鱼香肉丝的多色蔬菜和味汁不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-018",
+    "food": "酱爆鸡丁",
+    "aliases": [
+      "酱爆鸡"
+    ],
+    "title": "酱爆鸡丁 · 识别与食艺知识",
+    "text": "酱爆鸡丁（酱爆鸡）。鸡丁裹厚薄适度的深色酱汁，辅料可有黄瓜等。与宫保鸡丁的干椒、花生特征形成区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-019",
+    "food": "地三鲜",
+    "aliases": [
+      "东北地三鲜"
+    ],
+    "title": "地三鲜 · 识别与食艺知识",
+    "text": "地三鲜（东北地三鲜）。茄子、土豆、青椒组合成较大块，常裹一层红棕咸鲜汁。三类蔬菜的颜色和形状可作为辨识证据。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-020",
+    "food": "小鸡炖蘑菇",
+    "aliases": [
+      "东北炖鸡蘑菇"
+    ],
+    "title": "小鸡炖蘑菇 · 识别与食艺知识",
+    "text": "小鸡炖蘑菇（东北炖鸡蘑菇）。鸡块、蘑菇及可能的粉条在棕色汤汁中，成品近于炖菜。需确认菌菇和鸡块，不能仅认作红烧鸡。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-021",
+    "food": "猪肉炖粉条",
+    "aliases": [
+      "猪肉粉条"
+    ],
+    "title": "猪肉炖粉条 · 识别与食艺知识",
+    "text": "猪肉炖粉条（猪肉粉条）。五花肉或其他猪肉块、半透明粉条和汤汁，常见东北风味。与牛肉米线的粉条原料与肉类形态不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-022",
+    "food": "酸菜白肉",
+    "aliases": [
+      "酸菜炖白肉"
+    ],
+    "title": "酸菜白肉 · 识别与食艺知识",
+    "text": "酸菜白肉（酸菜炖白肉）。浅色酸白菜与带肥瘦层次的猪肉片炖在汤中，有时加入粉条。酸菜叶梗清楚可见。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-023",
+    "food": "溜肉段",
+    "aliases": [
+      "东北熘肉段"
+    ],
+    "title": "溜肉段 · 识别与食艺知识",
+    "text": "溜肉段（东北熘肉段）。炸成形的猪肉段裹咸鲜汁，常配青椒等，块形比锅包肉薄片更厚。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-024",
+    "food": "拔丝地瓜",
+    "aliases": [
+      "拔丝红薯"
+    ],
+    "title": "拔丝地瓜 · 识别与食艺知识",
+    "text": "拔丝地瓜（拔丝红薯）。油炸红薯块裹糖，热时可见拉出的糖丝。单帧金黄色炸块无法确证拔丝。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-025",
+    "food": "德州扒鸡",
+    "aliases": [
+      "德州扒鸡"
+    ],
+    "title": "德州扒鸡 · 识别与食艺知识",
+    "text": "德州扒鸡（德州扒鸡）。整鸡造型紧凑，表皮多为棕黄色，肉质在传统成品中强调软烂。具体地方身份需结合来源。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-026",
+    "food": "葱烧海参",
+    "aliases": [
+      "葱烧海参"
+    ],
+    "title": "葱烧海参 · 识别与食艺知识",
+    "text": "葱烧海参（葱烧海参）。深色海参条或整只海参与葱段在棕色味汁中，海参形态和表面纹理是识别特征。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-027",
+    "food": "九转大肠",
+    "aliases": [
+      "鲁菜九转大肠"
+    ],
+    "title": "九转大肠 · 识别与食艺知识",
+    "text": "九转大肠（鲁菜九转大肠）。猪大肠常切成厚圆段，裹红棕汁，切面环形和层状组织较明显。外观可能与普通红烧肥肠相近。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-028",
+    "food": "红烧茄子",
+    "aliases": [
+      "烧茄子"
+    ],
+    "title": "红烧茄子 · 识别与食艺知识",
+    "text": "红烧茄子（烧茄子）。软化的紫皮白肉茄子块或条被棕色味汁覆盖，经常有葱蒜椒类配料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-029",
+    "food": "鱼香茄子",
+    "aliases": [
+      "鱼香烧茄子"
+    ],
+    "title": "鱼香茄子 · 识别与食艺知识",
+    "text": "鱼香茄子（鱼香烧茄子）。茄子条或块带红棕调味汁，通常见蒜、葱或辣椒等。鱼香是调味类型，不能从外观判断是否含实际鱼肉。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-030",
+    "food": "酱茄子",
+    "aliases": [
+      "东北酱茄子"
+    ],
+    "title": "酱茄子 · 识别与食艺知识",
+    "text": "酱茄子（东北酱茄子）。较完整的茄子条、段或整根软化，深色酱汁覆盖，常见蒜香等配料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-031",
+    "food": "蒜蓉油麦菜",
+    "aliases": [
+      "炒油麦菜"
+    ],
+    "title": "蒜蓉油麦菜 · 识别与食艺知识",
+    "text": "蒜蓉油麦菜（炒油麦菜）。长形绿色叶片和菜梗，表面油润，常见蒜蓉。与生菜、莴笋叶可能相似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-032",
+    "food": "蒜蓉空心菜",
+    "aliases": [
+      "炒通菜",
+      "炒蕹菜"
+    ],
+    "title": "蒜蓉空心菜 · 识别与食艺知识",
+    "text": "蒜蓉空心菜（炒通菜、炒蕹菜）。细长中空茎和狭长绿叶，炒后颜色鲜绿，常有蒜与椒类。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-033",
+    "food": "清炒上海青",
+    "aliases": [
+      "炒青菜",
+      "炒小油菜"
+    ],
+    "title": "清炒上海青 · 识别与食艺知识",
+    "text": "清炒上海青（炒青菜、炒小油菜）。绿色叶片和浅绿宽梗，常呈清爽油润状态。需观察梗叶形状与小白菜区分。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-034",
+    "food": "香菇菜心",
+    "aliases": [
+      "香菇青菜"
+    ],
+    "title": "香菇菜心 · 识别与食艺知识",
+    "text": "香菇菜心（香菇青菜）。整颗或切片香菇与绿色菜心在清鲜或浅棕汁中组合。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-035",
+    "food": "芹菜炒香干",
+    "aliases": [
+      "香干炒芹菜"
+    ],
+    "title": "芹菜炒香干 · 识别与食艺知识",
+    "text": "芹菜炒香干（香干炒芹菜）。芹菜段混合棕黄豆干条，配辣椒或其他调味。香干切面通常比普通豆腐紧密。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-036",
+    "food": "韭菜炒鸡蛋",
+    "aliases": [
+      "韭菜鸡蛋"
+    ],
+    "title": "韭菜炒鸡蛋 · 识别与食艺知识",
+    "text": "韭菜炒鸡蛋（韭菜鸡蛋）。绿色细韭菜段与黄色鸡蛋块混合，区别于蒜薹炒蛋的较粗圆形梗。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-037",
+    "food": "苦瓜炒蛋",
+    "aliases": [
+      "苦瓜鸡蛋"
+    ],
+    "title": "苦瓜炒蛋 · 识别与食艺知识",
+    "text": "苦瓜炒蛋（苦瓜鸡蛋）。带起伏外缘的浅绿色苦瓜片与黄色炒蛋同盘。苦瓜切面明显。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-038",
+    "food": "西兰花炒虾仁",
+    "aliases": [
+      "虾仁西兰花"
+    ],
+    "title": "西兰花炒虾仁 · 识别与食艺知识",
+    "text": "西兰花炒虾仁（虾仁西兰花）。绿色西兰花花球与弯曲粉白虾仁搭配，表面常有浅色汁液。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-039",
+    "food": "清蒸鲈鱼",
+    "aliases": [
+      "蒸鲈鱼"
+    ],
+    "title": "清蒸鲈鱼 · 识别与食艺知识",
+    "text": "清蒸鲈鱼（蒸鲈鱼）。整鱼或鱼段蒸制，常铺葱姜丝并有浅色或酱油汁，肉表较少炸壳。鱼的种类应结合鱼体特征及来源。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-040",
+    "food": "清蒸石斑鱼",
+    "aliases": [
+      "蒸石斑"
+    ],
+    "title": "清蒸石斑鱼 · 识别与食艺知识",
+    "text": "清蒸石斑鱼（蒸石斑）。整鱼蒸后皮肉形态完整，有葱丝、酱汁等。单凭成品不能可靠分辨所有鱼种。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-041",
+    "food": "松鼠桂鱼",
+    "aliases": [
+      "松鼠鳜鱼"
+    ],
+    "title": "松鼠桂鱼 · 识别与食艺知识",
+    "text": "松鼠桂鱼（松鼠鳜鱼）。鱼肉改花刀后炸成向外蓬松形状，浇红橙色糖醋汁，常保留鱼头。与整尾糖醋鲤鱼的改刀成形不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-042",
+    "food": "西湖醋鱼",
+    "aliases": [
+      "醋鱼"
+    ],
+    "title": "西湖醋鱼 · 识别与食艺知识",
+    "text": "西湖醋鱼（醋鱼）。蒸煮鱼体覆以棕色酸甜汁，通常无蓬松炸壳。地方版本和鱼种需结合具体材料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-043",
+    "food": "红烧鱼",
+    "aliases": [
+      "烧鱼"
+    ],
+    "title": "红烧鱼 · 识别与食艺知识",
+    "text": "红烧鱼（烧鱼）。整鱼或鱼段与红棕酱汁组合，鱼皮和鱼肉形态依烧制方式不同。无法仅凭外观看出鱼种。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-044",
+    "food": "糖醋带鱼",
+    "aliases": [
+      "糖醋鱼段"
+    ],
+    "title": "糖醋带鱼 · 识别与食艺知识",
+    "text": "糖醋带鱼（糖醋鱼段）。带鱼长条切段有明显鱼皮和骨线，外层炸制后裹酸甜汁。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-045",
+    "food": "炸带鱼",
+    "aliases": [
+      "煎炸带鱼"
+    ],
+    "title": "炸带鱼 · 识别与食艺知识",
+    "text": "炸带鱼（煎炸带鱼）。长条带鱼分段，外面呈金黄色，有时薄糊或粉层。与糖醋带鱼相比不一定有明显汁液。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-046",
+    "food": "糖醋里脊",
+    "aliases": [
+      "糖醋肉条"
+    ],
+    "title": "糖醋里脊 · 识别与食艺知识",
+    "text": "糖醋里脊（糖醋肉条）。猪里脊条挂糊炸后裹红橙酸甜汁。与锅包肉的扁平大片和溜肉段的厚块区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-047",
+    "food": "咕咾肉",
+    "aliases": [
+      "咕噜肉",
+      "菠萝咕咾肉"
+    ],
+    "title": "咕咾肉 · 识别与食艺知识",
+    "text": "咕咾肉（咕噜肉、菠萝咕咾肉）。炸肉块与菠萝、青红椒等在酸甜红橙味汁中组合，肉块常较圆。与糖醋里脊的长条区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-048",
+    "food": "梅菜扣肉",
+    "aliases": [
+      "梅干菜扣肉"
+    ],
+    "title": "梅菜扣肉 · 识别与食艺知识",
+    "text": "梅菜扣肉（梅干菜扣肉）。五花肉长片叠排在碗盘顶部，下面或周边可见深色梅干菜，整体有扣碗造型。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-049",
+    "food": "粉蒸肉",
+    "aliases": [
+      "米粉蒸肉"
+    ],
+    "title": "粉蒸肉 · 识别与食艺知识",
+    "text": "粉蒸肉（米粉蒸肉）。五花肉片或肉块外覆细颗粒米粉层，经蒸制保持软糯。有时有红薯、土豆垫底。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-050",
+    "food": "蒜泥白肉",
+    "aliases": [
+      "蒜泥肉片"
+    ],
+    "title": "蒜泥白肉 · 识别与食艺知识",
+    "text": "蒜泥白肉（蒜泥肉片）。白煮带皮五花肉薄片铺展，浇蒜泥与红油或酱汁。与回锅肉的锅炒卷边区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-051",
+    "food": "红焖羊肉",
+    "aliases": [
+      "红烧羊肉"
+    ],
+    "title": "红焖羊肉 · 识别与食艺知识",
+    "text": "红焖羊肉（红烧羊肉）。羊肉块在红棕浓汁中，有时配萝卜、辣椒。表面外观无法确保肉种，需食材信息。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-052",
+    "food": "孜然羊肉",
+    "aliases": [
+      "孜然炒羊肉"
+    ],
+    "title": "孜然羊肉 · 识别与食艺知识",
+    "text": "孜然羊肉（孜然炒羊肉）。薄羊肉片或小块和孜然粉、辣椒、洋葱等快炒，盘面通常较干香。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-053",
+    "food": "葱爆羊肉",
+    "aliases": [
+      "大葱炒羊肉"
+    ],
+    "title": "葱爆羊肉 · 识别与食艺知识",
+    "text": "葱爆羊肉（大葱炒羊肉）。羊肉薄片与粗大葱段快速炒合，浅棕或浓棕汁。葱段和薄片结构是辨识线索。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-054",
+    "food": "羊肉串",
+    "aliases": [
+      "烤羊肉串"
+    ],
+    "title": "羊肉串 · 识别与食艺知识",
+    "text": "羊肉串（烤羊肉串）。羊肉块穿串烤制，表面焦香且常有孜然和辣椒粉。其他肉串形态相似，不能只靠颜色认定肉种。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-055",
+    "food": "羊杂汤",
+    "aliases": [
+      "羊杂碎汤"
+    ],
+    "title": "羊杂汤 · 识别与食艺知识",
+    "text": "羊杂汤（羊杂碎汤）。肺、肚、肠等羊杂切块或条在汤中，常配香菜和胡椒。需要结合食材确认部位。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-056",
+    "food": "牛肉炖土豆",
+    "aliases": [
+      "土豆炖牛肉"
+    ],
+    "title": "牛肉炖土豆 · 识别与食艺知识",
+    "text": "牛肉炖土豆（土豆炖牛肉）。牛肉块与土豆块在红棕汤汁中慢炖，土豆边缘变软。与土豆猪肉可相似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-057",
+    "food": "黑椒牛柳",
+    "aliases": [
+      "黑椒牛肉条"
+    ],
+    "title": "黑椒牛柳 · 识别与食艺知识",
+    "text": "黑椒牛柳（黑椒牛肉条）。牛肉条与彩椒、洋葱等炒合，常见深色黑椒酱和颗粒。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-058",
+    "food": "蚝油牛肉",
+    "aliases": [
+      "蚝油炒牛肉"
+    ],
+    "title": "蚝油牛肉 · 识别与食艺知识",
+    "text": "蚝油牛肉（蚝油炒牛肉）。薄牛肉片或条与葱蒜蔬菜同炒，表面棕亮味汁。不能单凭棕色确认蚝油。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-059",
+    "food": "萝卜牛腩",
+    "aliases": [
+      "萝卜炖牛腩"
+    ],
+    "title": "萝卜牛腩 · 识别与食艺知识",
+    "text": "萝卜牛腩（萝卜炖牛腩）。白萝卜大块与带筋牛腩块在汤中炖煮，萝卜透亮软化，牛腩保留纤维与筋膜层次。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-060",
+    "food": "牛肉丸汤",
+    "aliases": [
+      "牛丸汤"
+    ],
+    "title": "牛肉丸汤 · 识别与食艺知识",
+    "text": "牛肉丸汤（牛丸汤）。多颗圆形肉丸在汤中，常配萝卜或蔬菜。肉丸的种类需切面或原料信息确认。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-061",
+    "food": "潮汕牛肉火锅",
+    "aliases": [
+      "牛肉涮锅"
+    ],
+    "title": "潮汕牛肉火锅 · 识别与食艺知识",
+    "text": "潮汕牛肉火锅（牛肉涮锅）。清汤锅与不同部位的鲜切牛肉片、肉丸和蘸料组合。照片若只见肉盘，难以确认具体部位。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-062",
+    "food": "盐焗鸡",
+    "aliases": [
+      "客家盐焗鸡"
+    ],
+    "title": "盐焗鸡 · 识别与食艺知识",
+    "text": "盐焗鸡（客家盐焗鸡）。整鸡黄褐皮色或撕件呈现，常有较紧实皮层和浅色鸡肉。与烤鸡、白切鸡可能外形相似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-063",
+    "food": "红烧鸡块",
+    "aliases": [
+      "烧鸡块"
+    ],
+    "title": "红烧鸡块 · 识别与食艺知识",
+    "text": "红烧鸡块（烧鸡块）。鸡块连骨或去骨与红棕味汁组合，常见葱姜椒类配料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-064",
+    "food": "可乐鸡翅",
+    "aliases": [
+      "可乐鸡翅中"
+    ],
+    "title": "可乐鸡翅 · 识别与食艺知识",
+    "text": "可乐鸡翅（可乐鸡翅中）。整齐鸡翅中或翅段表面裹深红棕亮汁，常见骨节。仅凭色泽不能确认一定使用可乐。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-065",
+    "food": "蒜香排骨",
+    "aliases": [
+      "蒜蓉炸排骨"
+    ],
+    "title": "蒜香排骨 · 识别与食艺知识",
+    "text": "蒜香排骨（蒜蓉炸排骨）。猪排骨短块表面色泽金黄或棕褐，常见炸蒜末。与蒸排骨湿润状态不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-066",
+    "food": "豉汁蒸排骨",
+    "aliases": [
+      "豆豉排骨"
+    ],
+    "title": "豉汁蒸排骨 · 识别与食艺知识",
+    "text": "豉汁蒸排骨（豆豉排骨）。短排骨块蒸制，有黑色豆豉颗粒、蒜和椒类，常盛小碟或竹笼。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-067",
+    "food": "酱汁鸡爪",
+    "aliases": [
+      "虎皮凤爪",
+      "豉汁凤爪"
+    ],
+    "title": "酱汁鸡爪 · 识别与食艺知识",
+    "text": "酱汁鸡爪（虎皮凤爪、豉汁凤爪）。鸡爪外皮起皱或色泽深棕，入味后有汁液。鸡爪关节结构明显。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-068",
+    "food": "叉烧",
+    "aliases": [
+      "蜜汁叉烧"
+    ],
+    "title": "叉烧 · 识别与食艺知识",
+    "text": "叉烧（蜜汁叉烧）。烤制猪肉外沿常呈红棕色，切片见肉纤维和表面甜咸汁。与烧鹅或烤鸭需观察皮层和肉种。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-069",
+    "food": "烧鹅",
+    "aliases": [
+      "广式烧鹅"
+    ],
+    "title": "烧鹅 · 识别与食艺知识",
+    "text": "烧鹅（广式烧鹅）。完整鹅体或斩件，皮色红棕油亮，切面含皮肉。与烤鸭外观相似，需原料或店家信息。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-070",
+    "food": "白切鸡",
+    "aliases": [
+      "白斩鸡"
+    ],
+    "title": "白切鸡 · 识别与食艺知识",
+    "text": "白切鸡（白斩鸡）。熟整鸡斩块，皮色浅黄，鸡肉浅色，常另配姜葱蘸汁。与深色烤鸡皮层区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-071",
+    "food": "海南鸡饭",
+    "aliases": [
+      "鸡饭"
+    ],
+    "title": "海南鸡饭 · 识别与食艺知识",
+    "text": "海南鸡饭（鸡饭）。浅色熟鸡切件配以米饭、汤或蘸汁及黄瓜等。是成套主食组合，具体地域版本不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-072",
+    "food": "潮州鱼饭",
+    "aliases": [
+      "鱼饭"
+    ],
+    "title": "潮州鱼饭 · 识别与食艺知识",
+    "text": "潮州鱼饭（鱼饭）。整鱼或鱼块熟制、冷却呈现，鱼体通常保持完整。名称中的饭不代表一定含米饭。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-073",
+    "food": "砂锅粥",
+    "aliases": [
+      "海鲜砂锅粥"
+    ],
+    "title": "砂锅粥 · 识别与食艺知识",
+    "text": "砂锅粥（海鲜砂锅粥）。米粒软化呈粥体，砂锅内可能见虾、蟹等海鲜和葱花。与普通白粥主要区别在配料与浓度。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-074",
+    "food": "皮蛋瘦肉粥",
+    "aliases": [
+      "皮蛋粥"
+    ],
+    "title": "皮蛋瘦肉粥 · 识别与食艺知识",
+    "text": "皮蛋瘦肉粥（皮蛋粥）。白色或浅灰米粥中可见深色半透明皮蛋块和瘦肉条、葱花。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-075",
+    "food": "八宝粥",
+    "aliases": [
+      "甜粥",
+      "腊八粥"
+    ],
+    "title": "八宝粥 · 识别与食艺知识",
+    "text": "八宝粥（甜粥、腊八粥）。多种谷物、豆类、枣或干果煮成浓粥，颗粒颜色多样。具体配方因地区节令而异。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-076",
+    "food": "小米粥",
+    "aliases": [
+      "黄米粥"
+    ],
+    "title": "小米粥 · 识别与食艺知识",
+    "text": "小米粥（黄米粥）。浅黄色细小米粒煮成流动或浓稠粥体，区别于大颗粒白米粥。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-077",
+    "food": "豆浆",
+    "aliases": [
+      "现磨豆浆"
+    ],
+    "title": "豆浆 · 识别与食艺知识",
+    "text": "豆浆（现磨豆浆）。乳白或淡黄色饮料，通常盛杯碗。单凭外观很难与牛奶等辨别，需要原料说明。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-078",
+    "food": "豆腐脑",
+    "aliases": [
+      "豆花"
+    ],
+    "title": "豆腐脑 · 识别与食艺知识",
+    "text": "豆腐脑（豆花）。柔软半凝固豆制品盛碗，可能加卤汁或糖水，不同地域咸甜差异。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-079",
+    "food": "油条",
+    "aliases": [
+      "炸油条"
+    ],
+    "title": "油条 · 识别与食艺知识",
+    "text": "油条（炸油条）。长条膨松油炸面制品，常两条相连并呈金黄色，切面有明显气孔。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-080",
+    "food": "麻团",
+    "aliases": [
+      "芝麻球",
+      "煎堆"
+    ],
+    "title": "麻团 · 识别与食艺知识",
+    "text": "麻团（芝麻球、煎堆）。圆形油炸点心表面裹芝麻，内部可能空心或有豆沙等馅。与无芝麻糖球区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-081",
+    "food": "糖油饼",
+    "aliases": [
+      "油饼"
+    ],
+    "title": "糖油饼 · 识别与食艺知识",
+    "text": "糖油饼（油饼）。较扁平圆形油炸面点，表面金黄或糖层棕色，和馃子、油条形状不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-082",
+    "food": "葱油饼",
+    "aliases": [
+      "葱花饼"
+    ],
+    "title": "葱油饼 · 识别与食艺知识",
+    "text": "葱油饼（葱花饼）。扁圆面饼外层焦黄，带绿色葱花或层状切面。通常为平锅烙制或煎制。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-083",
+    "food": "手抓饼",
+    "aliases": [
+      "层酥手抓饼"
+    ],
+    "title": "手抓饼 · 识别与食艺知识",
+    "text": "手抓饼（层酥手抓饼）。扁圆层状面饼经煎烙，边缘可见蓬松薄层，常加入鸡蛋等配料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-084",
+    "food": "锅贴",
+    "aliases": [
+      "煎锅贴"
+    ],
+    "title": "锅贴 · 识别与食艺知识",
+    "text": "锅贴（煎锅贴）。长形或月牙形面点，底面焦黄，顶部可能封合或留口。与水饺的水煮外观及生煎圆包形区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-085",
+    "food": "馅饼",
+    "aliases": [
+      "肉馅饼",
+      "菜馅饼"
+    ],
+    "title": "馅饼 · 识别与食艺知识",
+    "text": "馅饼（肉馅饼、菜馅饼）。扁圆面饼内含肉或蔬菜馅，外部经锅煎或烙至焦色。切面可见皮馅。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-086",
+    "food": "韭菜盒子",
+    "aliases": [
+      "韭菜鸡蛋盒子"
+    ],
+    "title": "韭菜盒子 · 识别与食艺知识",
+    "text": "韭菜盒子（韭菜鸡蛋盒子）。月牙或半圆大面点，内馅常为韭菜和蛋，外皮煎黄。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-087",
+    "food": "炸春卷",
+    "aliases": [
+      "炸卷"
+    ],
+    "title": "炸春卷 · 识别与食艺知识",
+    "text": "炸春卷（炸卷）。细长卷状面点外皮金黄脆，切面可见馅料。与透明米纸鲜春卷区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-088",
+    "food": "凉皮",
+    "aliases": [
+      "陕西凉皮"
+    ],
+    "title": "凉皮 · 识别与食艺知识",
+    "text": "凉皮（陕西凉皮）。宽扁半透明或白色米麦制皮条，与黄瓜丝、面筋和调味汁拌合。不同制法原料需确认。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-089",
+    "food": "凉面",
+    "aliases": [
+      "川味凉面",
+      "四川凉面"
+    ],
+    "title": "凉面 · 识别与食艺知识",
+    "text": "凉面（川味凉面、四川凉面）。冷却面条拌油、醋、芝麻酱或辣椒等，配黄瓜、豆芽等因地域变化。不能凭凉食一词决定地域。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-090",
+    "food": "葱油拌面",
+    "aliases": [
+      "上海葱油面"
+    ],
+    "title": "葱油拌面 · 识别与食艺知识",
+    "text": "葱油拌面（上海葱油面）。面条拌深浅酱汁与葱油，常有炸成棕色的葱段，呈干拌状态。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-091",
+    "food": "阳春面",
+    "aliases": [
+      "清汤面"
+    ],
+    "title": "阳春面 · 识别与食艺知识",
+    "text": "阳春面（清汤面）。较细面条在清亮汤中，常配葱花和少量油脂，配菜较少。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-092",
+    "food": "雪菜肉丝面",
+    "aliases": [
+      "雪菜面"
+    ],
+    "title": "雪菜肉丝面 · 识别与食艺知识",
+    "text": "雪菜肉丝面（雪菜面）。汤面或拌面配切碎雪菜与肉丝，雪菜常呈深绿黄棕色。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-093",
+    "food": "牛肉面",
+    "aliases": [
+      "红烧牛肉面"
+    ],
+    "title": "牛肉面 · 识别与食艺知识",
+    "text": "牛肉面（红烧牛肉面）。面条、牛肉片或块与汤组合，汤色依据清汤或红烧不同。不是所有牛肉面都是兰州牛肉面。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-094",
+    "food": "榨菜肉丝面",
+    "aliases": [
+      "肉丝榨菜面"
+    ],
+    "title": "榨菜肉丝面 · 识别与食艺知识",
+    "text": "榨菜肉丝面（肉丝榨菜面）。榨菜细条和肉丝为常见配料，汤面中可辨认条状配菜。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-095",
+    "food": "重庆小面",
+    "aliases": [
+      "麻辣小面"
+    ],
+    "title": "重庆小面 · 识别与食艺知识",
+    "text": "重庆小面（麻辣小面）。细面配辣油、花椒、葱姜等，可有豌豆、杂酱等变化。与红油拌面及担担面需结合配料和汤底分辨。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-096",
+    "food": "刀切面",
+    "aliases": [
+      "手擀面"
+    ],
+    "title": "刀切面 · 识别与食艺知识",
+    "text": "刀切面（手擀面）。面皮擀薄后切出宽窄不同条形。成品面碗无法判断刀切、手拉或机器成形，需查看制作录像。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-097",
+    "food": "臊子面",
+    "aliases": [
+      "岐山臊子面"
+    ],
+    "title": "臊子面 · 识别与食艺知识",
+    "text": "臊子面（岐山臊子面）。汤面配肉臊或蔬菜丁，部分地方版汤味酸辣。臊子粒度和配菜是观察重点。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-098",
+    "food": "油泼面",
+    "aliases": [
+      "陕西油泼面"
+    ],
+    "title": "油泼面 · 识别与食艺知识",
+    "text": "油泼面（陕西油泼面）。较宽面条上常覆辣椒粉、葱蒜等，经热油浇淋形成香味，通常干拌。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-099",
+    "food": "biangbiang面",
+    "aliases": [
+      "扯面",
+      "裤带面"
+    ],
+    "title": "biangbiang面 · 识别与食艺知识",
+    "text": "biangbiang面（扯面、裤带面）。宽而长的手拉面条，常与油泼辣子或其他臊子组配。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-100",
+    "food": "南昌拌粉",
+    "aliases": [
+      "江西拌粉"
+    ],
+    "title": "南昌拌粉 · 识别与食艺知识",
+    "text": "南昌拌粉（江西拌粉）。米制粉条拌辣椒、萝卜干、葱等调料，通常干拌，条体较圆。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-101",
+    "food": "桂林米粉",
+    "aliases": [
+      "卤菜粉"
+    ],
+    "title": "桂林米粉 · 识别与食艺知识",
+    "text": "桂林米粉（卤菜粉）。较圆米粉与卤汁、卤肉、酸豆角、花生等组配，配方因店家而异。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-102",
+    "food": "常德米粉",
+    "aliases": [
+      "湖南米粉"
+    ],
+    "title": "常德米粉 · 识别与食艺知识",
+    "text": "常德米粉（湖南米粉）。圆粉或扁粉配肉码与汤底，常见酸辣调味。具体地域需要店家信息确认。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-103",
+    "food": "荆州早堂面",
+    "aliases": [
+      "早堂面"
+    ],
+    "title": "荆州早堂面 · 识别与食艺知识",
+    "text": "荆州早堂面（早堂面）。传统汤面配码料和汤底。只凭一碗汤面无法确认地方名称。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-104",
+    "food": "河粉炒牛肉",
+    "aliases": [
+      "干炒牛河",
+      "干炒河粉"
+    ],
+    "title": "河粉炒牛肉 · 识别与食艺知识",
+    "text": "河粉炒牛肉（干炒牛河、干炒河粉）。宽扁米制河粉与牛肉片、豆芽等炒合，表面带酱色，米条宽度明显。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-105",
+    "food": "炒米粉",
+    "aliases": [
+      "炒米线",
+      "炒粉"
+    ],
+    "title": "炒米粉 · 识别与食艺知识",
+    "text": "炒米粉（炒米线、炒粉）。较细或较圆的米制粉条与配菜炒制，区别于麦制炒面，原料需结合实际。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-107",
+    "food": "煲仔饭",
+    "aliases": [
+      "砂锅饭"
+    ],
+    "title": "煲仔饭 · 识别与食艺知识",
+    "text": "煲仔饭（砂锅饭）。小煲内米饭与腊味、肉类或蔬菜同组合，常有酱汁与锅巴。器皿和米饭结构是识别线索。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-108",
+    "food": "腊味饭",
+    "aliases": [
+      "腊肠饭"
+    ],
+    "title": "腊味饭 · 识别与食艺知识",
+    "text": "腊味饭（腊肠饭）。米饭配腊肠片或腊肉，常呈红棕肉色与白米对比。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-109",
+    "food": "卤肉饭",
+    "aliases": [
+      "台湾卤肉饭",
+      "鲁肉饭"
+    ],
+    "title": "卤肉饭 · 识别与食艺知识",
+    "text": "卤肉饭（台湾卤肉饭、鲁肉饭）。米饭上覆盖细小红棕卤猪肉及卤汁，常配蛋、酸菜等，肥瘦肉粒常明显。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-110",
+    "food": "红烧肉盖饭",
+    "aliases": [
+      "红烧肉饭"
+    ],
+    "title": "红烧肉盖饭 · 识别与食艺知识",
+    "text": "红烧肉盖饭（红烧肉饭）。米饭上配五花肉块和酱汁，与卤肉饭的小肉丁呈现形式有所不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-111",
+    "food": "蛋炒饭",
+    "aliases": [
+      "炒饭"
+    ],
+    "title": "蛋炒饭 · 识别与食艺知识",
+    "text": "蛋炒饭（炒饭）。米粒与炒成碎块或蛋液包裹的鸡蛋组合，配菜不固定。与扬州风味需结合配料区分。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-112",
+    "food": "酱油炒饭",
+    "aliases": [
+      "酱香炒饭"
+    ],
+    "title": "酱油炒饭 · 识别与食艺知识",
+    "text": "酱油炒饭（酱香炒饭）。饭粒呈浅棕或深棕酱色，与鸡蛋蔬菜等搭配，米粒相对分散。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-113",
+    "food": "粢饭团",
+    "aliases": [
+      "上海粢饭",
+      "糯米饭团"
+    ],
+    "title": "粢饭团 · 识别与食艺知识",
+    "text": "粢饭团（上海粢饭、糯米饭团）。糯米包油条等内馅，形成椭圆或长条饭团，切面可见糯米与馅料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-114",
+    "food": "糯米鸡",
+    "aliases": [
+      "荷叶糯米鸡"
+    ],
+    "title": "糯米鸡 · 识别与食艺知识",
+    "text": "糯米鸡（荷叶糯米鸡）。荷叶包裹糯米、鸡肉、香菇等蒸制，展开叶片可见有肉馅的糯米块。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-115",
+    "food": "八宝饭",
+    "aliases": [
+      "甜糯米饭"
+    ],
+    "title": "八宝饭 · 识别与食艺知识",
+    "text": "八宝饭（甜糯米饭）。碗扣或圆形甜糯米饭，表面常见枣、莲子等配料，内部可能有豆沙。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-116",
+    "food": "粽叶糯米饭",
+    "aliases": [
+      "糯米饭"
+    ],
+    "title": "粽叶糯米饭 · 识别与食艺知识",
+    "text": "粽叶糯米饭（糯米饭）。糯米与粽叶香味或其他配料组合，需观察包叶方式与完整粽子的区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-117",
+    "food": "粿条汤",
+    "aliases": [
+      "潮汕粿条"
+    ],
+    "title": "粿条汤 · 识别与食艺知识",
+    "text": "粿条汤（潮汕粿条）。宽或扁白色米制条与汤和肉片等组合，地区版本较多。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-118",
+    "food": "牛肉肠粉",
+    "aliases": [
+      "鲜虾肠粉",
+      "叉烧肠粉"
+    ],
+    "title": "牛肉肠粉 · 识别与食艺知识",
+    "text": "牛肉肠粉（鲜虾肠粉、叉烧肠粉）。米浆蒸成薄滑粉皮并卷裹不同馅料，切面可能见牛肉、虾或叉烧。仅凭皮张不确定馅料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-119",
+    "food": "萝卜糕",
+    "aliases": [
+      "港式萝卜糕"
+    ],
+    "title": "萝卜糕 · 识别与食艺知识",
+    "text": "萝卜糕（港式萝卜糕）。白灰色米浆萝卜糕切厚片，平锅煎后表面金黄，内部可见萝卜丝或腊味粒。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-120",
+    "food": "马蹄糕",
+    "aliases": [
+      "荸荠糕"
+    ],
+    "title": "马蹄糕 · 识别与食艺知识",
+    "text": "马蹄糕（荸荠糕）。浅黄或半透明块状糕点，切面常见马蹄颗粒。与蒸粉糕的区别在透明度及颗粒。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-121",
+    "food": "芋头糕",
+    "aliases": [
+      "芋糕"
+    ],
+    "title": "芋头糕 · 识别与食艺知识",
+    "text": "芋头糕（芋糕）。灰白米浆糕切块，可能含芋头颗粒、腊味或虾米。荧幕外观需结合切面确认。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-122",
+    "food": "黄金糕",
+    "aliases": [
+      "蜂巢糕"
+    ],
+    "title": "黄金糕 · 识别与食艺知识",
+    "text": "黄金糕（蜂巢糕）。金黄色糕点截面呈细长蜂巢孔状，多见切片蒸煎。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-123",
+    "food": "绿豆糕",
+    "aliases": [
+      "绿豆饼"
+    ],
+    "title": "绿豆糕 · 识别与食艺知识",
+    "text": "绿豆糕（绿豆饼）。浅黄或绿黄色压模糕点，常见方形圆形与浅表纹样。与月饼的烤皮和馅心区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-124",
+    "food": "驴打滚",
+    "aliases": [
+      "豆面卷"
+    ],
+    "title": "驴打滚 · 识别与食艺知识",
+    "text": "驴打滚（豆面卷）。糯米薄层卷豆沙等馅，并覆盖黄豆粉，切面可见卷状层次。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-125",
+    "food": "豌豆黄",
+    "aliases": [
+      "豌豆糕"
+    ],
+    "title": "豌豆黄 · 识别与食艺知识",
+    "text": "豌豆黄（豌豆糕）。浅黄色均匀细腻方块或片状糕点，表面较光滑。与绿豆糕的质地和纹样可能相似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-126",
+    "food": "艾窝窝",
+    "aliases": [
+      "白糯米团"
+    ],
+    "title": "艾窝窝 · 识别与食艺知识",
+    "text": "艾窝窝（白糯米团）。白色糯米制圆球点心，表面可能有红色或其他装饰，内馅因版本变化。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-127",
+    "food": "青团",
+    "aliases": [
+      "艾草青团"
+    ],
+    "title": "青团 · 识别与食艺知识",
+    "text": "青团（艾草青团）。绿色圆形糯米团，常有豆沙或咸馅。外观需要结合切面识别具体馅料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-128",
+    "food": "糍粑",
+    "aliases": [
+      "打糍粑"
+    ],
+    "title": "糍粑 · 识别与食艺知识",
+    "text": "糍粑（打糍粑）。糯米加工成柔韧块或团，可煎烤、裹粉。与青稞粉调和制成的糌粑不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-129",
+    "food": "红糖糍粑",
+    "aliases": [
+      "红糖糯米条"
+    ],
+    "title": "红糖糍粑 · 识别与食艺知识",
+    "text": "红糖糍粑（红糖糯米条）。炸或煎成金黄色糯米条，浇红糖汁，常撒黄豆粉。与汤圆圆形水煮状态区分。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-130",
+    "food": "年糕",
+    "aliases": [
+      "中式年糕"
+    ],
+    "title": "年糕 · 识别与食艺知识",
+    "text": "年糕（中式年糕）。米或糯米加工后成块、片、条，白色或深色，蒸煮煎炒形式多样。具体原料需看实际做法。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-131",
+    "food": "桂花糕",
+    "aliases": [
+      "桂花米糕"
+    ],
+    "title": "桂花糕 · 识别与食艺知识",
+    "text": "桂花糕（桂花米糕）。淡黄或白色小方块糕，表面常见细碎桂花或糖浆。与普通米糕仅凭外形很难区分。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-132",
+    "food": "发糕",
+    "aliases": [
+      "蒸发糕",
+      "米发糕"
+    ],
+    "title": "发糕 · 识别与食艺知识",
+    "text": "发糕（蒸发糕、米发糕）。蒸制发酵糕点较松软、切面见气孔，常呈圆形或切块出售。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-133",
+    "food": "马拉糕",
+    "aliases": [
+      "马拉盏"
+    ],
+    "title": "马拉糕 · 识别与食艺知识",
+    "text": "马拉糕（马拉盏）。中式蒸点心，常呈金黄或深棕色，切面具有蓬松孔隙。与普通发糕可相似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-134",
+    "food": "蛋黄酥",
+    "aliases": [
+      "咸蛋黄酥"
+    ],
+    "title": "蛋黄酥 · 识别与食艺知识",
+    "text": "蛋黄酥（咸蛋黄酥）。圆形烤点心，层酥外皮、豆沙与咸蛋黄形成切面层次，表面常撒芝麻。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-135",
+    "food": "老婆饼",
+    "aliases": [
+      "冬瓜蓉老婆饼"
+    ],
+    "title": "老婆饼 · 识别与食艺知识",
+    "text": "老婆饼（冬瓜蓉老婆饼）。较平的圆形烤饼，层酥皮与冬瓜蓉等馅常见，表面可有烤色与刀纹。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-136",
+    "food": "菊花酥",
+    "aliases": [
+      "菊花糕"
+    ],
+    "title": "菊花酥 · 识别与食艺知识",
+    "text": "菊花酥（菊花糕）。层酥类点心整理为花形，切口形成外翻层次，颜色可金黄或彩色。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-137",
+    "food": "桃酥",
+    "aliases": [
+      "核桃酥"
+    ],
+    "title": "桃酥 · 识别与食艺知识",
+    "text": "桃酥（核桃酥）。扁圆酥烤饼表面裂纹明显，常撒芝麻或坚果粒。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-138",
+    "food": "杏仁饼",
+    "aliases": [
+      "杏仁饼干"
+    ],
+    "title": "杏仁饼 · 识别与食艺知识",
+    "text": "杏仁饼（杏仁饼干）。圆形或压模的浅金色酥点，常有杏仁相关原料或碎粒。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-139",
+    "food": "叉烧包",
+    "aliases": [
+      "广式叉烧包"
+    ],
+    "title": "叉烧包 · 识别与食艺知识",
+    "text": "叉烧包（广式叉烧包）。发酵白色蒸面点，常见顶端开裂露出红棕甜咸叉烧馅。与普通闭口包子区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-140",
+    "food": "奶黄包",
+    "aliases": [
+      "流沙包"
+    ],
+    "title": "奶黄包 · 识别与食艺知识",
+    "text": "奶黄包（流沙包）。浅色圆形蒸包，切开可见黄色奶黄馅；流沙馅通常更易流动，需观察切面。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-141",
+    "food": "豆沙包",
+    "aliases": [
+      "红豆包"
+    ],
+    "title": "豆沙包 · 识别与食艺知识",
+    "text": "豆沙包（红豆包）。软面包或馒头式点心，内部为棕红豆沙馅，外形不可单独确认馅料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-142",
+    "food": "莲蓉包",
+    "aliases": [
+      "蓮蓉包"
+    ],
+    "title": "莲蓉包 · 识别与食艺知识",
+    "text": "莲蓉包（蓮蓉包）。白色或浅色蒸包内含浅褐或黄棕莲蓉馅，需切面辨识。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-143",
+    "food": "虾饺",
+    "aliases": [
+      "水晶虾饺"
+    ],
+    "title": "虾饺 · 识别与食艺知识",
+    "text": "虾饺（水晶虾饺）。蒸后皮张较透明，内部可能见粉白虾肉，常呈弯月形。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-144",
+    "food": "凤梨酥",
+    "aliases": [
+      "台湾凤梨酥"
+    ],
+    "title": "凤梨酥 · 识别与食艺知识",
+    "text": "凤梨酥（台湾凤梨酥）。方形或长方形烘焙糕点，酥皮内为水果馅，切面可辨识外皮与馅料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-145",
+    "food": "太阳饼",
+    "aliases": [
+      "台中太阳饼"
+    ],
+    "title": "太阳饼 · 识别与食艺知识",
+    "text": "太阳饼（台中太阳饼）。扁圆酥皮烤饼，内常为麦芽糖类馅，切面有层酥结构。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-146",
+    "food": "珍珠奶茶",
+    "aliases": [
+      "波霸奶茶"
+    ],
+    "title": "珍珠奶茶 · 识别与食艺知识",
+    "text": "珍珠奶茶（波霸奶茶）。茶奶饮料中有深色或其他颜色的圆形粉圆，常见杯装与粗吸管。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-147",
+    "food": "酸梅汤",
+    "aliases": [
+      "乌梅饮"
+    ],
+    "title": "酸梅汤 · 识别与食艺知识",
+    "text": "酸梅汤（乌梅饮）。深红棕色饮料，具有酸甜风味的传统消暑饮品。仅凭色泽难与茶饮区分。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-148",
+    "food": "绿豆汤",
+    "aliases": [
+      "绿豆沙"
+    ],
+    "title": "绿豆汤 · 识别与食艺知识",
+    "text": "绿豆汤（绿豆沙）。绿色或黄绿色豆粒或豆泥在汤液中，甜咸依实际版本。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-149",
+    "food": "银耳羹",
+    "aliases": [
+      "银耳莲子羹"
+    ],
+    "title": "银耳羹 · 识别与食艺知识",
+    "text": "银耳羹（银耳莲子羹）。半透明银耳朵与枣、莲子、枸杞等搭配，汤体常较黏滑。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-150",
+    "food": "双皮奶",
+    "aliases": [
+      "广式双皮奶"
+    ],
+    "title": "双皮奶 · 识别与食艺知识",
+    "text": "双皮奶（广式双皮奶）。乳白色凝固甜品盛碗，表面奶皮，可能有红豆等配料。与奶冻或豆花相似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-151",
+    "food": "姜撞奶",
+    "aliases": [
+      "姜汁撞奶"
+    ],
+    "title": "姜撞奶 · 识别与食艺知识",
+    "text": "姜撞奶（姜汁撞奶）。乳白色凝结甜品，以姜汁和牛奶形成特色，单凭照片与双皮奶不易区分。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-152",
+    "food": "杨枝甘露",
+    "aliases": [
+      "芒果西米露"
+    ],
+    "title": "杨枝甘露 · 识别与食艺知识",
+    "text": "杨枝甘露（芒果西米露）。橙黄色芒果甜品有西柚等果粒与西米等，常呈流体或羹状。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-153",
+    "food": "冰粉",
+    "aliases": [
+      "川味冰粉"
+    ],
+    "title": "冰粉 · 识别与食艺知识",
+    "text": "冰粉（川味冰粉）。透明凉粉状凝胶配红糖汁、坚果或水果，常见切块或不规则凝胶。与果冻凉粉类似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-154",
+    "food": "龟苓膏",
+    "aliases": [
+      "凉龟苓膏"
+    ],
+    "title": "龟苓膏 · 识别与食艺知识",
+    "text": "龟苓膏（凉龟苓膏）。深黑或深褐凝胶切块，与糖水奶类搭配；照片无法证明具体草本配方。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-155",
+    "food": "凉粉",
+    "aliases": [
+      "拌凉粉"
+    ],
+    "title": "凉粉 · 识别与食艺知识",
+    "text": "凉粉（拌凉粉）。半透明浅色淀粉凝胶切长条或块，配辣油、醋等拌食。与凉皮条状面皮的原料和形态区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-156",
+    "food": "血旺",
+    "aliases": [
+      "毛血旺"
+    ],
+    "title": "血旺 · 识别与食艺知识",
+    "text": "血旺（毛血旺）。血豆腐块与其他肉杂、豆芽等在红油汤中，血块色泽深红棕。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-157",
+    "food": "酸辣汤",
+    "aliases": [
+      "胡辣酸辣汤"
+    ],
+    "title": "酸辣汤 · 识别与食艺知识",
+    "text": "酸辣汤（胡辣酸辣汤）。黏稠汤体内常有蛋花、豆腐丝、木耳等，味道酸辣，配方因地域多样。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-158",
+    "food": "胡辣汤",
+    "aliases": [
+      "河南胡辣汤"
+    ],
+    "title": "胡辣汤 · 识别与食艺知识",
+    "text": "胡辣汤（河南胡辣汤）。浓稠汤中有胡椒味配料、面筋、粉条、肉类等不同版本。仅从棕色汤无法确定具体风味。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-159",
+    "food": "紫菜蛋花汤",
+    "aliases": [
+      "蛋花紫菜汤"
+    ],
+    "title": "紫菜蛋花汤 · 识别与食艺知识",
+    "text": "紫菜蛋花汤（蛋花紫菜汤）。深色紫菜碎与浅黄色蛋花漂浮在清汤中，常见葱花。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-160",
+    "food": "番茄蛋花汤",
+    "aliases": [
+      "西红柿蛋汤"
+    ],
+    "title": "番茄蛋花汤 · 识别与食艺知识",
+    "text": "番茄蛋花汤（西红柿蛋汤）。红色番茄块或碎与黄色细蛋花分布于汤液，区别于无汤或少汤的番茄炒蛋。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-161",
+    "food": "冬瓜排骨汤",
+    "aliases": [
+      "排骨冬瓜汤"
+    ],
+    "title": "冬瓜排骨汤 · 识别与食艺知识",
+    "text": "冬瓜排骨汤（排骨冬瓜汤）。近透明的冬瓜块与带骨排骨在清汤中，颜色较浅。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-162",
+    "food": "莲藕排骨汤",
+    "aliases": [
+      "排骨莲藕汤"
+    ],
+    "title": "莲藕排骨汤 · 识别与食艺知识",
+    "text": "莲藕排骨汤（排骨莲藕汤）。切段或切块莲藕带明显孔洞，配排骨汤。与其他根茎汤可从孔洞识别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-163",
+    "food": "老火靓汤",
+    "aliases": [
+      "广式汤"
+    ],
+    "title": "老火靓汤 · 识别与食艺知识",
+    "text": "老火靓汤（广式汤）。肉类、根茎或干货慢火煲制的汤品类，具体菜名需依原料辨认。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-164",
+    "food": "佛跳墙对比汤品",
+    "aliases": [
+      "海味煲汤"
+    ],
+    "title": "佛跳墙对比汤品 · 识别与食艺知识",
+    "text": "佛跳墙对比汤品（海味煲汤）。多种海味与肉料汤可外观相似；确认佛跳墙需见明确原料组合和技艺信息，不能只凭浓汤判断。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-165",
+    "food": "麻辣香锅",
+    "aliases": [
+      "干锅香锅"
+    ],
+    "title": "麻辣香锅 · 识别与食艺知识",
+    "text": "麻辣香锅（干锅香锅）。多种肉蔬配料在辣椒、花椒等调味中炒香，通常少汁，不像火锅需要现场涮煮。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-166",
+    "food": "串串香",
+    "aliases": [
+      "串串火锅"
+    ],
+    "title": "串串香 · 识别与食艺知识",
+    "text": "串串香（串串火锅）。肉类、蔬菜、豆制品等串签涮煮，常配一锅红汤或清汤。与普通烤串的加热方式不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-167",
+    "food": "冒菜",
+    "aliases": [
+      "麻辣冒菜"
+    ],
+    "title": "冒菜 · 识别与食艺知识",
+    "text": "冒菜（麻辣冒菜）。多种食材以锅中热汤煮熟后盛碗，常见红油汤汁。与现场涮火锅区别在已完成的盛碗呈现。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-168",
+    "food": "麻辣烫",
+    "aliases": [
+      "麻辣汤煮菜"
+    ],
+    "title": "麻辣烫 · 识别与食艺知识",
+    "text": "麻辣烫（麻辣汤煮菜）。自选食材煮熟后与汤汁组合，常见丸子、粉条和蔬菜等。味型与地区版本不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-169",
+    "food": "烤冷面",
+    "aliases": [
+      "东北烤冷面"
+    ],
+    "title": "烤冷面 · 识别与食艺知识",
+    "text": "烤冷面（东北烤冷面）。片状冷面平锅煎，铺蛋、刷酱、放入香肠葱等卷起切段。区别于凉拌冷面。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-170",
+    "food": "烤面筋",
+    "aliases": [
+      "面筋串"
+    ],
+    "title": "烤面筋 · 识别与食艺知识",
+    "text": "烤面筋（面筋串）。条状面筋绕串或成块烤制，表面刷辣酱和撒料。与肉串需看孔隙和质地。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-171",
+    "food": "炸臭豆腐",
+    "aliases": [
+      "臭豆腐炸块"
+    ],
+    "title": "炸臭豆腐 · 识别与食艺知识",
+    "text": "炸臭豆腐（臭豆腐炸块）。豆腐块炸后外层有深色或金色皮层，常配酱汁、蒜等。外观无法判断臭味或是否经过规范发酵。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-172",
+    "food": "长沙臭豆腐",
+    "aliases": [
+      "黑色臭豆腐"
+    ],
+    "title": "长沙臭豆腐 · 识别与食艺知识",
+    "text": "长沙臭豆腐（黑色臭豆腐）。部分地方常见深色炸豆腐块，表面可切开浇汁、撒辣椒或香菜。不同地方臭豆腐颜色不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-173",
+    "food": "螺蛳粉对比酸辣粉",
+    "aliases": [
+      "米粉与红薯粉"
+    ],
+    "title": "螺蛳粉对比酸辣粉 · 识别与食艺知识",
+    "text": "螺蛳粉对比酸辣粉（米粉与红薯粉）。螺蛳汤米粉通常与酸笋腐竹等配料组合，酸辣粉以淀粉条和酸辣味汤为特色。可见配料与条体形态均是线索，无法由汤色单独判断。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-174",
+    "food": "卤蛋",
+    "aliases": [
+      "茶叶蛋",
+      "酱卤蛋"
+    ],
+    "title": "卤蛋 · 识别与食艺知识",
+    "text": "卤蛋（茶叶蛋、酱卤蛋）。鸡蛋或其他蛋带卤汁色，茶叶蛋剥开常见纹路；切面能观察蛋白蛋黄，但不能仅由纹路确认卤料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-175",
+    "food": "卤鸭脖",
+    "aliases": [
+      "麻辣鸭脖"
+    ],
+    "title": "卤鸭脖 · 识别与食艺知识",
+    "text": "卤鸭脖（麻辣鸭脖）。鸭颈段常有明显骨节与深色酱皮，颜色依卤制调味变化。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-176",
+    "food": "卤鸡爪",
+    "aliases": [
+      "卤凤爪"
+    ],
+    "title": "卤鸡爪 · 识别与食艺知识",
+    "text": "卤鸡爪（卤凤爪）。鸡爪在酱卤汁中颜色变深，关节形状明显。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-177",
+    "food": "卤藕",
+    "aliases": [
+      "麻辣藕片"
+    ],
+    "title": "卤藕 · 识别与食艺知识",
+    "text": "卤藕（麻辣藕片）。莲藕切片带圆孔，浸入调味汁或卤汁后颜色变化。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-178",
+    "food": "凉拌木耳",
+    "aliases": [
+      "酸辣木耳"
+    ],
+    "title": "凉拌木耳 · 识别与食艺知识",
+    "text": "凉拌木耳（酸辣木耳）。褐黑色薄耳状木耳与辣椒、葱蒜等拌合，形态有卷褶。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-179",
+    "food": "凉拌海带丝",
+    "aliases": [
+      "海带拌菜"
+    ],
+    "title": "凉拌海带丝 · 识别与食艺知识",
+    "text": "凉拌海带丝（海带拌菜）。深绿或褐色长条海带丝与味汁混合，口感和颜色依海带处理变化。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-180",
+    "food": "蒜蓉粉丝蒸扇贝",
+    "aliases": [
+      "粉丝扇贝"
+    ],
+    "title": "蒜蓉粉丝蒸扇贝 · 识别与食艺知识",
+    "text": "蒜蓉粉丝蒸扇贝（粉丝扇贝）。扇贝壳内放透明粉丝和贝肉，上覆蒜蓉、辣椒或葱花。壳形与粉丝组合明显。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-181",
+    "food": "清蒸螃蟹",
+    "aliases": [
+      "蒸大闸蟹",
+      "蒸河蟹"
+    ],
+    "title": "清蒸螃蟹 · 识别与食艺知识",
+    "text": "清蒸螃蟹（蒸大闸蟹、蒸河蟹）。整蟹经蒸制变红橙色，蟹足蟹螯和壳体保留。物种需结合形态来源。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-182",
+    "food": "麻辣小龙虾",
+    "aliases": [
+      "十三香小龙虾",
+      "口味虾"
+    ],
+    "title": "麻辣小龙虾 · 识别与食艺知识",
+    "text": "麻辣小龙虾（十三香小龙虾、口味虾）。红色小龙虾带螯和尾节、常裹红油香辛料；十三香或蒜香需结合具体调味。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-183",
+    "food": "白灼虾",
+    "aliases": [
+      "水煮虾"
+    ],
+    "title": "白灼虾 · 识别与食艺知识",
+    "text": "白灼虾（水煮虾）。整虾弯曲呈粉红、橙红或浅白，常配蘸汁，外层不裹明显炸壳。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-184",
+    "food": "油焖大虾",
+    "aliases": [
+      "焖大虾"
+    ],
+    "title": "油焖大虾 · 识别与食艺知识",
+    "text": "油焖大虾（焖大虾）。整只带壳大虾表面红亮，盘中有红棕味汁。与白灼虾另配蘸汁区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-185",
+    "food": "蒜蓉开背虾",
+    "aliases": [
+      "开背虾"
+    ],
+    "title": "蒜蓉开背虾 · 识别与食艺知识",
+    "text": "蒜蓉开背虾（开背虾）。虾背剖开，填入蒜蓉等后蒸烤，常配粉丝。虾背切口是识别线索。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-186",
+    "food": "避风塘炒蟹",
+    "aliases": [
+      "避风塘蟹"
+    ],
+    "title": "避风塘炒蟹 · 识别与食艺知识",
+    "text": "避风塘炒蟹（避风塘蟹）。蟹块外层常覆金黄酥蒜碎及椒类，呈干香样式；与清蒸整蟹区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-187",
+    "food": "花蛤蒸蛋",
+    "aliases": [
+      "蛤蜊蒸鸡蛋"
+    ],
+    "title": "花蛤蒸蛋 · 识别与食艺知识",
+    "text": "花蛤蒸蛋（蛤蜊蒸鸡蛋）。浅黄色凝固蛋羹内可见半开的贝壳，盘面较平滑。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-188",
+    "food": "文蛤炒蛋",
+    "aliases": [
+      "蛤蜊炒蛋"
+    ],
+    "title": "文蛤炒蛋 · 识别与食艺知识",
+    "text": "文蛤炒蛋（蛤蜊炒蛋）。贝肉与黄色炒蛋块，油润，配葱等。与蒸蛋羹的平整外观区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-189",
+    "food": "番茄炖牛腩",
+    "aliases": [
+      "西红柿牛腩"
+    ],
+    "title": "番茄炖牛腩 · 识别与食艺知识",
+    "text": "番茄炖牛腩（西红柿牛腩）。牛腩块在红色番茄汤汁中软煮，可能配土豆等。区别于萝卜牛腩的白萝卜。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-190",
+    "food": "水晶肘子",
+    "aliases": [
+      "酱肘子",
+      "红烧肘子"
+    ],
+    "title": "水晶肘子 · 识别与食艺知识",
+    "text": "水晶肘子（酱肘子、红烧肘子）。大块带皮猪肘熟制，常切片或整块呈现，皮肉脂层明显。具体凉拌或酱烧版需看汁液。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-191",
+    "food": "红烧狮子头",
+    "aliases": [
+      "狮子头",
+      "四喜丸子"
+    ],
+    "title": "红烧狮子头 · 识别与食艺知识",
+    "text": "红烧狮子头（狮子头、四喜丸子）。大颗猪肉丸配绿色蔬菜或红棕汁，肉丸体积明显大于普通汤丸。四喜丸子摆盘可能为四枚。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-192",
+    "food": "清炖狮子头",
+    "aliases": [
+      "清汤狮子头"
+    ],
+    "title": "清炖狮子头 · 识别与食艺知识",
+    "text": "清炖狮子头（清汤狮子头）。较大圆形肉丸在清汤中，常配菜叶等，区别于深红烧汁。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-193",
+    "food": "扬州干丝",
+    "aliases": [
+      "大煮干丝",
+      "扬州干丝"
+    ],
+    "title": "扬州干丝 · 识别与食艺知识",
+    "text": "扬州干丝（大煮干丝、扬州干丝）。细长豆腐干丝与汤料和肉配料组合，可见白色细丝与浅色汤。不同于小麦面条。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-194",
+    "food": "烫干丝",
+    "aliases": [
+      "烫干丝"
+    ],
+    "title": "烫干丝 · 识别与食艺知识",
+    "text": "烫干丝（烫干丝）。细豆干丝经热处理后搭配调味，常呈堆叠丝状，不要误认作细面条。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-195",
+    "food": "淮扬软兜",
+    "aliases": [
+      "软兜长鱼"
+    ],
+    "title": "淮扬软兜 · 识别与食艺知识",
+    "text": "淮扬软兜（软兜长鱼）。经过处理的黄鳝段配酱汁，常伴葱姜。其他鳝丝菜外观可能相似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-196",
+    "food": "醉蟹",
+    "aliases": [
+      "醉制蟹"
+    ],
+    "title": "醉蟹 · 识别与食艺知识",
+    "text": "醉蟹（醉制蟹）。蟹类经特定酒味调味的菜肴，可能整蟹或切件。仅凭外观不得推断是否生食、熟制或安全。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-197",
+    "food": "醉鸡",
+    "aliases": [
+      "绍酒醉鸡"
+    ],
+    "title": "醉鸡 · 识别与食艺知识",
+    "text": "醉鸡（绍酒醉鸡）。熟鸡肉切件配酒香调味液，肉色浅，可能同白切鸡相似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-198",
+    "food": "潮汕生腌",
+    "aliases": [
+      "生腌海鲜"
+    ],
+    "title": "潮汕生腌 · 识别与食艺知识",
+    "text": "潮汕生腌（生腌海鲜）。海鲜拌蒜、酱料、辣椒等，常见整虾、蟹或贝类。单张图片无法确定是否生制及食品安全。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-199",
+    "food": "烧麦对比水晶点心",
+    "aliases": [
+      "开口烧麦"
+    ],
+    "title": "烧麦对比水晶点心 · 识别与食艺知识",
+    "text": "烧麦对比水晶点心（开口烧麦）。烧麦常见开口皮和露馅，虾饺多封闭弯月形，蒸制包子常为圆形封口。可从外形区别但不能单凭照片确认馅心。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-200",
+    "food": "煎饼果子对比鸡蛋灌饼",
+    "aliases": [
+      "煎饼馃子",
+      "鸡蛋灌饼"
+    ],
+    "title": "煎饼果子对比鸡蛋灌饼 · 识别与食艺知识",
+    "text": "煎饼果子对比鸡蛋灌饼（煎饼馃子、鸡蛋灌饼）。煎饼馃子为薄浆摊饼与蛋、馃子折卷；鸡蛋灌饼通常将蛋液灌入较厚饼层再烙。两者街头外形可能相近。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-201",
+    "food": "葱花鸡蛋饼",
+    "aliases": [
+      "鸡蛋煎饼"
+    ],
+    "title": "葱花鸡蛋饼 · 识别与食艺知识",
+    "text": "葱花鸡蛋饼（鸡蛋煎饼）。面浆与蛋摊在平锅形成圆薄饼，常含葱花，区别于加馃子的天津煎饼馃子。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-202",
+    "food": "日式拉面",
+    "aliases": [
+      "味噌拉面",
+      "豚骨拉面"
+    ],
+    "title": "日式拉面 · 识别与食艺知识",
+    "text": "日式拉面（味噌拉面、豚骨拉面）。小麦面条与汤、叉烧、半熟蛋、海苔等组合，常见日式风味。不同汤底从外观可能难以分辨。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-203",
+    "food": "日式寿司",
+    "aliases": [
+      "寿司卷",
+      "握寿司"
+    ],
+    "title": "日式寿司 · 识别与食艺知识",
+    "text": "日式寿司（寿司卷、握寿司）。醋饭与鱼类、海苔或蔬菜等组合，握寿司常为小饭团上铺食材，卷寿司截面见包裹材料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-204",
+    "food": "日式天妇罗",
+    "aliases": [
+      "天妇罗"
+    ],
+    "title": "日式天妇罗 · 识别与食艺知识",
+    "text": "日式天妇罗（天妇罗）。虾、蔬菜等外覆浅色薄浆炸壳，通常形态清晰、外层浅金。与面包糠油炸区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-205",
+    "food": "日式蛋包饭",
+    "aliases": [
+      "蛋包饭"
+    ],
+    "title": "日式蛋包饭 · 识别与食艺知识",
+    "text": "日式蛋包饭（蛋包饭）。米饭被炒蛋皮或蛋卷覆盖，可能浇红色或棕色酱汁。切开可见饭粒。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-206",
+    "food": "日式咖喱饭",
+    "aliases": [
+      "咖喱饭"
+    ],
+    "title": "日式咖喱饭 · 识别与食艺知识",
+    "text": "日式咖喱饭（咖喱饭）。米饭配棕黄浓咖喱汁以及肉、根茎蔬菜。具体地域风格需配方确认。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-207",
+    "food": "韩式拌饭",
+    "aliases": [
+      "石锅拌饭"
+    ],
+    "title": "韩式拌饭 · 识别与食艺知识",
+    "text": "韩式拌饭（石锅拌饭）。米饭上分区摆蔬菜、蛋、肉类及酱，常盛碗或石锅，拌后颜色混合。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-208",
+    "food": "韩式泡菜",
+    "aliases": [
+      "辣白菜",
+      "kimchi"
+    ],
+    "title": "韩式泡菜 · 识别与食艺知识",
+    "text": "韩式泡菜（辣白菜、kimchi）。腌制白菜叶片覆红色辣椒调味，可能有萝卜或葱。不能凭颜色辨别发酵程度。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-209",
+    "food": "韩式年糕",
+    "aliases": [
+      "辣炒年糕"
+    ],
+    "title": "韩式年糕 · 识别与食艺知识",
+    "text": "韩式年糕（辣炒年糕）。白色圆柱状或片状米制年糕覆红亮酱汁，常配鱼板等。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-210",
+    "food": "越南河粉",
+    "aliases": [
+      "pho",
+      "越南牛肉粉"
+    ],
+    "title": "越南河粉 · 识别与食艺知识",
+    "text": "越南河粉（pho、越南牛肉粉）。宽窄不同米粉配清汤、牛肉或鸡肉与香草，常加入柠檬和豆芽。与中式米粉需根据配料区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-211",
+    "food": "越南鲜春卷",
+    "aliases": [
+      "米纸卷",
+      "夏卷"
+    ],
+    "title": "越南鲜春卷 · 识别与食艺知识",
+    "text": "越南鲜春卷（米纸卷、夏卷）。透明米纸包虾、米粉、蔬菜，内部颜色可见。和中式油炸春卷的金黄脆皮不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-212",
+    "food": "泰式炒河粉",
+    "aliases": [
+      "Pad Thai",
+      "泰国炒粉"
+    ],
+    "title": "泰式炒河粉 · 识别与食艺知识",
+    "text": "泰式炒河粉（Pad Thai、泰国炒粉）。米粉与蛋、豆芽、虾或其他配料同炒，常配花生碎、青柠。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-213",
+    "food": "冬阴功汤",
+    "aliases": [
+      "泰式酸辣虾汤"
+    ],
+    "title": "冬阴功汤 · 识别与食艺知识",
+    "text": "冬阴功汤（泰式酸辣虾汤）。虾、蘑菇、香茅等常见配料与酸辣汤底，部分加奶使汤色变浑。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-214",
+    "food": "印度咖喱",
+    "aliases": [
+      "咖喱菜"
+    ],
+    "title": "印度咖喱 · 识别与食艺知识",
+    "text": "印度咖喱（咖喱菜）。浓稠黄棕或红棕酱汁与肉蔬香料组合，旁配饭或饼。仅凭颜色不能确认具体配方。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-215",
+    "food": "印度烤饼",
+    "aliases": [
+      "naan"
+    ],
+    "title": "印度烤饼 · 识别与食艺知识",
+    "text": "印度烤饼（naan）。扁平烤面饼，可能有不规则气泡、焦点与葱蒜。与新疆烤馕各有地方独特制作特点。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-216",
+    "food": "意大利面",
+    "aliases": [
+      "pasta",
+      "意面"
+    ],
+    "title": "意大利面 · 识别与食艺知识",
+    "text": "意大利面（pasta、意面）。常见小麦意面多种形态，配番茄、奶酪、肉酱等。与中式麦面可从出品组合比较。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-217",
+    "food": "意大利肉酱面",
+    "aliases": [
+      "Spaghetti Bolognese"
+    ],
+    "title": "意大利肉酱面 · 识别与食艺知识",
+    "text": "意大利肉酱面（Spaghetti Bolognese）。长意面覆红棕肉末番茄酱，部分撒奶酪。与中式炸酱面配料和酱汁特征有别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-218",
+    "food": "披萨",
+    "aliases": [
+      "比萨",
+      "pizza"
+    ],
+    "title": "披萨 · 识别与食艺知识",
+    "text": "披萨（比萨、pizza）。圆盘或方形烤面饼顶层有酱、奶酪与配料，切片可见饼底。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-219",
+    "food": "汉堡",
+    "aliases": [
+      "hamburger"
+    ],
+    "title": "汉堡 · 识别与食艺知识",
+    "text": "汉堡（hamburger）。圆形面包夹肉排、蔬菜、奶酪或其他配料。与肉夹馍的馍皮和斩肉馅区别。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-220",
+    "food": "三明治",
+    "aliases": [
+      "sandwich"
+    ],
+    "title": "三明治 · 识别与食艺知识",
+    "text": "三明治（sandwich）。面包片或面包卷夹配料，可呈三角形截面。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-221",
+    "food": "凯撒沙拉",
+    "aliases": [
+      "Caesar salad"
+    ],
+    "title": "凯撒沙拉 · 识别与食艺知识",
+    "text": "凯撒沙拉（Caesar salad）。生菜与面包丁、奶酪及调味汁的组合，部分版本含鸡肉。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-222",
+    "food": "希腊沙拉",
+    "aliases": [
+      "Greek salad"
+    ],
+    "title": "希腊沙拉 · 识别与食艺知识",
+    "text": "希腊沙拉（Greek salad）。常见番茄、黄瓜、洋葱、橄榄和奶酪等，颜色鲜明，和中式凉拌黄瓜的配料不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-223",
+    "food": "炸鸡",
+    "aliases": [
+      "炸鸡块"
+    ],
+    "title": "炸鸡 · 识别与食艺知识",
+    "text": "炸鸡（炸鸡块）。鸡肉包覆面衣或粉层油炸，外层金黄酥脆，鸡骨或肉块可从形态辨识。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-224",
+    "food": "煎牛排",
+    "aliases": [
+      "steak"
+    ],
+    "title": "煎牛排 · 识别与食艺知识",
+    "text": "煎牛排（steak）。较厚牛肉整块或切片，表面有煎烤褐色，内部熟度需实际切面与测量确认。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-dish-225",
+    "food": "蛋挞对比水果挞",
+    "aliases": [
+      "蛋奶挞",
+      "水果塔"
+    ],
+    "title": "蛋挞对比水果挞 · 识别与食艺知识",
+    "text": "蛋挞对比水果挞（蛋奶挞、水果塔）。蛋奶挞以凝固馅为主，水果挞常见独立水果块和奶油层。不同烘焙配方不能仅凭形状辨识。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-001",
+    "food": "小麦粉",
+    "aliases": [
+      "面粉",
+      "麦粉"
+    ],
+    "title": "小麦粉 · 识别与食艺知识",
+    "text": "小麦粉（面粉、麦粉）。细白粉状原料，常用于面条、饺皮、发面制品。成形时结构与吸水、揉和及配方有关。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-002",
+    "food": "糯米粉",
+    "aliases": [
+      "糯粉"
+    ],
+    "title": "糯米粉 · 识别与食艺知识",
+    "text": "糯米粉（糯粉）。细白米粉，遇水可形成用于汤圆等的柔软粉团；与小麦面粉形态类似，图片不能保证区分。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-003",
+    "food": "红薯淀粉",
+    "aliases": [
+      "地瓜粉",
+      "薯粉"
+    ],
+    "title": "红薯淀粉 · 识别与食艺知识",
+    "text": "红薯淀粉（地瓜粉、薯粉）。粉白或粗粒状淀粉，可用于勾芡、挂糊、淀粉条。干粉照片通常不能判断原料来源。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-004",
+    "food": "澄面",
+    "aliases": [
+      "小麦淀粉",
+      "澄粉"
+    ],
+    "title": "澄面 · 识别与食艺知识",
+    "text": "澄面（小麦淀粉、澄粉）。提取的小麦淀粉，常用于透明点心皮等，外观看似白粉。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-005",
+    "food": "粳米",
+    "aliases": [
+      "大米"
+    ],
+    "title": "粳米 · 识别与食艺知识",
+    "text": "粳米（大米）。短圆或椭圆米粒，煮后形成饭粒和粥。照片需看颗粒才能区分米种。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-006",
+    "food": "糯米",
+    "aliases": [
+      "江米"
+    ],
+    "title": "糯米 · 识别与食艺知识",
+    "text": "糯米（江米）。乳白米粒，烹制后较黏，适用于粽子和糯米饭团，生米照片与其他米种可能相似。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-007",
+    "food": "青稞",
+    "aliases": [
+      "裸大麦"
+    ],
+    "title": "青稞 · 识别与食艺知识",
+    "text": "青稞（裸大麦）。谷粒或加工粉末，可用于糌粑等高原食物；与其他麦类需原料信息辨认。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-008",
+    "food": "米线",
+    "aliases": [
+      "米粉",
+      "米制条"
+    ],
+    "title": "米线 · 识别与食艺知识",
+    "text": "米线（米粉、米制条）。米加工形成的长条食物，白色或半透明，粗细因工艺不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-009",
+    "food": "粉丝",
+    "aliases": [
+      "粉条",
+      "淀粉条"
+    ],
+    "title": "粉丝 · 识别与食艺知识",
+    "text": "粉丝（粉条、淀粉条）。丝条多为白色、半透明或浅灰，熟化后透明度和韧性变化。原料可能为豆、薯等淀粉。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-010",
+    "food": "河粉",
+    "aliases": [
+      "沙河粉",
+      "粿条"
+    ],
+    "title": "河粉 · 识别与食艺知识",
+    "text": "河粉（沙河粉、粿条）。较宽扁米制条，白色半透明，常炒制、汤煮或拌食。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-011",
+    "food": "豆腐",
+    "aliases": [
+      "水豆腐"
+    ],
+    "title": "豆腐 · 识别与食艺知识",
+    "text": "豆腐（水豆腐）。白或浅黄色方块状豆制品，切面有细孔，嫩硬度随加工方式变化。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-012",
+    "food": "豆腐干",
+    "aliases": [
+      "香干",
+      "豆干"
+    ],
+    "title": "豆腐干 · 识别与食艺知识",
+    "text": "豆腐干（香干、豆干）。压制较紧实的豆制品，常呈方片或长条，颜色浅黄或棕黄。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-013",
+    "food": "腐竹",
+    "aliases": [
+      "豆腐皮条"
+    ],
+    "title": "腐竹 · 识别与食艺知识",
+    "text": "腐竹（豆腐皮条）。豆浆表面形成的薄层干制折叠成条，复水后呈黄白色、有薄层纹理。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-014",
+    "food": "千张",
+    "aliases": [
+      "百叶",
+      "干豆腐"
+    ],
+    "title": "千张 · 识别与食艺知识",
+    "text": "千张（百叶、干豆腐）。薄片豆制品，常卷制或切丝，可见较细的纤维组织。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-015",
+    "food": "豆皮",
+    "aliases": [
+      "油豆皮",
+      "腐皮"
+    ],
+    "title": "豆皮 · 识别与食艺知识",
+    "text": "豆皮（油豆皮、腐皮）。薄片豆制品，表面浅黄有褶纹，可用于包制或汤炒。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-016",
+    "food": "面筋",
+    "aliases": [
+      "水面筋",
+      "油面筋"
+    ],
+    "title": "面筋 · 识别与食艺知识",
+    "text": "面筋（水面筋、油面筋）。加工具有弹性或多孔结构的小麦蛋白食品，形态可能为条、团或块。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-017",
+    "food": "豆瓣酱",
+    "aliases": [
+      "郫县豆瓣",
+      "豆瓣"
+    ],
+    "title": "豆瓣酱 · 识别与食艺知识",
+    "text": "豆瓣酱（郫县豆瓣、豆瓣）。常呈红棕粗糙酱状，可见豆瓣和辣椒碎，味型与品牌工艺不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-018",
+    "food": "甜面酱",
+    "aliases": [
+      "面酱"
+    ],
+    "title": "甜面酱 · 识别与食艺知识",
+    "text": "甜面酱（面酱）。深棕色稠酱，常用于京酱肉丝、炸酱面等，图片很难与其他深色酱区分。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-019",
+    "food": "豆豉",
+    "aliases": [
+      "发酵豆豉"
+    ],
+    "title": "豆豉 · 识别与食艺知识",
+    "text": "豆豉（发酵豆豉）。深色豆粒状调味品，常见于豉汁蒸排骨、部分川菜调味。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-020",
+    "food": "芝麻酱",
+    "aliases": [
+      "芝麻糊酱"
+    ],
+    "title": "芝麻酱 · 识别与食艺知识",
+    "text": "芝麻酱（芝麻糊酱）。黄棕或深棕细腻油性酱料，常用于热干面、凉面、火锅蘸料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-021",
+    "food": "花椒",
+    "aliases": [
+      "川花椒",
+      "青花椒"
+    ],
+    "title": "花椒 · 识别与食艺知识",
+    "text": "花椒（川花椒、青花椒）。小颗颜色红褐或青绿的椒皮或颗粒，与辣椒提供的辣感不同。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-022",
+    "food": "干辣椒",
+    "aliases": [
+      "干椒"
+    ],
+    "title": "干辣椒 · 识别与食艺知识",
+    "text": "干辣椒（干椒）。细长或较短红色干果荚，经炒制香味变化。需结合品种和加工判断辣度。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-023",
+    "food": "泡椒",
+    "aliases": [
+      "泡辣椒"
+    ],
+    "title": "泡椒 · 识别与食艺知识",
+    "text": "泡椒（泡辣椒）。腌制辣椒，颜色红黄或绿色，常见完整果荚或切段。单凭照片不能判断发酵程度。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-024",
+    "food": "剁椒",
+    "aliases": [
+      "chopped chili",
+      "剁辣椒"
+    ],
+    "title": "剁椒 · 识别与食艺知识",
+    "text": "剁椒（chopped chili、剁辣椒）。细碎红椒或红绿混合碎料，有汁液和盐渍形态，常用于蒸鱼等。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-025",
+    "food": "酸笋",
+    "aliases": [
+      "腌笋"
+    ],
+    "title": "酸笋 · 识别与食艺知识",
+    "text": "酸笋（腌笋）。浅黄或灰白笋丝，经地方加工形成酸香。图片无法单独判定是否已发酵。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-026",
+    "food": "木耳",
+    "aliases": [
+      "黑木耳"
+    ],
+    "title": "木耳 · 识别与食艺知识",
+    "text": "木耳（黑木耳）。深褐黑色质地薄而卷曲，常切丝或朵，复水后有弹滑外观。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-027",
+    "food": "香菇",
+    "aliases": [
+      "冬菇"
+    ],
+    "title": "香菇 · 识别与食艺知识",
+    "text": "香菇（冬菇）。深浅棕色伞形菌盖，干品复水后形态丰满，常做汤或炒菜。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-028",
+    "food": "金针菇",
+    "aliases": [
+      "金菇"
+    ],
+    "title": "金针菇 · 识别与食艺知识",
+    "text": "金针菇（金菇）。许多细长白色菌柄配小浅黄色菌盖，区别于细丝切菜。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-029",
+    "food": "莲藕",
+    "aliases": [
+      "藕片"
+    ],
+    "title": "莲藕 · 识别与食艺知识",
+    "text": "莲藕（藕片）。圆柱状根茎，切片有排列明显的孔洞，可炖煮、炒拌或油炸。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-030",
+    "food": "茭白",
+    "aliases": [
+      "茭笋"
+    ],
+    "title": "茭白 · 识别与食艺知识",
+    "text": "茭白（茭笋）。浅白内层、淡绿色或白色外层的茎状蔬菜，切片或丝炒制。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-031",
+    "food": "芋头",
+    "aliases": [
+      "芋艿"
+    ],
+    "title": "芋头 · 识别与食艺知识",
+    "text": "芋头（芋艿）。外皮粗糙棕色，内部浅白带紫点或其他品种色泽，蒸煮后软糯。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-032",
+    "food": "山药",
+    "aliases": [
+      "淮山"
+    ],
+    "title": "山药 · 识别与食艺知识",
+    "text": "山药（淮山）。棕皮长根，切面浅白较均匀，部分品种表面有黏液。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-033",
+    "food": "白萝卜",
+    "aliases": [
+      "萝卜"
+    ],
+    "title": "白萝卜 · 识别与食艺知识",
+    "text": "白萝卜（萝卜）。浅白长根菜，切厚块炖汤、薄片或细丝拌炒等。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-034",
+    "food": "竹笋",
+    "aliases": [
+      "笋片",
+      "笋尖"
+    ],
+    "title": "竹笋 · 识别与食艺知识",
+    "text": "竹笋（笋片、笋尖）。乳白或浅黄色层状嫩茎，切片、丝或尖部应用于多种中餐。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-035",
+    "food": "香菜",
+    "aliases": [
+      "芫荽"
+    ],
+    "title": "香菜 · 识别与食艺知识",
+    "text": "香菜（芫荽）。细绿茎和分裂叶片，常用于汤面、凉菜装饰及调味。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-036",
+    "food": "葱",
+    "aliases": [
+      "小葱",
+      "大葱",
+      "葱花"
+    ],
+    "title": "葱 · 识别与食艺知识",
+    "text": "葱（小葱、大葱、葱花）。长绿色叶和浅白葱段，小葱常切花，大葱可切段丝。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-037",
+    "food": "蒜",
+    "aliases": [
+      "大蒜",
+      "蒜蓉"
+    ],
+    "title": "蒜 · 识别与食艺知识",
+    "text": "蒜（大蒜、蒜蓉）。白色蒜瓣，可压碎、切片或切末，切碎后用于多种复合调味。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-038",
+    "food": "姜",
+    "aliases": [
+      "生姜",
+      "姜丝"
+    ],
+    "title": "姜 · 识别与食艺知识",
+    "text": "姜（生姜、姜丝）。浅黄棕根茎，可切薄片、丝或末用于去腥提香。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-039",
+    "food": "里脊肉",
+    "aliases": [
+      "猪里脊"
+    ],
+    "title": "里脊肉 · 识别与食艺知识",
+    "text": "里脊肉（猪里脊）。猪身较瘦的肉块，脂肪少，常切条、片用于糖醋类菜肴。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-040",
+    "food": "五花肉",
+    "aliases": [
+      "猪五花"
+    ],
+    "title": "五花肉 · 识别与食艺知识",
+    "text": "五花肉（猪五花）。肥肉和瘦肉形成层状，有时带皮，常用于烧焖肉块等。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-041",
+    "food": "牛腩",
+    "aliases": [
+      "牛腩肉"
+    ],
+    "title": "牛腩 · 识别与食艺知识",
+    "text": "牛腩（牛腩肉）。牛肉含筋膜脂肪部位，炖煮形成软化的不同层次。切面与纤维提供判断线索。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-042",
+    "food": "鸡胸肉",
+    "aliases": [
+      "鸡脯肉"
+    ],
+    "title": "鸡胸肉 · 识别与食艺知识",
+    "text": "鸡胸肉（鸡脯肉）。较浅色的禽胸部肉料，常切丁、片或煮制；肉色不足以确认加工熟度。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-043",
+    "food": "虾仁",
+    "aliases": [
+      "虾肉"
+    ],
+    "title": "虾仁 · 识别与食艺知识",
+    "text": "虾仁（虾肉）。去壳虾类的弯曲肉形，生熟状态颜色不同，常用于炒虾仁和点心馅。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-044",
+    "food": "牡蛎",
+    "aliases": [
+      "生蚝",
+      "蚵仔"
+    ],
+    "title": "牡蛎 · 识别与食艺知识",
+    "text": "牡蛎（生蚝、蚵仔）。不规则贝壳内柔软肉体，常用于蒸、煎或汤品；具体处理方式需明确。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-045",
+    "food": "扇贝",
+    "aliases": [
+      "带子"
+    ],
+    "title": "扇贝 · 识别与食艺知识",
+    "text": "扇贝（带子）。扇形贝壳内的圆形或扁圆贝肉，常见白色贝柱；与其他贝类区别需壳形。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-046",
+    "food": "皮蛋",
+    "aliases": [
+      "松花蛋"
+    ],
+    "title": "皮蛋 · 识别与食艺知识",
+    "text": "皮蛋（松花蛋）。剥壳后深褐或深灰凝固蛋白，蛋黄常深色，部分切面有松花纹路。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-047",
+    "food": "咸蛋黄",
+    "aliases": [
+      "咸鸭蛋黄"
+    ],
+    "title": "咸蛋黄 · 识别与食艺知识",
+    "text": "咸蛋黄（咸鸭蛋黄）。圆形橙红或黄色蛋黄，常用于月饼、蛋黄酥及咸蛋黄菜肴。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-048",
+    "food": "荷叶",
+    "aliases": [
+      "荷叶包裹"
+    ],
+    "title": "荷叶 · 识别与食艺知识",
+    "text": "荷叶（荷叶包裹）。宽大圆叶，干、鲜叶状态不同，常用于荷叶糯米鸡或蒸制包裹。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-049",
+    "food": "粽叶",
+    "aliases": [
+      "箬叶",
+      "竹叶"
+    ],
+    "title": "粽叶 · 识别与食艺知识",
+    "text": "粽叶（箬叶、竹叶）。细长叶片用于折叠包裹糯米，叶片形状和包法随地方变化。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-050",
+    "food": "牛筋",
+    "aliases": [
+      "熟牛筋"
+    ],
+    "title": "牛筋 · 识别与食艺知识",
+    "text": "牛筋（熟牛筋）。较厚筋腱，经熟制软化呈半透明或浅棕色，多用于汤、卤味。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-051",
+    "food": "肥肠",
+    "aliases": [
+      "猪大肠"
+    ],
+    "title": "肥肠 · 识别与食艺知识",
+    "text": "肥肠（猪大肠）。经过处理的大肠通常呈圆环、管状或卷状组织，需区别其他管状内脏。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-052",
+    "food": "牛肚",
+    "aliases": [
+      "毛肚",
+      "百叶"
+    ],
+    "title": "牛肚 · 识别与食艺知识",
+    "text": "牛肚（毛肚、百叶）。不同胃组织表面有网格、褶片或绒状纹理，常涮、拌、炒食。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-053",
+    "food": "鱼丸",
+    "aliases": [
+      "鱼圆"
+    ],
+    "title": "鱼丸 · 识别与食艺知识",
+    "text": "鱼丸（鱼圆）。较光滑的圆球或椭圆鱼肉制品，可包含不同馅心，单凭颜色不确定原料。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-054",
+    "food": "豆芽",
+    "aliases": [
+      "黄豆芽",
+      "绿豆芽"
+    ],
+    "title": "豆芽 · 识别与食艺知识",
+    "text": "豆芽（黄豆芽、绿豆芽）。细长白色芽茎；豆芽头颜色、大小与品种有关，常用于炒面、火锅配菜。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  },
+  {
+    "id": "recognition-ingredient-055",
+    "food": "香肠",
+    "aliases": [
+      "腊肠",
+      "熟肠"
+    ],
+    "title": "香肠 · 识别与食艺知识",
+    "text": "香肠（腊肠、熟肠）。圆柱状肉制品，切面可见脂肪或肉粒，多种加工方式，具体品种与调味需来源确认。",
+    "source": "#/archives",
+    "sourceTitle": "食艺有数原创食物识别资料",
+    "kind": "recognition"
+  }
+]

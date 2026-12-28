@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="食艺有数品牌标识">
+ <defs><linearGradient id="seal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b44634"/><stop offset="1" stop-color="#7f241f"/></linearGradient></defs>
+ <rect x="2" y="2" width="92" height="92" rx="15" fill="url(#seal)"/>
+ <rect x="9" y="9" width="78" height="78" rx="10" fill="none" stroke="#f1dcb3" stroke-width="1.4" opacity=".75"/>
+ <g fill="none" stroke="#f8e6bd" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M23 54 Q48 70 73 54 Q68 77 48 77 Q28 77 23 54Z" stroke-width="3.7"/>
+   <path d="M20 52 Q48 43 76 52 M34 80 H62" stroke-width="2.8"/>
+   <path d="M35 43 C29 36 43 30 37 23 M48 42 C40 33 55 28 48 17 M62 44 C55 37 68 31 62 25" stroke-width="3.5"/>
+   <path d="M22 34 H29 M67 34 H74" stroke-width="2.7"/>
+ </g>
+ <circle cx="21" cy="34" r="2.4" fill="#f8e6bd"/><circle cx="75" cy="34" r="2.4" fill="#f8e6bd"/>
+</svg>
