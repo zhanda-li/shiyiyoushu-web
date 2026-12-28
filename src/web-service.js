@@ -1,3 +1,4 @@
+import {semanticScores} from './bge-search.js';
 const json = (data, status=200) => new Response(JSON.stringify(data), {
   status, headers: {'Content-Type':'application/json'}
 });
@@ -9,32 +10,69 @@ function knowledge() {
   });
   return knowledgePromise;
 }
-function grams(value) {
-  const chars = Array.from(String(value||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' '));
-  const result = new Set();
-  for (let i=0;i<chars.length-1;i++) {
-    const pair=chars[i]+chars[i+1];
-    if (!pair.includes(' ')) result.add(pair);
+function terms(value){
+  const words=String(value||'').toLowerCase().match(/[\p{Script=Han}]+|[a-z0-9]+/gu)||[],out=[];
+  for(const word of words){
+    if(/^[a-z0-9]+$/.test(word)){out.push(word);continue;}
+    const chars=Array.from(word);
+    for(let i=0;i<chars.length;i++){out.push(chars[i]);if(i+1<chars.length)out.push(chars[i]+chars[i+1]);}
   }
+  return out;
+}
+function counts(list){
+  const result=new Map();
+  for(const term of list)result.set(term,(result.get(term)||0)+1);
   return result;
 }
-const stats = chunks => ({configured:true,chunks,vectors:0,mode:'keyword'});
+let lexical;
+function lexicalIndex(chunks){
+  const df=new Map();
+  const docs=chunks.map(item=>{
+    const tokens=terms(item.title+' '+item.text),tf=counts(tokens);
+    for(const term of tf.keys())df.set(term,(df.get(term)||0)+1);
+    return {tf,length:tokens.length};
+  });
+  return {docs,df,avg:docs.reduce((sum,doc)=>sum+doc.length,0)/docs.length};
+}
+function bm25(query,idx,i){
+  const doc=idx.docs[i],n=idx.docs.length;
+  let score=0;
+  for(const [term,weight] of query){
+    const f=doc.tf.get(term)||0;
+    if(f){const df=idx.df.get(term)||0,idf=Math.log(1+(n-df+.5)/(df+.5));
+      score+=idf*f*2.2/(f+1.2*(.25+.75*doc.length/Math.max(1,idx.avg)))*Math.min(2,weight);}
+  }
+  return score;
+}
+const stats=(chunks,semantic=false)=>({configured:true,chunks,vectors:semantic?chunks:0,mode:semantic?'bge+bm25':'bm25',model:semantic?'BGE-small-zh-v1.5 INT8':'BM25'});
 async function retrieve({question='',archive,step}) {
   const chunks = await knowledge();
-  const query = [...grams(question)];
-  if (!query.length && !archive) return {results:[],mode:'keyword',stats:stats(chunks.length)};
-  const documents = chunks.map(item => {
-    const title = grams(item.title), text = grams(item.text);
-    const matched = query.filter(pair=>text.has(pair)||title.has(pair));
-    const titleMatch = matched.filter(pair=>title.has(pair)).length;
-    let score=(matched.length+titleMatch)/(2*Math.max(1,query.length));
-    if (archive && item.archive===archive) score+=.35;
-    if (step!=null && item.archive===archive && item.step===step) score+=.2;
-    return {...item,score};
+  const query=counts(terms(question));
+  if(!query.size&&!archive)return {results:[],mode:'bm25',stats:stats(chunks.length)};
+  lexical??=lexicalIndex(chunks);
+  let semantic=null;
+  try{semantic=await semanticScores(question,chunks.length);}catch(error){console.info('语义模型暂未就绪，使用关键词检索',error.message);}
+  const lex=chunks.map((_,i)=>bm25(query,lexical,i));
+  const max=Math.max(1,...lex),foodNames=item=>[item.food,...(item.aliases||[])].filter(name=>typeof name==='string'&&name.length>1);
+  const names=chunks.filter(item=>item.name&&question.includes(item.name)).map(item=>item.archive).filter(Boolean);
+  const preferred=new Set(names.length?names:archive?[archive]:[]);
+  const exactFoods=new Set(chunks.filter(item=>item.food&&foodNames(item).some(name=>question.includes(name))).map(item=>item.food));
+  const wantStep=/步骤|工序|怎样|如何|怎么|火候|动作|判断|状态|收口|熟|揉|蒸|切|拉伸|为什么失败/.test(question);
+  const documents=chunks.map((item,i)=>{
+    const sim=semantic?semantic[i]:0;
+    const match=preferred.has(item.archive)||item.related?.some(id=>preferred.has(id));
+    let score=semantic?.length?0.5*lex[i]/max+0.5*Math.max(0,sim):lex[i]/max;
+    if(item.food&&exactFoods.has(item.food))score+=.3;
+    if(match)score+=.2;
+    if(wantStep&&item.type==='制作工序')score+=.09;
+    if(item.region&&question.includes(item.region))score+=.12;
+    if(match&&step!=null&&item.step===step)score+=.15;
+    return {...item,score,semantic:sim};
   });
+  let ranked=documents.filter(item=>item.score>=.16).sort((a,b)=>b.score-a.score);
+  if(!preferred.size&&!exactFoods.size&&!/中餐|美食|食材|技艺|烹饪|菜系|工坊|饮食|菜|面|汤|包|米|肉|厨|火候|历史|文化|节日|地方|怎么做|做法|博物馆/.test(question)&&(!semantic||ranked[0]?.semantic<.58))ranked=[];
   return {
-    results:documents.filter(item=>item.score>=.15).sort((a,b)=>b.score-a.score).slice(0,5),
-    mode:'keyword',stats:stats(chunks.length)
+    results:ranked.slice(0,6),mode:semantic?'bge+bm25':'bm25',stats:stats(chunks.length,Boolean(semantic))
   };
 }
 
