@@ -1,4 +1,5 @@
 import {semanticScores} from './bge-search.js';
+import {reviewPermission} from './review.js';
 const json = (data, status=200) => new Response(JSON.stringify(data), {
   status, headers: {'Content-Type':'application/json'}
 });
@@ -12,6 +13,7 @@ async function cloudRequest(action,data,options={}){
   const config=await cloudConfig();
   if(!config?.endpoint)throw Error('网页云服务尚未接通');
   const h=options.headers||{},payload={...data,action,profile:h['X-Shiyi-Profile'],session:h['X-Shiyi-Session'],device:h['X-Shiyi-Device']};
+  if(action==='chat'||action==='visual')payload.review=await reviewPermission();
   const response=await fetch(config.endpoint,{
     method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),
     signal:options.signal||AbortSignal.timeout(55000)
