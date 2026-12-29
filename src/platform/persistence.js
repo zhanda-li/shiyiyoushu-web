@@ -46,14 +46,25 @@ function pendingEvents(){try{return JSON.parse(localStorage.getItem(eventQueueKe
 async function flushEventQueue(){
  if(flushing||!navigator.onLine)return flushing;
  flushing=(async()=>{
-  while(true){const entries=pendingEvents();if(!entries.length)return true;const batch=entries.slice(0,30);
+   while(true){const entries=pendingEvents();if(!entries.length)return true;const batch=entries.slice(0,30).map(row=>({...row,feature:pageFeature(row.feature),detail:cleanPageDetail(row.detail)}));
    try{const r=await apiFetch('/api/events',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify({events:batch}),keepalive:true,signal:AbortSignal.timeout(20000)});if(!r.ok||!(await r.json()).ok)return false;const sent=new Set(batch.map(event=>event.eventId));localStorage.setItem(eventQueueKey,JSON.stringify(pendingEvents().filter(e=>!sent.has(e.eventId))));}catch{return false;}
   }
  })().finally(()=>{flushing=null;});return flushing;
 }
+// Drop route parameters both on capture and on retry of previously queued visits.
+function pageFeature(value){
+ const page=String(value||'home').split(/[?#]/,1)[0];
+ return /^[a-zA-Z0-9_:-]{1,60}$/.test(page)?page:'other';
+}
+function cleanPageDetail(detail){
+ const cleaned={...detail};
+ for(const key of ['feature','page'])if(cleaned[key])cleaned[key]=pageFeature(cleaned[key]);
+ return cleaned;
+}
 export function eventLog(type,detail={}){
  if(!profileId)return;
- const headers=telemetryHeaders(),feature=detail.feature||detail.page||location.hash.split('/')[1]||'home',resource=detail.archive||detail.experience||detail.id||'';
+ const headers=telemetryHeaders(),feature=pageFeature(detail.feature||detail.page||location.hash.split('/')[1]),resource=detail.archive||detail.experience||detail.id||'';
+ detail=cleanPageDetail(detail);
  const event={eventId:crypto.randomUUID(),profile:profileId,session:headers['X-Shiyi-Session'],channel:headers['X-Shiyi-Channel'],device:headers['X-Shiyi-Device'],type,feature,resource,occurredAt:new Date().toISOString(),detail:{...detail,source:source()}};
  const entries=pendingEvents();if(entries.length<3000){entries.push(event);try{localStorage.setItem(eventQueueKey,JSON.stringify(entries));}catch{}}
  void flushEventQueue();
