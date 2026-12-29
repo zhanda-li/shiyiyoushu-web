@@ -220,7 +220,8 @@ export async function runCloudVision(ctx,kind){
    if(ctx.visionState!==state)return;
    const label=document.querySelector('#image-progress');if(label)label.textContent='正在上传并分析照片中的食物与食材…';
   }
-  if(state.prompt?.question)question='用户针对这份附件的问题是「'+state.prompt.question+'」。请优先回答用户的具体问题。'+question;
+  // A specific question replaces the guided analysis, including its default length and extra tips.
+  if(state.prompt?.question?.trim())question=state.prompt.question.trim();
   const r=await apiFetch('/api/assistant-visual',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify({question,archive,images}),onProgress:(i,n)=>{
    if((kind==='motion'?ctx.motionState:ctx.visionState)!==state)return;
    const box=document.querySelector(kind==='motion'?'#cloud-motion-analyze':'#image-progress');

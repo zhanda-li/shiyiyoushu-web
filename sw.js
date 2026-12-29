@@ -1,4 +1,4 @@
-const CACHE='shiyi-pages-v2-original-voice';
+const CACHE='shiyi-pages-v3-visual-question';
 const shell=['./','./src/main.js','./src/style.css','./src/platform.css','./media.json','./assistant-model.json','./app-icon-192.png','./manifest.webmanifest','./brand-mark.svg','./brand-wordmark.png','./fonts/Shiyi-Display.woff2'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(shell)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(x=>x.startsWith('shiyi-pages-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
