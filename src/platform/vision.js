@@ -1,9 +1,10 @@
+import {loadOrt} from '../ort-runtime.js';
 import {apiFetch} from '../web-service.js';
 import {telemetryHeaders} from './persistence.js';
 import {archives} from '../archives.js';
 import {getModelInfo} from './assistant.js';
 import {href,esc,intro,heading,empty,arrow} from './shared.js';
-let visionSession=null,poseSession=null,indexPromise=null;
+let visionSession=null,poseSession=null,indexPromise=null,lastPoseTime=-1;
 const mean=[.48145466,.4578275,.40821073],std=[.26862954,.26130258,.27577711];
 function preprocess(image){
  const c=document.createElement('canvas');c.width=c.height=224;const ctx=c.getContext('2d',{willReadFrequently:true});
@@ -14,7 +15,7 @@ function preprocess(image){
  return values;
 }
 async function encoder(){
- if(!visionSession){const ort=await import(new URL('./vendor/ort/ort.wasm.min.mjs',document.baseURI).href);ort.env.wasm.wasmPaths=new URL('./vendor/ort/',document.baseURI).href;ort.env.wasm.numThreads=1;
+ if(!visionSession){const ort=await loadOrt();
  const config=await fetch('./cloud-web-config.json').then(r=>r.ok?r.json():null).catch(()=>null);
  let source='./models/vision/clip-vision-int8.onnx';
  if(config?.clipParts?.length){
@@ -62,7 +63,7 @@ export function recognizePage(ctx){
  return `<main class="inner-page">${intro('小食匠 / VISUAL RECOGNITION','看图识食艺','上传真实美食照片，小食匠会分析实际可见的食物、食材与制作状态，检索相关技艺知识。')}<section class="wrap vision-layout"><div class="vision-upload"><h2>上传美食照片</h2><form id="vision-form"><label class="x-field"><span>选择图片</span><input name="photo" id="vision-photo" type="file" accept="image/*" required></label><button class="button primary" type="submit"${v.loading?' disabled':''}>开始图像识别 ${arrow}</button></form><p class="caption">根据画面辨认可能的菜品与食材。可确认的档案可以继续研习。</p><div class="vision-samples"><button class="button secondary" data-vision-sample="./media/mapo-pexels.jpg">试识别麻婆豆腐</button><button class="button secondary" data-vision-sample="./media/roujiamo.jpg">试识别肉夹馍</button><button class="button secondary" data-vision-sample="./media/luosifen.jpg">试识别螺蛳粉</button></div>${v.image?`<img class="vision-preview" src="${esc(v.image)}" alt="待识别美食照片">`:''}</div><section><h2>识别结果与文化知识</h2>${v.loading?'<div class="commerce-note">正在分析照片中的实际食物与食材…</div>':v.error?`<div class="commerce-note">${esc(v.error)}，请重试。</div>`:v.results?.length?`<div class="vision-results">${v.results.map((r,i)=>{const a=archives.find(a=>a.id===r.archive);if(!a)return '';return `<article class="vision-result">${ctx.photo(a.image,'vision-result-photo')}<div><span class="metadata">${i===0?'最相近的候选':'候选菜品'} · ${a.region} · ${a.cuisine}</span><h3>${a.short}</h3><p>${a.description}</p><div class="path-chips"><span>图像相似度 ${Math.round(Math.max(0,r.score)*100)}%</span><span>${esc((a.ingredients||[]).slice(0,3).join('、'))}</span></div><div class="world-actions"><button class="button primary" data-vision-confirm="${a.id}">确认并让小食匠讲解</button><button class="button secondary" data-vision-journey="${a.id}">生成完整文化研习方案</button><a class="button secondary" href="${href('workshop',a.id)}">进入工坊</a><a class="line-link" href="${href('graph','',{dish:a.id})}">知识关系 ${arrow}</a></div></div></article>`;}).join('')}</div>${getModelInfo().external.cloud?.configured?`<div class="cloud-visual-actions"><button class="button primary" id="cloud-food-analyze" ${v.cloudLoading?'disabled':''}>${v.cloudLoading?'正在进行云端视觉理解…':'云端深度识别'}</button><small>将当前照片与候选技艺发送至已配置的模型。</small></div>`:''}${cloudResult(v)}`:v.cloudResult?`${cloudResult(v)}${v.recognizedArchive?`<div class="world-actions"><a class="button secondary" href="${href('detail',v.recognizedArchive)}">查看技艺档案</a><a class="button primary" href="${href('workshop',v.recognizedArchive)}">进入数字工坊</a><button class="button secondary" data-vision-journey="${v.recognizedArchive}">生成文化研习方案</button></div>`:''}`:empty('等待识别照片','上传真实图片，或者选择档案示例进行识别。')}</section></section>${ctx.state.visionJourney?`<div class="wrap">${visionJourneyPanel(ctx)}</div>`:''}</main>`;
 }
 async function poseModel(){
- if(!poseSession){const {FilesetResolver,PoseLandmarker}=await import(new URL('./vendor/mediapipe/vision_bundle.mjs',document.baseURI).href);
+ if(!poseSession){const {FilesetResolver,PoseLandmarker}=await import(new URL('./vendor/mediapipe/vision_bundle.js',document.baseURI).href);
  const files=await FilesetResolver.forVisionTasks(new URL('./vendor/mediapipe/wasm',document.baseURI).href);
  poseSession=await PoseLandmarker.createFromOptions(files,{baseOptions:{modelAssetPath:'./models/vision/pose_landmarker_lite.task',delegate:'CPU'},runningMode:'VIDEO',numPoses:1,minPoseDetectionConfidence:.4,minPosePresenceConfidence:.4,minTrackingConfidence:.4});}
  return poseSession;
@@ -74,6 +75,7 @@ function elbowAngle(a,b,c){const ux=a.x-b.x,uy=a.y-b.y,vx=c.x-b.x,vy=c.y-b.y;ret
 const edges=[[11,12],[11,13],[13,15],[12,14],[14,16],[11,23],[12,24],[23,24],[23,25],[25,27],[24,26],[26,28]];
 export async function runMotion(ctx,file,archive,sample){
  if(!file&&!sample)return;
+ if(ctx.motionState?.loading||ctx.motionState?.cloudLoading)return;
  const url=sample||URL.createObjectURL(file);ctx.motionState={loading:true,url,archive,progress:0};ctx.refresh();
  if(getModelInfo().external.cloud?.video){
   try{const bytes=file||await fetch(sample).then(r=>{if(!r.ok)throw Error('示例影像未加载');return r.blob();});if(bytes.size>25*1024*1024)throw Error('云端支持25MB以内、30秒以内的练习视频，请裁剪后重试。');
@@ -86,10 +88,21 @@ export async function runMotion(ctx,file,archive,sample){
  try{
   if(file&&file.size>150*1024*1024)throw Error('请上传小于 150 MB 的练习视频');
   await metadata(video);if(!Number.isFinite(video.duration)||video.duration<1)throw Error('视频时长至少 1 秒');
-  const model=await poseModel(),frames=[],max=Math.min(18,Math.max(6,Math.ceil(video.duration*2))),start=performance.now();let screenshot='';
+  let model;
+  try{model=await poseModel();}
+  catch(error){
+   if(!getModelInfo().external.cloud?.configured)throw Error('姿态模型未加载，请刷新后重试。');
+   const report={archive,duration:Math.round(video.duration*10)/10,sampled:0,detected:0,poseUnavailable:true,createdAt:new Date().toISOString()};
+   ctx.motionState={...ctx.motionState,loading:false,report};
+   video.removeAttribute('src');video.load();ctx.refresh();
+   await runCloudVision(ctx,'motion');
+   return;
+  }
+  const frames=[],max=Math.min(18,Math.max(6,Math.ceil(video.duration*2))),start=Math.max(lastPoseTime+1,performance.now());let screenshot='';
   for(let i=0;i<max;i++){
    await seek(video,Math.max(.04,Math.min(video.duration-.05,(i+.5)*video.duration/max)));
-   const result=model.detectForVideo(video,start+i*1000),points=result.landmarks?.[0];
+   lastPoseTime=start+i*1000;
+   const result=model.detectForVideo(video,lastPoseTime),points=result.landmarks?.[0];
    if(points&&points[11]&&points[12]&&points[15]&&points[16]){
     const width=length(points[11],points[12]);if(width>.02&&(points[15].visibility||0)>.2&&(points[16].visibility||0)>.2){
      frames.push({left:points[15],right:points[16],shoulder:width,leftAngle:elbowAngle(points[11],points[13],points[15]),rightAngle:elbowAngle(points[12],points[14],points[16])});
@@ -108,7 +121,7 @@ export async function runMotion(ctx,file,archive,sample){
  video.removeAttribute('src');video.load();ctx.refresh();
  if(ctx.motionState.report&&getModelInfo().external.cloud?.configured)await runCloudVision(ctx,'motion');
 }
-export function motionPage(ctx){const s=ctx.motionState||{},r=s.report,a=archives.find(x=>x.id===r?.archive);return `<main class="inner-page">${intro('数字传承 / MOTION ANALYSIS','练习视频动作辅助分析','上传练习视频，使用实际 MediaPipe 姿态关键点模型观察双臂活动幅度和关节角度，关联中餐技艺关键步骤进行辅助复盘。')}<section class="wrap vision-layout"><div class="vision-upload"><h2>上传练习或观察视频</h2><form id="motion-form"><label class="x-field"><span>练习技艺</span><select name="archive">${archives.map(a=>`<option value="${a.id}"${s.archive===a.id?' selected':''}>${a.short}</option>`).join('')}</select></label><label class="x-field"><span>选择视频</span><input name="video" type="file" accept="video/*" required></label><button class="button primary" type="submit"${s.loading?' disabled':''}>开始动作分析 ${arrow}</button></form><button class="button secondary" data-motion-sample="./media/wok-commons.mp4">分析一段炒锅示例</button><p class="caption">建议上传肩部、双臂清晰可见的短视频。云端支持 25 MB、30 秒以内的练习录像。</p>${s.url?`<video class="native-player" controls playsinline preload="metadata" src="${esc(s.url)}"></video>`:''}</div><section><h2>动作分析报告</h2>${s.loading?`<div class="commerce-note">正在读取真实视频并检测姿态关键点… <b id="motion-progress">${s.progress?s.progress+'%':''}</b></div>`:s.error?`<div class="commerce-note">${esc(s.error)}</div>`:r?`<div class="motion-report"><div class="passport-stats"><span><b>${r.sampled}</b>抽样帧</span><span><b>${r.detected}</b>定位成功</span><span><b>${r.duration}s</b>视频时长</span></div>${r.detected?`${r.screenshot?`<img class="motion-skeleton" src="${esc(r.screenshot)}" alt="实测人体关键点覆盖图">`:``}<div class="motion-metrics"><article>左腕累计移动（肩宽倍数）<b>${r.left}</b></article><article>右腕累计移动（肩宽倍数）<b>${r.right}</b></article><article>检测肘关节角度范围<b>${r.angleRange.join('° – ')}°</b></article></div><p>通过实际可见关键点观察动作范围，可与技艺档案的工具姿态和关键操作一同复习。</p>`:'<div class="commerce-note">没有检测到足够可见的上半身关键点。请使用能够看到肩部、手臂与手腕的练习视频。</div>'}<h3>${a?.short||'技艺复习'}</h3><div class="path-chips">${a?.steps.map(s=>`<span>${esc(s.name)} · ${esc(s.key)}</span>`).join('')||''}</div><div class="world-actions"><button class="button primary" id="motion-save">保存分析记录</button>${getModelInfo().external.cloud?.configured&&!s.cloudResult?`<button class="button secondary" id="cloud-motion-analyze" ${s.cloudLoading?'disabled':''}>${s.cloudLoading?'正在分析关键画面…':'云端动作理解'}</button>`:''}<a class="button secondary" href="${href('workshop',r.archive)}">返回技艺工坊</a></div>${cloudResult(s)}</div>`:empty('等待练习视频','上传本地视频后开始实际关键点分析。')}</section></section></main>`;}
+export function motionPage(ctx){const s=ctx.motionState||{},r=s.report,a=archives.find(x=>x.id===r?.archive);return `<main class="inner-page">${intro('数字传承 / MOTION ANALYSIS','练习视频动作辅助分析','上传练习视频，使用实际 MediaPipe 姿态关键点模型观察双臂活动幅度和关节角度，关联中餐技艺关键步骤进行辅助复盘。')}<section class="wrap vision-layout"><div class="vision-upload"><h2>上传练习或观察视频</h2><form id="motion-form"><label class="x-field"><span>练习技艺</span><select name="archive">${archives.map(a=>`<option value="${a.id}"${s.archive===a.id?' selected':''}>${a.short}</option>`).join('')}</select></label><label class="x-field"><span>选择视频</span><input name="video" type="file" accept="video/*" required></label><button class="button primary" type="submit"${s.loading?' disabled':''}>开始动作分析 ${arrow}</button></form><button class="button secondary" data-motion-sample="./media/wok-commons.mp4">分析一段炒锅示例</button><p class="caption">建议上传肩部、双臂清晰可见的短视频。云端支持 25 MB、30 秒以内的练习录像。</p>${s.url?`<video class="native-player" controls playsinline preload="metadata" src="${esc(s.url)}"></video>`:''}</div><section><h2>动作分析报告</h2>${s.loading?`<div class="commerce-note">正在读取真实视频并检测姿态关键点… <b id="motion-progress">${s.progress?s.progress+'%':''}</b></div>`:s.error?`<div class="commerce-note">${esc(s.error)}</div>`:r?`<div class="motion-report"><div class="passport-stats"><span><b>${r.sampled}</b>抽样帧</span><span><b>${r.detected}</b>定位成功</span><span><b>${r.duration}s</b>视频时长</span></div>${r.detected?`${r.screenshot?`<img class="motion-skeleton" src="${esc(r.screenshot)}" alt="实测人体关键点覆盖图">`:``}<div class="motion-metrics"><article>左腕累计移动（肩宽倍数）<b>${r.left}</b></article><article>右腕累计移动（肩宽倍数）<b>${r.right}</b></article><article>检测肘关节角度范围<b>${r.angleRange.join('° – ')}°</b></article></div><p>通过实际可见关键点观察动作范围，可与技艺档案的工具姿态和关键操作一同复习。</p>`:r.poseUnavailable?'<div class="commerce-note">本次未能加载姿态模型，无法计算关节角度。下方可单独分析视频关键画面。</div>':'<div class="commerce-note">没有检测到足够可见的上半身关键点。请使用能够看到肩部、手臂与手腕的练习视频。</div>'}<h3>${a?.short||'技艺复习'}</h3><div class="path-chips">${a?.steps.map(s=>`<span>${esc(s.name)} · ${esc(s.key)}</span>`).join('')||''}</div><div class="world-actions"><button class="button primary" id="motion-save">保存分析记录</button>${getModelInfo().external.cloud?.configured&&!s.cloudResult?`<button class="button secondary" id="cloud-motion-analyze" ${s.cloudLoading?'disabled':''}>${s.cloudLoading?'正在分析关键画面…':'云端动作理解'}</button>`:''}<a class="button secondary" href="${href('workshop',r.archive)}">返回技艺工坊</a></div>${cloudResult(s)}</div>`:empty('等待练习视频','上传本地视频后开始实际关键点分析。')}</section></section></main>`;}
 
 function cloudResult(state){
  if(state.cloudError)return `<div class="commerce-note">${esc(state.cloudError)}</div>`;

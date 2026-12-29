@@ -1,3 +1,4 @@
+import {loadOrt} from './ort-runtime.js';
 const dimension=512;
 const queryPrefix='为这个句子生成表示以用于检索相关文章：';
 let sessionPromise;
@@ -37,12 +38,10 @@ export function tokenIds(text,vocab){
 
 async function openSession(base){
   const [ort,tokenizer,vectors]=await Promise.all([
-    import(new URL('./vendor/ort/ort.wasm.min.mjs',base).href),
+    loadOrt(base),
     fetch(new URL('./models/rag/tokenizer.json',base)).then(r=>{if(!r.ok)throw Error('语义分词器未加载');return r.json();}),
     fetch(new URL('./models/rag/vectors.bin',base)).then(r=>{if(!r.ok)throw Error('语义索引未加载');return r.arrayBuffer();})
   ]);
-  ort.env.wasm.wasmPaths=new URL('./vendor/ort/',base).href;
-  ort.env.wasm.numThreads=1;
   const model=await ort.InferenceSession.create(new URL('./models/rag/model_int8.onnx',base).href,{executionProviders:['wasm']});
   return {ort,model,vocab:tokenizer.model.vocab,vectors:new Float32Array(vectors)};
 }
