@@ -5,22 +5,64 @@ const json = (data, status=200) => new Response(JSON.stringify(data), {
 });
 let knowledgePromise;
 let cloudConfigPromise;
+function requestTimeout(ms){
+ if(typeof AbortSignal!=='undefined'&&typeof AbortSignal.timeout==='function')return AbortSignal.timeout(ms);
+ const controller=new AbortController();setTimeout(()=>controller.abort(),ms);return controller.signal;
+}
 function cloudConfig(){
   cloudConfigPromise??=fetch('./cloud-web-config.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null);
   return cloudConfigPromise;
 }
+function encodeBytes(bytes){
+ let s='';for(let i=0;i<bytes.length;i+=16384)s+=String.fromCharCode(...bytes.subarray(i,i+16384));
+ return btoa(s);
+}
+async function transferImages(payload,options){
+ const encoder=new TextEncoder();
+ const content=encoder.encode(JSON.stringify(payload.images));
+ if(content.byteLength<65536)return null;
+ if(content.length>1500000)throw Error('附件压缩后仍然过大，请裁剪照片后再试。');
+ if(!crypto.subtle)throw Error('请使用 HTTPS 安全连接上传照片。');
+ const batch=crypto.randomUUID(),raw=crypto.getRandomValues(new Uint8Array(32)),iv=crypto.getRandomValues(new Uint8Array(12));
+ const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['encrypt']);
+ const sealed=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:encoder.encode(batch)},key,content));
+ const size=65536,parts=Math.ceil(sealed.length/size);
+ let index=0,finished=0,failed=false;
+ const post=async(action,data)=>cloudRequest(action,{batch,...data},{headers:options.headers,signal:requestTimeout(20000)});
+ const clear=()=>post('discard',{}).catch(()=>{});
+ async function worker(){
+  while(!failed&&index<parts){
+   if(options.signal?.aborted)throw Error('上传时间过长，请重试。');
+   const seq=index++,part=encodeBytes(sealed.subarray(seq*size,(seq+1)*size));
+   const attempt=async()=>{const r=await post('part',{seq,part});if(r.seq!==seq)throw Error('分片校验失败。')};
+   try{await attempt()}catch{try{await attempt()}catch(error){failed=true;throw error}}
+   options.onProgress?.(++finished,parts);
+  }
+ }
+ const results=await Promise.allSettled(Array.from({length:Math.min(3,parts)},worker));
+ if(results.some(r=>r.status==='rejected')||finished!==parts){
+  await clear();throw Error('附件分批传输未完成，可重试当前照片或视频。');
+ }
+ delete payload.images;
+ Object.assign(payload,{batch,parts,bytes:content.length,key:encodeBytes(raw),nonce:encodeBytes(iv)});
+ return clear;
+}
+
 async function cloudRequest(action,data,options={}){
   const config=await cloudConfig();
-  if(!config?.endpoint)throw Error('网页云服务尚未接通');
+  if(!config?.endpoint){cloudConfigPromise=null;throw Error('未连接到网页云服务，请重试。');}
   const h=options.headers||{},payload={...data,action,profile:h['X-Shiyi-Profile'],session:h['X-Shiyi-Session'],device:h['X-Shiyi-Device']};
   if(action==='chat'||action==='visual')payload.review=await reviewPermission();
+  const discard=action==='visual'?await transferImages(payload,options):null;
+  try{
   const response=await fetch(config.endpoint,{
     method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),
-    signal:options.signal||AbortSignal.timeout(55000)
+    signal:options.signal||requestTimeout(55000)
   });
-  const result=await response.json();
+  const result=await response.json().catch(()=>({ok:false,error:'云端连接中断，请重试。'}));
   if(!response.ok||!result.ok)throw Error(result.error||'云服务暂时不可用');
   return result;
+  }catch(e){if(discard)void discard();throw e;}
 }
 function knowledge() {
   knowledgePromise ??= fetch('./knowledge-index.json').then(r => {
@@ -137,7 +179,21 @@ export async function apiFetch(path, options={}) {
       const data=JSON.parse(options.body||'{}');
       return json(await cloudRequest('events',{events:data.events},options));
     }
-    if (route==='/api/tts-status'||route==='/api/asr-status') return json({ready:false});
+    if(route==='/api/tts-status'||route==='/api/asr-status')return json({ready:true});
+    if(route==='/api/assistant-plan')return json(await cloudRequest('plan',{question:JSON.parse(options.body).question},options));
+    if(route==='/api/tts'){
+      const {text,speed}=JSON.parse(options.body);
+      const result=await cloudRequest('tts',{text,speed},options);
+      if(result.voice!=='longze_v3.1'||result.model!=='qwen-audio-3.1-tts-flash'||!result.wav)throw Error('未收到小食匠原声，请重试。');
+      const bytes=Uint8Array.from(atob(result.wav),c=>c.charCodeAt(0));
+      if(bytes.length<45||String.fromCharCode(...bytes.slice(0,4))!=='RIFF'||new DataView(bytes.buffer).getUint32(24,true)!==24000)throw Error('原声传输不完整，请重试。');
+      return new Response(bytes,{headers:{'Content-Type':'audio/wav'}});
+    }
+    if(route==='/api/asr'){
+      const bytes=new Uint8Array(options.body);let str='';
+      for(let i=0;i<bytes.length;i+=16384)str+=String.fromCharCode(...bytes.subarray(i,i+16384));
+      return json(await cloudRequest('asr',{pcm:btoa(str)},options));
+    }
     return json({error:'当前网页版尚未接通该云端服务。'},503);
   } catch(error) {
     return json({error:error.message||'服务暂不可用'},503);

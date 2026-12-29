@@ -9,12 +9,13 @@ import {esc,href,arrow,intro,empty} from './shared.js';
 const aliases={lanzhou:['兰州','牛肉面','拉面','抻拉'],duck:['烤鸭','挂炉'],xiaolong:['小笼包','小笼馒头','南翔','小笼'],knife:['刀削面','削面'],wok:['炒锅','炒制','翻炒','锅气'],peng:['彭州','挤压面'],mapo:['麻婆豆腐','麻婆'],yunnan:['云南米线','蒙自','过桥米线','米线'],dimsum:['广式点心','早茶','茶点'],zongzi:['粽子','端午'],mooncake:['月饼','中秋'],dumpling:['水饺','包饺子'],tangyuan:['汤圆','元宵'],shumai:['烧卖','烧麦'],kungpao:['宫保鸡丁','宫保'],hotpot:['火锅'],'fried-rice':['炒饭','扬州炒饭']};
 
 export const quickQuestions=['上海本帮菜，周末半天，帮我安排美食体验','我有豆腐和鸡蛋，可以做哪些菜？','帮我制定三天拉面学习计划','播放粽子第2步制作视频','兰州拉面和刀削面有什么不同？','怎么判断炒制的火候？','有哪些可以预约的研学体验？','中餐什么时候列入世界非遗名录？','如何给餐厅建立数字档案？'];
-let intentModel=null,modelInfo={configured:false},ragInfo={configured:false,chunks:0,vectors:0},neuralVoice=false,offlineRecognition=false,voiceAudio=null,voiceRequest=null,voiceAudioUrl=null;
+let intentModel=null,modelInfo={configured:false},ragInfo={configured:false,chunks:0,vectors:0},offlineRecognition=false,voiceAudio=null,voiceRequest=null,voiceAudioUrl=null;
 export async function initializeAssistant(){
  try{const response=await fetch('./assistant-model.json');if(response.ok)intentModel=await response.json();}catch{}
  try{const response=await apiFetch('/api/assistant-config');if(response.ok)modelInfo=await response.json();}catch{}
  try{const response=await apiFetch('/api/rag-status');if(response.ok)ragInfo=await response.json();}catch{}
- try{const status=await apiFetch('/api/tts-status').then(r=>r.json());neuralVoice=Boolean(status.ready);}catch{} try{const status=await apiFetch('/api/asr-status').then(r=>r.json());offlineRecognition=Boolean(status.ready);}catch{} return {intentModel,modelInfo};
+
+ try{const status=await apiFetch('/api/asr-status').then(r=>r.json());offlineRecognition=Boolean(status.ready);}catch{} return {intentModel,modelInfo};
 }
 export function getModelInfo(){return {trained:intentModel,external:modelInfo,rag:ragInfo};}
 export function predict(question){
@@ -128,35 +129,135 @@ export async function generateAnswer(question,previous,mode,ctx={}){
 }
 export function spokenAnswer(entry){return speechText(entry.body);}
 function avatar(){return `<span class="agent-avatar"><img src="./media/assistant-mascot.png" alt="小食匠"></span>`;}
-export function assistantPage(ctx){const {trained,external,rag}=getModelInfo();return `<main class="inner-page assistant-page">${intro('生态拓展层 / AI AGENT','与小食匠聊中餐','你的中餐文化与技艺研习小助手，帮助查询档案、理解动作、寻找体验并继续学习。')}<section class="wrap agent-layout"><aside class="agent-profile"><div class="agent-mascot-large">${ctx.state.agent3d?`<model-viewer id="assistant-model" src="./models/xiaoshijiang.glb" loading="eager" poster="./media/assistant-mascot.png" camera-controls animation-name="小食匠问候与表情" exposure="0.82" environment-image="neutral" alt="小食匠三维动作角色"></model-viewer>`:'<img src="./media/assistant-mascot.png" alt="原创食艺小助手形象">'}</div><div class="agent-profile-info"><span class="agent-live"><i></i> 小食匠 · ${external.cloud?.configured?'在线研习伙伴':'本地在线'}</span><h2>你好，我是小食匠。</h2><p>日常聊天、食物识别、制作知识与文化体验都可以问我。</p><div class="agent-model"><b>中餐垂直智能体</b><span>本地知识检索 · 任务规划 · 多模态工具</span></div><button type="button" class="button secondary" id="agent-3d-toggle">${ctx.state.agent3d?'切换角色渲染':'开启 3D 互动'}</button><label class="x-field"><span>小食匠声音</span><select id="voice-style"><option value="99" ${ctx.state.voiceStyle===99?'selected':''}>自然伙伴</option><option value="65" ${ctx.state.voiceStyle===65?'selected':''}>清朗青年</option><option value="13" ${ctx.state.voiceStyle===13?'selected':''}>清新童声</option></select></label><label class="x-field"><span>说话速度</span><select id="voice-speed"><option value="0.95" ${ctx.state.voiceSpeed===0.95?'selected':''}>从容</option><option value="1.05" ${ctx.state.voiceSpeed===1.05?'selected':''}>正常语速</option><option value="1.15" ${ctx.state.voiceSpeed===1.15?'selected':''}>更快一点</option></select></label><button type="button" class="button secondary" id="voice-preview">▶ 试听小食匠声音</button><a class="line-link" href="#/mascot">角色三视图与设计 ${arrow}</a><details class="agent-details"><summary>了解本地模型</summary><p>使用本地自训意图识别、结构化技艺知识，以及 BGE 语义向量与 BM25 关键词混合检索。${external.configured?'已配置本地 Qwen 生成模型，可切换知识检索增强模式。':'本地大模型生成服务可安装后选用。'}</p>${external.public?'':'<a class="line-link" href="#/admin?tab=agent">云端模型配置 →</a>'}</details></div></aside><section class="agent-chat"><div class="agent-chat-header"><div><b>小食匠</b><span id="agent-status">准备交流</span></div><div><button class="button secondary" id="agent-clear">清空对话</button><button class="button secondary" id="voice-stop" title="停止朗读">停止语音</button></div></div><div class="chat-messages" id="chat-messages"><div class="chat-row agent-row">${avatar()}<div class="chat-bubble"><b>你好！</b><p>今天想聊什么？你也可以发一张美食照片或一段练习视频，让我帮你看看。</p></div></div>${ctx.state.chat.map((entry,index)=>`<div class="chat-row user-row"><div class="chat-bubble">${esc(entry.question)}</div><span class="user-avatar">我</span></div><div class="chat-row agent-row">${avatar()}<article class="chat-bubble answer-bubble"><div class="answer-meta"><b>${esc(entry.category)}</b><button type="button" class="plain-link" data-speak-answer="${index}">▶ 朗读</button></div><p>${esc(entry.body)}</p><div class="answer-links">${entry.links.map(l=>`<a href="${esc(l.url)}" ${l.url.startsWith('https:')?'target="_blank" rel="noopener noreferrer"':''}>${esc(l.label)} ${arrow}</a>`).join('')}</div><small>${esc(entry.mode)}</small>${entry.trace?.length?`<div class="agent-trace">${entry.trace.map(t=>`<span><i>✓</i><b>${esc(t.name)}</b><small>${esc(t.detail)}</small></span>`).join('')}</div>`:''}${entry.sources?.length?`<details class="agent-details"><summary>资料依据</summary>${entry.sources.filter(m=>/^https?:\/\//.test(m.url)).map(m=>`<a class="line-link" href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)} ↗</a>`).join('')}</details>`:''}${entry.evidence?.length?`<details class="agent-details agent-evidence"><summary>检索证据 · ${entry.evidence.length} 条</summary>${entry.evidence.map(c=>`<article><b>[${c.number}] ${esc(c.title)}</b>${c.segment?`<small>工序视频 ${Math.floor(c.segment.start)}–${Math.floor(c.segment.end)} 秒</small>`:''}<p>${esc(c.text)}</p><a class="line-link" href="${esc(c.url)}">查看对应资料 →</a>${c.source&&/^https?:\/\//.test(c.source)?`<a class="line-link" href="${esc(c.source)}" target="_blank" rel="noopener">来源 ↗</a>`:''}</article>`).join('')}</details>`:''}</article></div>`).join('')}</div><div class="agent-tools"><label class="agent-attachment" for="agent-photo">＋ 上传美食照片<input class="sr-only" id="agent-photo" type="file" accept="image/*"></label><label class="agent-attachment" for="agent-video">＋ 上传练习视频<input class="sr-only" id="agent-video" type="file" accept="video/*"></label><a href="#/recognize">看图识食艺 →</a><a href="#/motion">动作分析 →</a><a href="#/graph">查知识关系 →</a><a href="#/tour">规划文化体验 →</a><a href="#/learning-plan">生成研习计划 →</a><a href="#/creative">创作文化作品 →</a></div><div class="quick-questions">${quickQuestions.map(q=>`<button data-question="${esc(q)}">${esc(q)}</button>`).join('')}</div>${ctx.state.chat.length?'<div class="agent-rating"><span>这次回答对你有帮助吗？</span>'+[1,2,3,4,5].map(r=>`<button type="button" class="button secondary" data-agent-rating="${r}">${r}</button>`).join('')+'</div>':''}<form id="assistant-form"><div class="chat-options"><label class="x-check"><input type="checkbox" id="voice-auto" ${ctx.state.voiceAuto?'checked':''}> 语音陪伴</label>${external.configured||external.cloud?.configured?`<select id="assistant-mode" aria-label="模型模式"><option value="retrieval"${ctx.state.assistantMode==='retrieval'?' selected':''}>快速知识检索</option>${external.configured?`<option value="local-llm"${ctx.state.assistantMode==='local-llm'?' selected':''}>本地 Qwen · RAG生成</option>`:''}${external.cloud?.configured?`<option value="cloud-llm"${ctx.state.assistantMode==='cloud-llm'?' selected':''}>云端 ${esc(external.cloud.model)} · RAG生成</option>`:''}</select>`:'<span>知识库模式 · 离线问答</span>'}</div><div class="chat-input"><button type="button" id="voice-listen" class="voice-listen" aria-label="点击麦克风说话">◉ <span>说话</span></button><input id="assistant-question" name="question" type="text" required maxlength="400" autocomplete="off" placeholder="例如：兰州拉面和刀削面有什么区别？"><button type="submit" class="button primary" id="assistant-send">发送 ${arrow}</button></div><div class="voice-hint" id="voice-hint">点击说话需授予麦克风权限。优先使用本地离线语音识别；手机应用也可调用系统语音服务。</div></form></section></section></main>`;}
+export function assistantPage(ctx){const {trained,external,rag}=getModelInfo();return `<main class="inner-page assistant-page">${intro('生态拓展层 / AI AGENT','与小食匠聊中餐','你的中餐文化与技艺研习小助手，帮助查询档案、理解动作、寻找体验并继续学习。')}<section class="wrap agent-layout"><aside class="agent-profile"><div class="agent-mascot-large">${ctx.state.agent3d?`<model-viewer id="assistant-model" src="./models/xiaoshijiang.glb" loading="eager" poster="./media/assistant-mascot.png" camera-controls animation-name="小食匠问候与表情" exposure="0.82" environment-image="neutral" alt="小食匠三维动作角色"></model-viewer>`:'<img src="./media/assistant-mascot.png" alt="原创食艺小助手形象">'}</div><div class="agent-profile-info"><span class="agent-live"><i></i> 小食匠 · ${external.cloud?.configured?'在线研习伙伴':'本地在线'}</span><h2>你好，我是小食匠。</h2><p>日常聊天、食物识别、制作知识与文化体验都可以问我。</p><div class="agent-model"><b>中餐垂直智能体</b><span>本地知识检索 · 任务规划 · 多模态工具</span></div><button type="button" class="button secondary" id="agent-3d-toggle">${ctx.state.agent3d?'切换角色渲染':'开启 3D 互动'}</button><label class="x-field"><span>小食匠声音</span><select id="voice-style" disabled aria-label="小程序原声"><option value="99" selected>小食匠 · 原声男声</option></select>
+</label><label class="x-field"><span>说话速度</span><select id="voice-speed"><option value="0.95" ${ctx.state.voiceSpeed===0.95?'selected':''}>从容</option><option value="1.05" ${ctx.state.voiceSpeed===1.05?'selected':''}>正常语速</option><option value="1.15" ${ctx.state.voiceSpeed===1.15?'selected':''}>更快一点</option></select></label><button type="button" class="button secondary" id="voice-preview">▶ 试听小食匠声音</button><a class="line-link" href="#/mascot">角色三视图与设计 ${arrow}</a><details class="agent-details"><summary>了解本地模型</summary><p>使用本地自训意图识别、结构化技艺知识，以及 BGE 语义向量与 BM25 关键词混合检索。${external.configured?'已配置本地 Qwen 生成模型，可切换知识检索增强模式。':'本地大模型生成服务可安装后选用。'}</p>${external.public?'':'<a class="line-link" href="#/admin?tab=agent">云端模型配置 →</a>'}</details></div></aside><section class="agent-chat"><div class="agent-chat-header"><div><b>小食匠</b><span id="agent-status">准备交流</span></div><div><button class="button secondary" id="agent-clear">清空对话</button><button class="button secondary" id="voice-stop" title="停止朗读">停止语音</button></div></div><div class="chat-messages" id="chat-messages"><div class="chat-row agent-row">${avatar()}<div class="chat-bubble"><b>你好！</b><p>今天想聊什么？你也可以发一张美食照片或一段练习视频，让我帮你看看。</p></div></div>${ctx.state.chat.map((entry,index)=>`<div class="chat-row user-row"><div class="chat-bubble">${esc(entry.question)}</div><span class="user-avatar">我</span></div><div class="chat-row agent-row">${avatar()}<article class="chat-bubble answer-bubble"><div class="answer-meta"><b>${esc(entry.category)}</b><button type="button" class="plain-link" data-speak-answer="${index}">▶ 朗读</button></div><p>${esc(entry.body)}</p><div class="answer-links">${entry.links.map(l=>`<a href="${esc(l.url)}" ${l.url.startsWith('https:')?'target="_blank" rel="noopener noreferrer"':''}>${esc(l.label)} ${arrow}</a>`).join('')}</div><small>${esc(entry.mode)}</small>${entry.trace?.length?`<div class="agent-trace">${entry.trace.map(t=>`<span><i>✓</i><b>${esc(t.name)}</b><small>${esc(t.detail)}</small></span>`).join('')}</div>`:''}${entry.sources?.length?`<details class="agent-details"><summary>资料依据</summary>${entry.sources.filter(m=>/^https?:\/\//.test(m.url)).map(m=>`<a class="line-link" href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)} ↗</a>`).join('')}</details>`:''}${entry.evidence?.length?`<details class="agent-details agent-evidence"><summary>检索证据 · ${entry.evidence.length} 条</summary>${entry.evidence.map(c=>`<article><b>[${c.number}] ${esc(c.title)}</b>${c.segment?`<small>工序视频 ${Math.floor(c.segment.start)}–${Math.floor(c.segment.end)} 秒</small>`:''}<p>${esc(c.text)}</p><a class="line-link" href="${esc(c.url)}">查看对应资料 →</a>${c.source&&/^https?:\/\//.test(c.source)?`<a class="line-link" href="${esc(c.source)}" target="_blank" rel="noopener">来源 ↗</a>`:''}</article>`).join('')}</details>`:''}</article></div>`).join('')}</div><div class="agent-tools"><label class="agent-attachment" for="agent-photo">＋ 上传美食照片<input class="sr-only" id="agent-photo" type="file" accept="image/*"></label><label class="agent-attachment" for="agent-video">＋ 上传练习视频<input class="sr-only" id="agent-video" type="file" accept="video/*"></label><a href="#/recognize">看图识食艺 →</a><a href="#/motion">动作分析 →</a><a href="#/graph">查知识关系 →</a><a href="#/tour">规划文化体验 →</a><a href="#/learning-plan">生成研习计划 →</a><a href="#/creative">创作文化作品 →</a></div><div class="quick-questions">${quickQuestions.map(q=>`<button data-question="${esc(q)}">${esc(q)}</button>`).join('')}</div>${ctx.state.chat.length?'<div class="agent-rating"><span>这次回答对你有帮助吗？</span>'+[1,2,3,4,5].map(r=>`<button type="button" class="button secondary" data-agent-rating="${r}">${r}</button>`).join('')+'</div>':''}<form id="assistant-form"><div class="chat-options"><label class="x-check"><input type="checkbox" id="voice-auto" ${ctx.state.voiceAuto?'checked':''}> 语音陪伴</label>${external.configured||external.cloud?.configured?`<select id="assistant-mode" aria-label="模型模式"><option value="retrieval"${ctx.state.assistantMode==='retrieval'?' selected':''}>快速知识检索</option>${external.configured?`<option value="local-llm"${ctx.state.assistantMode==='local-llm'?' selected':''}>本地 Qwen · RAG生成</option>`:''}${external.cloud?.configured?`<option value="cloud-llm"${ctx.state.assistantMode==='cloud-llm'?' selected':''}>云端 ${esc(external.cloud.model)} · RAG生成</option>`:''}</select>`:'<span>知识库模式 · 离线问答</span>'}</div><div class="chat-input"><button type="button" id="voice-listen" class="voice-listen" aria-label="点击麦克风说话">◉ <span>说话</span></button><input id="assistant-question" name="question" type="text" required maxlength="400" autocomplete="off" placeholder="例如：兰州拉面和刀削面有什么区别？"><button type="submit" class="button primary" id="assistant-send">发送 ${arrow}</button></div><div class="voice-hint" id="voice-hint">点击说话需授予麦克风权限，录音将送至云端转为文字。</div></form></section></section></main>`;}
 let recognition=null;
+// The portable and hosted pages share the original 24 kHz mini-program voice.
+const welcome='你好，我是小食匠。想了解哪道菜的做法？我们可以从你感兴趣的地方开始。';
+const originalRecordings={};
+const replay=new Map();
+let ctxAudio=null,sourceAudio=null;
+function enablePlayback(){
+ try{
+  if(!window.AudioContext)return;
+  ctxAudio??=new AudioContext();
+  if(ctxAudio.state==='suspended')ctxAudio.resume().catch(()=>{});
+ }catch{}
+}
+for(const kind of ['click','keydown'])document.addEventListener(kind,event=>{
+ if(event.target?.closest?.('#assistant-question,#assistant-send,#voice-listen,#voice-preview,#visual-speak,[data-speak-answer],.assistant-page,.floating-agent,.agent-panel'))enablePlayback();
+},true);
+function partsOf(text){
+ const parts=[];
+ while(text.length>215){
+  let n=215;
+  const excerpt=text.slice(0,n);
+  const boundary=Math.max(...['。','！','？','；','\n'].map(m=>excerpt.lastIndexOf(m)));
+  if(boundary>=80)n=boundary+1;
+  else {const pos=excerpt.lastIndexOf('，');if(pos>100)n=pos+1;}
+  if(/[\ud800-\udbff]/.test(text[n-1]))n--;
+  parts.push(text.slice(0,n));text=text.slice(n);
+ }
+ if(text)parts.push(text);
+ return parts;
+}
+function hintVoice(message){
+ const hint=document.querySelector('#voice-hint');
+ if(hint)hint.textContent=message||('点击说话需授予麦克风权限。'+(typeof Portable==='undefined'?'语音将送至云端转为文字。':''));
+}
+async function originalAudio(text,speed,recording,signal){
+ const key=speed+'|'+text;
+ if(replay.has(key))return replay.get(key);
+ if(recording){
+  try{
+   const r=typeof Portable!=='undefined'?await Portable.read(recording):await fetch(recording,{signal});
+   if(!r.ok)throw Error('file');
+   const b=await r.blob();
+   if(b.size<100||/html/.test(b.type))throw Error('file');
+   return b;
+  }catch(e){if(signal.aborted||typeof Portable!=='undefined')throw e;}
+ }
+ const response=await apiFetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify({speaker:99,speed,text}),signal});
+ if(!response.ok)throw Error((await response.json().catch(()=>null))?.error||'合成未完成，请点朗读重试。');
+ const b=await response.blob();
+ if(b.size<=44||b.type!=='audio/wav')throw Error('原声音频没有完整收到，请点朗读重试。');
+ if(replay.size>=12)replay.delete(replay.keys().next().value);
+ replay.set(key,b);
+ return b;
+}
+async function playPart(blob,rate,request){
+ const signal=request.signal;
+ const ensure=()=>{if(signal.aborted||voiceRequest!==request)throw new DOMException('停止朗读','AbortError')};
+ ensure();
+ let buffer=null;
+ if(rate===1&&ctxAudio?.state==='running'){
+  try{buffer=await ctxAudio.decodeAudioData(await blob.arrayBuffer())}catch{}
+ }
+ ensure();
+ const viewer=document.querySelector('#assistant-model');
+ return new Promise((resolve,reject)=>{
+  const end=()=>{signal.removeEventListener('abort',end);resolve()};
+  signal.addEventListener('abort',end,{once:true});
+  if(buffer&&ctxAudio.state==='running'){
+   const node=ctxAudio.createBufferSource();node.buffer=buffer;sourceAudio=node;
+   node.connect(ctxAudio.destination);node.onended=end;node.start();viewer?.play?.();return;
+  }
+  voiceAudioUrl=URL.createObjectURL(blob);
+  const audio=voiceAudio=new Audio(voiceAudioUrl);
+  audio.playbackRate=rate;audio.preservesPitch=true;
+  audio.onplaying=()=>viewer?.play?.();audio.onended=end;
+  audio.onerror=()=>reject(Error('音频加载未完成，请重新点击朗读。'));
+  audio.play().catch(()=>reject(Error('点击“朗读”播放原声。')));
+ });
+}
+function releaseAudio(){
+ if(sourceAudio){try{sourceAudio.stop();sourceAudio.disconnect();}catch{}sourceAudio=null;}
+ if(voiceAudio){voiceAudio.pause();voiceAudio=null;}
+ if(voiceAudioUrl){URL.revokeObjectURL(voiceAudioUrl);voiceAudioUrl=null;}
+}
+function stopNeuralVoice(){
+ if(voiceRequest){voiceRequest.abort();voiceRequest=null;}
+ releaseAudio();document.querySelector('#assistant-model')?.pause?.();hintVoice('');
+}
 export function voiceSpeak(value,notify,speaker=99,speed=1.05){
  const text=speechText(value);if(!text)return false;
- stopNeuralVoice();window.ShiyiNative?.stopVoice?.();window.speechSynthesis?.cancel();
- if(neuralVoice){
-  const request=new AbortController();voiceRequest=request;
-  apiFetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify({speaker,speed,text}),signal:request.signal}).then(r=>{if(!r.ok)throw Error('voice');return r.blob();}).then(blob=>{
-   if(voiceRequest!==request)return;
-   const url=URL.createObjectURL(blob),audio=new Audio(url);voiceAudioUrl=url;voiceAudio=audio;
-   const viewer=document.querySelector('#assistant-model');
-   const finish=()=>{if(voiceRequest!==request)return;stopNeuralVoice();viewer?.pause?.();};
-   audio.onplaying=()=>viewer?.play?.();audio.onended=finish;audio.onerror=finish;
-   audio.play().catch(()=>{if(voiceRequest!==request)return;stopNeuralVoice();systemVoice(text,notify,speed);});
-  }).catch(error=>{if(error.name!=='AbortError'&&voiceRequest===request){stopNeuralVoice();systemVoice(text,notify,speed);}});
-  return true;
+ stopNeuralVoice();enablePlayback();
+ const request=voiceRequest=new AbortController();
+ const recording=text===welcome?'./voice/xiaoshijiang-welcome.wav':originalRecordings[text];
+ const offline=typeof Portable!=='undefined';
+ if(offline&&!recording){
+  voiceRequest=null;hintVoice('这条回答需联网生成原声。工序讲解可直接离线收听。');
+  notify('点击上方「在线问小食匠」可使用原声朗读新回答。');
+  return false;
  }
- return systemVoice(text,notify,speed);
+ const pieces=recording?[text]:partsOf(text);
+ hintVoice('正在准备小食匠原声…');
+ const get=i=>originalAudio(pieces[i],speed,recording,request.signal).then(blob=>({blob}),error=>({error}));
+ (async()=>{
+   let pending=get(0);
+   for(let i=0;i<pieces.length;i++){
+    const {blob,error}=await pending;
+    if(request.signal.aborted)return;
+    if(error)throw error;
+    if(i+1<pieces.length)pending=get(i+1);
+    hintVoice('小食匠正在朗读…');
+    await playPart(blob,recording?speed/1.05:1,request);
+    if(request.signal.aborted)return;
+    releaseAudio();
+   }
+   if(voiceRequest===request)stopNeuralVoice();
+ })().catch(error=>{
+  if(voiceRequest!==request)return;
+  stopNeuralVoice();
+  const message=/^.{1,60}[\u4e00-\u9fff]/.test(error.message||'')?error.message:'还没收到原声，请重新点击朗读。';
+  hintVoice(message);notify(message);
+ });
+ return true;
 }
-function stopNeuralVoice(){if(voiceRequest){voiceRequest.abort();voiceRequest=null;}if(voiceAudio){voiceAudio.pause();voiceAudio=null;}if(voiceAudioUrl){URL.revokeObjectURL(voiceAudioUrl);voiceAudioUrl=null;}document.querySelector('#assistant-model')?.pause?.();}
-function systemVoice(text,notify,speed=1.05){
- if(window.ShiyiNative){window.ShiyiNative.speak(text);return true;}
- if(!('speechSynthesis' in window)){notify('当前浏览器不支持语音朗读。');return false;}
- try{window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);utterance.lang='zh-CN';utterance.rate=speed;utterance.pitch=1;const voices=window.speechSynthesis.getVoices(),voice=voices.find(v=>v.lang?.toLowerCase().startsWith('zh')&&/Yunxi|Yunyang|云希|云扬|Xiaoxiao|晓晓/i.test(v.name))||voices.find(v=>v.lang?.toLowerCase().startsWith('zh')&&v.localService)||voices.find(v=>v.lang?.toLowerCase().startsWith('zh'));if(voice)utterance.voice=voice;utterance.onerror=event=>{if(!['canceled','interrupted'].includes(event.error))notify('语音朗读未完成，请检查系统语音服务。');};window.speechSynthesis.speak(utterance);return true;}catch{notify('当前语音服务不可用，可继续文字交流。');return false;}
-}
-export function voiceStop(){stopRecording();stopNeuralVoice();if(window.ShiyiNative)window.ShiyiNative.stopVoice();if('speechSynthesis'in window)window.speechSynthesis.cancel();if(recognition){try{recognition.stop();}catch{}recognition=null;}}
-export function listenToVoice(ctx){if(window.ShiyiNative){window.shiyiNativeSpeech=value=>{if(value)ctx.ask(value,true);};window.ShiyiNative.listen();return;}if(offlineRecognition&&navigator.mediaDevices?.getUserMedia){stopNeuralVoice();window.speechSynthesis?.cancel();listenLocal(ctx);return;}const button=document.querySelector('#voice-listen'),hint=document.querySelector('#voice-hint'),input=document.querySelector('#assistant-question');const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;if(!Speech){hint.textContent='当前浏览器不支持网页语音识别，可用系统输入法语音或文字发送。';ctx.notify('未检测到浏览器语音识别接口');return;}
+export function voiceStop(){stopRecording();stopNeuralVoice();if(window.ShiyiNative)window.ShiyiNative.stopVoice();if(recognition){try{recognition.stop();}catch{}recognition=null;}}
+export function listenToVoice(ctx){if(window.ShiyiNative){window.shiyiNativeSpeech=value=>{if(value)ctx.ask(value,true);};window.ShiyiNative.listen();return;}if(offlineRecognition&&navigator.mediaDevices?.getUserMedia){stopNeuralVoice();listenLocal(ctx);return;}const button=document.querySelector('#voice-listen'),hint=document.querySelector('#voice-hint'),input=document.querySelector('#assistant-question');const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;if(!Speech){hint.textContent='当前浏览器不支持网页语音识别，可用系统输入法语音或文字发送。';ctx.notify('未检测到浏览器语音识别接口');return;}
  if(recognition){recognition.stop();return;}
- stopNeuralVoice();if('speechSynthesis'in window)window.speechSynthesis.cancel();const instance=new Speech();recognition=instance;instance.lang='zh-CN';instance.continuous=false;instance.interimResults=true;
+ stopNeuralVoice();const instance=new Speech();recognition=instance;instance.lang='zh-CN';instance.continuous=false;instance.interimResults=true;
  instance.onstart=()=>{button.classList.add('listening');button.innerHTML='◉ <span>正在听</span>';hint.textContent='正在聆听，请说出你的问题…';};
  instance.onresult=event=>{let transcript='';for(let i=event.resultIndex;i<event.results.length;i++)transcript+=event.results[i][0].transcript;input.value=transcript;if(event.results[event.results.length-1].isFinal&&transcript.trim()){recognition=null;instance.stop();ctx.ask(transcript.trim(),true);}};
  instance.onerror=event=>{hint.textContent=event.error==='not-allowed'?'麦克风权限不可用。手机请使用 HTTPS 或通过输入法语音输入。':'语音识别暂不可用，请重试或使用文字输入。';};

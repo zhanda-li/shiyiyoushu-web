@@ -39,19 +39,65 @@ export async function recognizeBitmap(bitmap){
  return [...top.values()].sort((a,b)=>b.score-a.score).slice(0,5).map(x=>({archive:x.archive,image:x.image,score:x.score}));
 }
 function loadImage(src){
- return new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=reject;im.src=src;});
+ return new Promise((resolve,reject)=>{
+  const im=new Image();
+  const timer=setTimeout(()=>fail(),18000);
+  function fail(){clearTimeout(timer);reject(Error('浏览器没能读取照片。若是 HEIC 或实况照片，可直接选这张照片的截图或 JPG。'))}
+  im.onload=()=>{clearTimeout(timer);if(!im.naturalWidth||!im.naturalHeight)return fail();resolve(im)};
+  im.onerror=fail;im.src=src;
+ });
 }
-export async function runRecognition(ctx,file,sample){
- if(!file&&!sample)return;
- ctx.visionState={loading:true,results:[],image:sample||URL.createObjectURL(file)};
- ctx.refresh();
+const onlinePage=location.protocol==='https:'||location.protocol==='http:';
+async function preparePhoto(file,sample){
+ let url=sample||(URL.createObjectURL&&URL.createObjectURL(file));
+ let source;
  try{
-   if(file&&file.size>20*1024*1024)throw Error('图片请小于 20 MB');
-   if(getModelInfo().external.cloud?.configured){await runCloudVision(ctx,'food');const found=ctx.visionState.cloudResult?.retrieval?.results?.find(x=>x.archive&&archives.some(a=>a.id===x.archive));ctx.visionState.recognizedArchive=found?.archive||null;}
-   if(!ctx.visionState.cloudResult){const bitmap=file?await createImageBitmap(file):await loadImage(sample);ctx.visionState.results=await recognizeBitmap(bitmap);bitmap.close?.();}
-   ctx.visionState.loading=false;ctx.eventLog?.('feature_click',{feature:'assistant',target:'visual_analysis',success:true});
- }catch(e){ctx.visionState.loading=false;ctx.visionState.error=e.message||'识别失败';}
- ctx.refresh();
+  if(file&&file.size>32*1024*1024)throw Error('照片超过 32 MB，请选择较小的图片或截图。');
+  if(file&&!file.size)throw Error('未能读取原图，请先将照片存到手机相册。');
+  try{source=await loadImage(url)}
+  catch(e){
+   if(!file||typeof createImageBitmap!=='function')throw e;
+   try{source=await createImageBitmap(file,{imageOrientation:'from-image'})}catch{throw e}
+  }
+  const w=source.naturalWidth||source.width,h=source.naturalHeight||source.height;
+  const canvas=document.createElement('canvas'),scale=Math.min(1,1600/Math.max(w,h));
+  canvas.width=Math.max(1,Math.round(w*scale));canvas.height=Math.max(1,Math.round(h*scale));
+  const g=canvas.getContext('2d');if(!g)throw Error('手机可用内存不足，请关闭其他网页后再试。');
+  g.fillStyle='#fff';g.fillRect(0,0,canvas.width,canvas.height);g.drawImage(source,0,0,canvas.width,canvas.height);
+  const small=canvas.toDataURL('image/jpeg',.88);canvas.width=canvas.height=1;
+  if(!small.startsWith('data:image/jpeg;base64,'))throw Error('照片解码失败，请重选照片或截图。');
+  return small;
+ }finally{source?.close?.();if(file&&url)URL.revokeObjectURL(url);}
+}
+function showPhotoStatus(state){
+ if(location.hash.split('?')[0]!=='#/recognize')return;
+ const result=document.querySelector('.vision-layout>section');
+ if(result&&innerWidth<=800)result.scrollIntoView({block:'start',behavior:'auto'});
+}
+export async function runRecognition(ctx,file,sample,localOnly=false,prompt=null){
+ if(!file&&!sample)return;
+ const state=ctx.visionState={loading:true,results:[],image:'',prompt};
+ ctx.refresh();showPhotoStatus(state);
+ try{
+   state.image=await preparePhoto(file,sample);
+   if(state!==ctx.visionState)return;
+   if(onlinePage&&!localOnly){
+    await runCloudVision(ctx,'food');
+    if(state!==ctx.visionState)return;
+    const found=state.cloudResult?.retrieval?.results?.find(x=>x.archive&&archives.some(a=>a.id===x.archive));
+    state.recognizedArchive=found?.archive||null;
+    if(!state.cloudResult)throw Error(state.cloudError||'分析未完成，可重试当前照片。');
+   }else{
+    const bitmap=await loadImage(state.image);state.results=await recognizeBitmap(bitmap);
+   }
+   ctx.eventLog?.('feature_click',{feature:'assistant',target:'visual_analysis',success:true});
+ }catch(e){
+   state.error=e.message||'没有读到照片，请重新选择图片。';
+   ctx.eventLog?.('feature_click',{feature:'assistant',target:'visual_analysis',success:false});
+ }finally{
+  state.loading=false;
+  if(ctx.visionState===state){ctx.refresh();showPhotoStatus(state);}
+ }
 }
 export function visionJourneyPanel(ctx){
  const j=ctx.state.visionJourney,a=j&&archives.find(a=>a.id===j.archive);
@@ -60,7 +106,7 @@ export function visionJourneyPanel(ctx){
 }
 export function recognizePage(ctx){
  const v=ctx.visionState||{};
- return `<main class="inner-page">${intro('小食匠 / VISUAL RECOGNITION','看图识食艺','上传真实美食照片，小食匠会分析实际可见的食物、食材与制作状态，检索相关技艺知识。')}<section class="wrap vision-layout"><div class="vision-upload"><h2>上传美食照片</h2><form id="vision-form"><label class="x-field"><span>选择图片</span><input name="photo" id="vision-photo" type="file" accept="image/*" required></label><button class="button primary" type="submit"${v.loading?' disabled':''}>开始图像识别 ${arrow}</button></form><p class="caption">根据画面辨认可能的菜品与食材。可确认的档案可以继续研习。</p><div class="vision-samples"><button class="button secondary" data-vision-sample="./media/mapo-pexels.jpg">试识别麻婆豆腐</button><button class="button secondary" data-vision-sample="./media/roujiamo.jpg">试识别肉夹馍</button><button class="button secondary" data-vision-sample="./media/luosifen.jpg">试识别螺蛳粉</button></div>${v.image?`<img class="vision-preview" src="${esc(v.image)}" alt="待识别美食照片">`:''}</div><section><h2>识别结果与文化知识</h2>${v.loading?'<div class="commerce-note">正在分析照片中的实际食物与食材…</div>':v.error?`<div class="commerce-note">${esc(v.error)}，请重试。</div>`:v.results?.length?`<div class="vision-results">${v.results.map((r,i)=>{const a=archives.find(a=>a.id===r.archive);if(!a)return '';return `<article class="vision-result">${ctx.photo(a.image,'vision-result-photo')}<div><span class="metadata">${i===0?'最相近的候选':'候选菜品'} · ${a.region} · ${a.cuisine}</span><h3>${a.short}</h3><p>${a.description}</p><div class="path-chips"><span>图像相似度 ${Math.round(Math.max(0,r.score)*100)}%</span><span>${esc((a.ingredients||[]).slice(0,3).join('、'))}</span></div><div class="world-actions"><button class="button primary" data-vision-confirm="${a.id}">确认并让小食匠讲解</button><button class="button secondary" data-vision-journey="${a.id}">生成完整文化研习方案</button><a class="button secondary" href="${href('workshop',a.id)}">进入工坊</a><a class="line-link" href="${href('graph','',{dish:a.id})}">知识关系 ${arrow}</a></div></div></article>`;}).join('')}</div>${getModelInfo().external.cloud?.configured?`<div class="cloud-visual-actions"><button class="button primary" id="cloud-food-analyze" ${v.cloudLoading?'disabled':''}>${v.cloudLoading?'正在进行云端视觉理解…':'云端深度识别'}</button><small>将当前照片与候选技艺发送至已配置的模型。</small></div>`:''}${cloudResult(v)}`:v.cloudResult?`${cloudResult(v)}${v.recognizedArchive?`<div class="world-actions"><a class="button secondary" href="${href('detail',v.recognizedArchive)}">查看技艺档案</a><a class="button primary" href="${href('workshop',v.recognizedArchive)}">进入数字工坊</a><button class="button secondary" data-vision-journey="${v.recognizedArchive}">生成文化研习方案</button></div>`:''}`:empty('等待识别照片','上传真实图片，或者选择档案示例进行识别。')}</section></section>${ctx.state.visionJourney?`<div class="wrap">${visionJourneyPanel(ctx)}</div>`:''}</main>`;
+ return `<main class="inner-page">${intro('小食匠 / VISUAL RECOGNITION','看图识食艺','上传真实美食照片，小食匠会分析实际可见的食物、食材与制作状态，检索相关技艺知识。')}<section class="wrap vision-layout"><div class="vision-upload"><h2>上传美食照片</h2><form id="vision-form"><label class="x-field"><span>选择照片后自动分析</span><input name="photo" id="vision-photo" type="file" accept="image/*" required></label><button class="button primary" type="button" id="photo-choose" ${v.loading?'disabled':''}>${v.loading?'照片分析中…':v.image?'重新选图分析':'选择照片并分析'} ${arrow}</button></form><p class="caption">根据画面辨认可能的菜品与食材。可确认的档案可以继续研习。</p><div class="vision-samples"><button class="button secondary" data-vision-sample="./media/mapo-pexels.jpg">试识别麻婆豆腐</button><button class="button secondary" data-vision-sample="./media/roujiamo.jpg">试识别肉夹馍</button><button class="button secondary" data-vision-sample="./media/luosifen.jpg">试识别螺蛳粉</button></div>${v.image?`<img class="vision-preview" src="${esc(v.image)}" alt="待识别美食照片">`:''}</div><section><h2>识别结果与文化知识</h2>${v.loading?'<div class="commerce-note" id="image-progress" role="status">正在读取照片…</div>':v.error?`<div class="commerce-note">${esc(v.error)}</div>${v.image?'<button type="button" id="photo-retry" class="button primary">重试这张照片</button> <button type="button" class="button secondary" id="photo-local">本机相似菜品比对</button>':''}<div hidden></div>`:v.results?.length?`<div class="vision-results">${v.results.map((r,i)=>{const a=archives.find(a=>a.id===r.archive);if(!a)return '';return `<article class="vision-result">${ctx.photo(a.image,'vision-result-photo')}<div><span class="metadata">${i===0?'最相近的候选':'候选菜品'} · ${a.region} · ${a.cuisine}</span><h3>${a.short}</h3><p>${a.description}</p><div class="path-chips"><span>图像相似度 ${Math.round(Math.max(0,r.score)*100)}%</span><span>${esc((a.ingredients||[]).slice(0,3).join('、'))}</span></div><div class="world-actions"><button class="button primary" data-vision-confirm="${a.id}">确认并让小食匠讲解</button><button class="button secondary" data-vision-journey="${a.id}">生成完整文化研习方案</button><a class="button secondary" href="${href('workshop',a.id)}">进入工坊</a><a class="line-link" href="${href('graph','',{dish:a.id})}">知识关系 ${arrow}</a></div></div></article>`;}).join('')}</div>${onlinePage?`<div class="cloud-visual-actions"><button class="button primary" id="cloud-food-analyze" ${v.cloudLoading?'disabled':''}>${v.cloudLoading?'正在进行云端视觉理解…':'云端深度识别'}</button><small>将当前照片与候选技艺发送至已配置的模型。</small></div>`:''}${cloudResult(v)}`:v.cloudResult?`${cloudResult(v)}${v.recognizedArchive?`<div class="world-actions"><a class="button secondary" href="${href('detail',v.recognizedArchive)}">查看技艺档案</a><a class="button primary" href="${href('workshop',v.recognizedArchive)}">进入数字工坊</a><button class="button secondary" data-vision-journey="${v.recognizedArchive}">生成文化研习方案</button></div>`:''}`:empty('等待识别照片','上传真实图片，或者选择档案示例进行识别。')}</section></section>${ctx.state.visionJourney?`<div class="wrap">${visionJourneyPanel(ctx)}</div>`:''}</main>`;
 }
 async function poseModel(){
  if(!poseSession){const {FilesetResolver,PoseLandmarker}=await import(new URL('./vendor/mediapipe/vision_bundle.js',document.baseURI).href);
@@ -90,10 +136,11 @@ function armSample(points,w,h,index){
  if(Math.min(leftAngle,rightAngle)<12)return null;
  return {index,left,right,shoulder,leftAngle,rightAngle};
 }
-export async function runMotion(ctx,file,archive,sample){
+export async function runMotion(ctx,file,archive,sample,prompt=null){
  if(!file&&!sample)return;
  if(ctx.motionState?.loading||ctx.motionState?.cloudLoading)return;
- const url=sample||URL.createObjectURL(file);ctx.motionState={loading:true,url,archive,progress:0};ctx.refresh();
+ if(ctx.motionState?.userFile&&ctx.motionState.url)URL.revokeObjectURL(ctx.motionState.url);
+ const url=sample||URL.createObjectURL(file);ctx.motionState={loading:true,url,archive,progress:0,userFile:!!file,prompt};ctx.refresh();
  if(getModelInfo().external.cloud?.video){
   try{const bytes=file||await fetch(sample).then(r=>{if(!r.ok)throw Error('示例影像未加载');return r.blob();});if(bytes.size>25*1024*1024)throw Error('云端支持25MB以内、30秒以内的练习视频，请裁剪后重试。');
    const question='请根据真实视频识别食物、观察实际关键动作和动作顺序，结合姿态统计给出研习建议。';
@@ -155,17 +202,29 @@ export function motionPage(ctx){const s=ctx.motionState||{},r=s.report,a=archive
 function cloudResult(state){
  if(state.cloudError)return `<div class="commerce-note">${esc(state.cloudError)}</div>`;
  const d=state.cloudResult;if(!d)return '';
- return `<section class="cloud-visual-result"><div class="eyebrow"><i></i> 云端多模态 · 结合中餐知识库</div><h3>智能研习建议</h3><p>${esc(d.answer)}</p><div class="world-actions">${(d.retrieval?.results||[]).slice(0,3).map(r=>`<a class="button secondary" href="${esc(r.url)}">${esc(r.title)} →</a>`).join('')}</div></section>`;
+ return `<section class="cloud-visual-result"><div class="eyebrow"><i></i> 云端多模态 · 结合中餐知识库</div><h3>智能研习建议</h3><p>${esc(d.answer)}</p><div class="world-actions"><button type="button" class="plain-link" id="visual-speak">▶ 朗读</button><button type="button" class="plain-link" id="voice-stop">停止语音</button>${(d.retrieval?.results||[]).slice(0,3).map(r=>`<a class="button secondary" href="${esc(r.url)}">${esc(r.title)} →</a>`).join('')}</div></section>`;
 }
-function jpeg(image,w,h,label){const c=document.createElement('canvas'),scale=Math.min(1,640/Math.max(w,h));c.width=Math.max(1,Math.round(w*scale));c.height=Math.max(1,Math.round(h*scale));c.getContext('2d').drawImage(image,0,0,c.width,c.height);return {mime:'image/jpeg',data:c.toDataURL('image/jpeg',.72).split(',')[1],label};}
+function jpeg(image,w,h,label){const c=document.createElement('canvas'),scale=Math.min(1,(label.includes('视频')?640:1600)/Math.max(w,h));c.width=Math.max(1,Math.round(w*scale));c.height=Math.max(1,Math.round(h*scale));c.getContext('2d').drawImage(image,0,0,c.width,c.height);let data,limit=label.includes('视频')?175000:1350000;
+ for(const quality of [.81,.72,.6,.5,.38,.25]){data=c.toDataURL('image/jpeg',quality).split(',')[1];if(data&&data.length<=limit)break;}
+ c.width=c.height=1;if(!data||data.length>limit)throw Error('画面转码失败，请尝试截图或较短的视频。');
+ return {mime:'image/jpeg',data,label};}
 export async function runCloudVision(ctx,kind){
  const state=kind==='motion'?ctx.motionState:ctx.visionState;if(!state||state.cloudLoading)return;
  state.cloudLoading=true;state.cloudError=null;ctx.refresh();
  try{let images=[],archive,question;
-  if(kind==='motion'){const a=archives.find(x=>x.id===state.archive);archive=a?.id;const video=document.createElement('video');video.muted=true;video.preload='auto';video.src=state.url;await metadata(video);
+  if(kind==='motion'){const a=archives.find(x=>x.id===state.archive);archive=a?.id;const video=document.createElement('video');video.muted=true;video.preload='auto';video.playsInline=true;video.src=state.url;await metadata(video);
    for(let i=0;i<6;i++){const at=Math.max(.04,Math.min(video.duration-.05,(i+.5)*video.duration/6));await seek(video,at);images.push(jpeg(video,video.videoWidth,video.videoHeight,'用户练习视频 '+at.toFixed(1)+' 秒的关键画面'));}
    video.removeAttribute('src');video.load();question='请复盘这六张按时间抽取的烹饪画面。先说看到了什么食材，再选两三个变化最明显的时间点，分别写出秒数、可见动作和判断依据。对照'+(a?.short||'所选技艺')+'的工序（'+(a?.steps?.map(x=>x.name).join('、')||'以画面为准')+'），最后给一条下次练习能检查的具体建议。看不清就说明，不要猜测帧间动作、温度、熟度或打分。用自然中文分行回答，全文控制在220字以内。';
-  }else{const image=await loadImage(state.image);images=[jpeg(image,image.naturalWidth,image.naturalHeight,'用户选中的真实美食照片')];archive=state.results?.[0]?.archive;const candidates=(state.results||[]).map(r=>archives.find(a=>a.id===r.archive)?.short).filter(Boolean);question='请识别实际照片上的食物，可以识别平台档案以外的菜品，先给最可能的名称，结合画面中的颜色和形态说明食材、制作状态与判断依据，补充一句相关文化知识。不能确认的部分保留候选。用自然中文回答，全文控制在220字以内。';}
-  const r=await apiFetch('/api/assistant-visual',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify({question,archive,images}),signal:AbortSignal.timeout(100000)});const result=await r.json();if(!r.ok||!result.answer?.trim())throw Error(result.error||'云端分析未返回解说，请重试。');state.cloudResult=result;ctx.eventLog?.('cloud_visual',{kind,archive});
- }catch(e){state.cloudError=kind==='motion'&&e.message==='云服务暂时不可用'?'本次关键画面解说未能返回。可点「云端动作理解」再次分析，无需重新选择视频。':e.message||'云端分析暂时不可用';}finally{state.cloudLoading=false;ctx.refresh();}
+  }else{const image=await loadImage(state.image);images=[jpeg(image,image.naturalWidth,image.naturalHeight,'用户选中的真实美食照片')];archive=state.results?.[0]?.archive;const candidates=(state.results||[]).map(r=>archives.find(a=>a.id===r.archive)?.short).filter(Boolean);question='请只依据这张实拍照片识别食物，可包含档案外的菜品。先给出能确认的名称，结合颜色、形状与配料描述观察依据。有多种可能时说明差别，不要把看不清的配料说成确定事实。不要仅凭静态图推断出锅时间、具体火候或熟度。补充一条实用的制作建议。自然中文，180字内。';}
+  if(kind==='food'){
+   if(ctx.visionState!==state)return;
+   const label=document.querySelector('#image-progress');if(label)label.textContent='正在上传并分析照片中的食物与食材…';
+  }
+  if(state.prompt?.question)question='用户针对这份附件的问题是「'+state.prompt.question+'」。请优先回答用户的具体问题。'+question;
+  const r=await apiFetch('/api/assistant-visual',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify({question,archive,images}),onProgress:(i,n)=>{
+   if((kind==='motion'?ctx.motionState:ctx.visionState)!==state)return;
+   const box=document.querySelector(kind==='motion'?'#cloud-motion-analyze':'#image-progress');
+   if(box)box.textContent=i<n?'分批上传 '+i+' / '+n+' · '+Math.round(i/n*100)+'%':'上传完成，正在分析…';
+  },signal:typeof AbortSignal!=='undefined'&&AbortSignal.timeout?AbortSignal.timeout(100000):undefined});const result=await r.json();if(!r.ok||!result.answer?.trim())throw Error(result.error||'云端分析未返回解说，请重试。');if(state!==(kind==='motion'?ctx.motionState:ctx.visionState))return;state.cloudResult=result;ctx.visualReply?.(kind,state);ctx.eventLog?.('cloud_visual',{kind,archive});
+ }catch(e){state.cloudError=kind==='food'&&/fetch|network|abort|timeout|load failed/i.test(e.message||'')?'照片已读取，网络传输未完成。请重试这张照片。':kind==='motion'&&e.message==='云服务暂时不可用'?'本次关键画面解说未能返回。可点「云端动作理解」再次分析，无需重新选择视频。':e.message||'云端分析暂时不可用';}finally{state.cloudLoading=false;ctx.refresh();}
 }

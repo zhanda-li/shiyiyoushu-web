@@ -24,9 +24,16 @@ const pages=new Set(['culture','stories','story','learning','compare','market','
 const labels={culture:'文化探索',stories:'食艺故事',story:'食艺故事',learning:'数字工坊',compare:'技法对照台',market:'体验预约',experience:'体验详情',cart:'体验清单',bookings:'我的预约',industry:'产业赋能', 'merchant-archive':'共创档案',ecosystem:'生态拓展',assistant:'小食匠智能体',brand:'品牌联名',world:'国际文化传播',mascot:'角色设计',tour:'个性化文旅', 'co-create':'用户共创',passport:'研习护照',community:'食艺社区',admin:'运营工作台',recognize:'美食图像识别',motion:'动作辅助分析',graph:'文化知识图谱',cuisines:'八大菜系',venues:'文化场所',creative:'数字文创',exhibition:'数字展厅',simulator:'交互工坊','learning-plan':'研习计划',me:'我的食艺',feedback:'体验反馈',account:'我的账号'};
 export function createPlatform(base){
  const defaults={cart:[],bookings:[],merchant:null,workDraft:null,workorders:[],campaigns:[],promotionDraft:null,collabs:[],chat:[],voiceAuto:true,voiceStyle:99,voiceSpeed:1.05,voiceRevision:0,assistantMode:'retrieval',assistantModeChosen:false,pathArchive:'xiaolong',contributions:[],tourDraft:null,tours:[],quizRecords:{},agent3d:false,communityLocal:[],motionAnalyses:[],lastRecognized:null,visionJourney:null,feedbackPending:[]};
- const state={...defaults,...base.read('platform-v3',{})};if(state.voiceRevision!==2){state.voiceRevision=2;state.voiceStyle=99;state.voiceSpeed=1.05;}let asking=false,panelOpen=false,pendingAction=null;
+ const state={...defaults,...base.read('platform-v3',{})};if(state.voiceRevision!==3){state.voiceRevision=3;state.voiceStyle=99;state.voiceSpeed=1.05;}let asking=false,panelOpen=false,pendingAction=null;
  const ctx={...base,state,admin:{},communityPosts:null};const persist=()=>base.write('platform-v3',state);const nav=(page,id='',params={})=>{location.hash=href(page,id,params);};
  const refresh=()=>base.render(false);ctx.refresh=refresh;ctx.persist=persist;
+ ctx.visualReply=(kind,item)=>{
+   if(!item.prompt?.chat||!item.cloudResult?.answer)return;
+   const motion=kind==='motion',answer=item.cloudResult.answer;
+   const entry={question:item.prompt.question||(motion?'分析这段练习视频':'这张照片里是什么食物？'),category:motion?'视频分析':'美食识别',archive:item.archive||null,body:answer,model:item.cloudResult.model||'',mode:'小食匠 · 画面分析',links:[],sources:[],trace:[],success:true,createdAt:new Date().toISOString()};
+   state.chat=[...state.chat,entry].slice(-60);persist();
+   if(state.voiceAuto&&['recognize','motion','assistant'].includes(current().page))voiceSpeak(answer,base.notify,99,state.voiceSpeed);
+ };
  const current=()=>base.getRoute();
  if(backendReady&&state.feedbackPending?.length){Promise.allSettled(state.feedbackPending.map(sendFeedback)).then(results=>{state.feedbackPending=state.feedbackPending.filter((_,i)=>results[i].status!=='fulfilled');persist();});}
 
@@ -73,6 +80,14 @@ export function createPlatform(base){
   if(id==='creative-save'&&ctx.creativeConfig){state.creativeWorks??=[];state.creativeWorks.unshift({...ctx.creativeConfig,createdAt:new Date().toISOString()});persist();base.notify('作品已加入个人记录');return true;}
   if(id==='exhibition-export'){download('食艺有数-数字展厅.json',state.exhibitionDraft||{});return true;}
   if(id==='learning-plan-export'&&state.learningPlan){download('食艺有数-研习计划.json',state.learningPlan);return true;}
+  if(id==='visual-speak'){
+   const item=current().page==='motion'?ctx.motionState:ctx.visionState;
+   if(item?.cloudResult?.answer)voiceSpeak(item.cloudResult.answer,base.notify,99,state.voiceSpeed);
+   return true;
+  }
+  if(id==='photo-choose'){document.getElementById('vision-photo')?.click();return true;}
+  if(id==='photo-retry'&&ctx.visionState?.image){void runRecognition(ctx,null,ctx.visionState.image,false,ctx.visionState.prompt);return true;}
+  if(id==='photo-local'&&ctx.visionState?.image){void runRecognition(ctx,null,ctx.visionState.image,true);return true;}
   if(id==='cloud-food-analyze'||id==='cloud-motion-analyze'){runCloudVision(ctx,id==='cloud-motion-analyze'?'motion':'food');return true;}
   if(t.dataset.visionSample){runRecognition(ctx,null,t.dataset.visionSample);return true;}
   if(t.dataset.visionJourney){
@@ -166,10 +181,13 @@ export function createPlatform(base){
  function handleChange(event){const {id,value,checked}=event.target;if(event.target.dataset.orderStatus){api('/api/admin/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:event.target.dataset.orderStatus,status:value})}).then(()=>base.notify('订单状态已保存')).catch(e=>base.notify(e.message));return true;}
   if(id==='admin-clip-archive'){ctx.admin.clipArchive=value;refresh();return true;}
   if(id==='admin-clip-file'){const file=event.target.files?.[0],preview=document.querySelector('#admin-clip-preview');if(file&&preview){if(preview.src.startsWith('blob:'))URL.revokeObjectURL(preview.src);preview.src=URL.createObjectURL(file);preview.hidden=false;}return true;}
+  if(id==='vision-photo'&&event.target.files?.[0]){void runRecognition(ctx,event.target.files[0]);return true;}
   if(id==='agent-photo'||id==='agent-video'){
     const file=event.target.files?.[0];if(!file)return true;
-    if(id==='agent-photo'){nav('recognize');void runRecognition(ctx,file);}
-    else{const archive=state.lastRecognized||state.chat.slice().reverse().find(c=>c.archive)?.archive||'wok';nav('motion');void runMotion(ctx,file,byId(archive)?.id||'wok');}
+    const prompt={question:document.querySelector('#assistant-question')?.value?.trim().slice(0,300)||'',chat:true};
+    voiceStop();
+    if(id==='agent-photo'){nav('recognize');void runRecognition(ctx,file,null,false,prompt);}
+    else{const archive=state.lastRecognized||state.chat.slice().reverse().find(c=>c.archive)?.archive||'wok';nav('motion');void runMotion(ctx,file,byId(archive)?.id||'wok',null,prompt);}
     return true;
   }
   if(id==='graph-dish'){nav('graph','',{dish:value});return true;}
