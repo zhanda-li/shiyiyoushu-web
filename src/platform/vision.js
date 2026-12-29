@@ -72,7 +72,24 @@ function metadata(video){return new Promise((resolve,reject)=>{if(video.readySta
 function seek(video,time){return new Promise((resolve,reject)=>{video.onseeked=resolve;video.onerror=reject;video.currentTime=time;if(Math.abs(video.currentTime-time)<.01&&time===0&&video.readyState>=2)resolve();});}
 const length=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
 function elbowAngle(a,b,c){const ux=a.x-b.x,uy=a.y-b.y,vx=c.x-b.x,vy=c.y-b.y;return Math.acos(Math.min(1,Math.max(-1,(ux*vx+uy*vy)/(Math.hypot(ux,uy)*Math.hypot(vx,vy)||1))))*180/Math.PI;}
-const edges=[[11,12],[11,13],[13,15],[12,14],[14,16],[11,23],[12,24],[23,24],[23,25],[25,27],[24,26],[26,28]];
+const edges=[[11,12],[11,13],[13,15],[12,14],[14,16]];
+const armJoints=[11,12,13,14,15,16];
+// Visibility is checked before any measurements. Use pixel coordinates so
+// rectangular video frames do not skew projected angles or wrist travel.
+function armSample(points,w,h,index){
+ if(!w||!h||!armJoints.every(i=>{
+  const p=points?.[i];
+  return p&&p.visibility>=.75&&p.x>=0&&p.x<=1&&p.y>=0&&p.y<=1;
+ }))return null;
+ const [l,r,le,re,left,right]=armJoints.map(i=>({x:points[i].x*w,y:points[i].y*h}));
+ const shoulder=length(l,r);
+ if(shoulder<.06*Math.min(w,h)||Math.abs(l.y-r.y)>.8*shoulder)return null;
+ const bones=[length(l,le),length(le,left),length(r,re),length(re,right)];
+ if(bones.some(n=>n<.1*shoulder||n>2.5*shoulder))return null;
+ const leftAngle=elbowAngle(l,le,left),rightAngle=elbowAngle(r,re,right);
+ if(Math.min(leftAngle,rightAngle)<12)return null;
+ return {index,left,right,shoulder,leftAngle,rightAngle};
+}
 export async function runMotion(ctx,file,archive,sample){
  if(!file&&!sample)return;
  if(ctx.motionState?.loading||ctx.motionState?.cloudLoading)return;
@@ -103,25 +120,37 @@ export async function runMotion(ctx,file,archive,sample){
    await seek(video,Math.max(.04,Math.min(video.duration-.05,(i+.5)*video.duration/max)));
    lastPoseTime=start+i*1000;
    const result=model.detectForVideo(video,lastPoseTime),points=result.landmarks?.[0];
-   if(points&&points[11]&&points[12]&&points[15]&&points[16]){
-    const width=length(points[11],points[12]);if(width>.02&&(points[15].visibility||0)>.2&&(points[16].visibility||0)>.2){
-     frames.push({left:points[15],right:points[16],shoulder:width,leftAngle:elbowAngle(points[11],points[13],points[15]),rightAngle:elbowAngle(points[12],points[14],points[16])});
+   const sample=armSample(points,video.videoWidth,video.videoHeight,i);
+   if(sample){
+     frames.push(sample);
      if(!screenshot){const c=document.createElement('canvas');c.width=640;c.height=Math.round(640*video.videoHeight/video.videoWidth);const p=c.getContext('2d');p.drawImage(video,0,0,c.width,c.height);p.strokeStyle='#ffd16c';p.fillStyle='#a43a2f';p.lineWidth=3;
-      for(const [a,b] of edges){if((points[a].visibility||0)<.25||(points[b].visibility||0)<.25)continue;p.beginPath();p.moveTo(points[a].x*c.width,points[a].y*c.height);p.lineTo(points[b].x*c.width,points[b].y*c.height);p.stroke();}
-      for(const i of [11,12,13,14,15,16,23,24]){p.beginPath();p.arc(points[i].x*c.width,points[i].y*c.height,4,0,Math.PI*2);p.fill();}
+      for(const [a,b] of edges){p.beginPath();p.moveTo(points[a].x*c.width,points[a].y*c.height);p.lineTo(points[b].x*c.width,points[b].y*c.height);p.stroke();}
+      for(const i of armJoints){p.beginPath();p.arc(points[i].x*c.width,points[i].y*c.height,4,0,Math.PI*2);p.fill();}
       screenshot=c.toDataURL('image/jpeg',.85);}
-    }
    }
    ctx.motionState.progress=Math.round((i+1)*100/max);const status=document.querySelector('#motion-progress');if(status)status.textContent=ctx.motionState.progress+'%';
   }
-  let left=0,right=0;for(let i=1;i<frames.length;i++){left+=length(frames[i-1].left,frames[i].left)/frames[i].shoulder;right+=length(frames[i-1].right,frames[i].right)/frames[i].shoulder;}
-  const angles=frames.flatMap(x=>[x.leftAngle,x.rightAngle]);const report={archive,duration:Math.round(video.duration*10)/10,sampled:max,detected:frames.length,left:Math.round(left*100)/100,right:Math.round(right*100)/100,angleRange:angles.length?[Math.round(Math.min(...angles)),Math.round(Math.max(...angles))]:null,screenshot,createdAt:new Date().toISOString()};
+  let left=0,right=0,intervals=0;
+  for(let i=1;i<frames.length;i++){
+   const prev=frames[i-1],next=frames[i];
+   if(next.index!==prev.index+1)continue;
+   const width=(prev.shoulder+next.shoulder)/2;
+   left+=length(prev.left,next.left)/width;
+   right+=length(prev.right,next.right)/width;
+   intervals++;
+  }
+  const report={archive,duration:Math.round(video.duration*10)/10,sampled:max,detected:frames.length,createdAt:new Date().toISOString()};
+  if(intervals>=2){
+   const angles=frames.flatMap(x=>[x.leftAngle,x.rightAngle]);
+   Object.assign(report,{left:Math.round(left*100)/100,right:Math.round(right*100)/100,angleRange:[Math.round(Math.min(...angles)),Math.round(Math.max(...angles))],screenshot});
+  }
   ctx.motionState={...ctx.motionState,loading:false,report};ctx.eventLog?.('motion_analysis',{archive,detected:frames.length,sampled:max});
  }catch(e){ctx.motionState={...ctx.motionState,loading:false,error:e.message||'无法分析视频'};}
+ finally{poseSession?.close();poseSession=null;}
  video.removeAttribute('src');video.load();ctx.refresh();
  if(ctx.motionState.report&&getModelInfo().external.cloud?.configured)await runCloudVision(ctx,'motion');
 }
-export function motionPage(ctx){const s=ctx.motionState||{},r=s.report,a=archives.find(x=>x.id===r?.archive);return `<main class="inner-page">${intro('数字传承 / MOTION ANALYSIS','练习视频动作辅助分析','上传练习视频，使用实际 MediaPipe 姿态关键点模型观察双臂活动幅度和关节角度，关联中餐技艺关键步骤进行辅助复盘。')}<section class="wrap vision-layout"><div class="vision-upload"><h2>上传练习或观察视频</h2><form id="motion-form"><label class="x-field"><span>练习技艺</span><select name="archive">${archives.map(a=>`<option value="${a.id}"${s.archive===a.id?' selected':''}>${a.short}</option>`).join('')}</select></label><label class="x-field"><span>选择视频</span><input name="video" type="file" accept="video/*" required></label><button class="button primary" type="submit"${s.loading?' disabled':''}>开始动作分析 ${arrow}</button></form><button class="button secondary" data-motion-sample="./media/wok-commons.mp4">分析一段炒锅示例</button><p class="caption">建议上传肩部、双臂清晰可见的短视频。云端支持 25 MB、30 秒以内的练习录像。</p>${s.url?`<video class="native-player" controls playsinline preload="metadata" src="${esc(s.url)}"></video>`:''}</div><section><h2>动作分析报告</h2>${s.loading?`<div class="commerce-note">正在读取真实视频并检测姿态关键点… <b id="motion-progress">${s.progress?s.progress+'%':''}</b></div>`:s.error?`<div class="commerce-note">${esc(s.error)}</div>`:r?`<div class="motion-report"><div class="passport-stats"><span><b>${r.sampled}</b>抽样帧</span><span><b>${r.detected}</b>定位成功</span><span><b>${r.duration}s</b>视频时长</span></div>${r.detected?`${r.screenshot?`<img class="motion-skeleton" src="${esc(r.screenshot)}" alt="实测人体关键点覆盖图">`:``}<div class="motion-metrics"><article>左腕累计移动（肩宽倍数）<b>${r.left}</b></article><article>右腕累计移动（肩宽倍数）<b>${r.right}</b></article><article>检测肘关节角度范围<b>${r.angleRange.join('° – ')}°</b></article></div><p>通过实际可见关键点观察动作范围，可与技艺档案的工具姿态和关键操作一同复习。</p>`:r.poseUnavailable?'<div class="commerce-note">本次未能加载姿态模型，无法计算关节角度。下方可单独分析视频关键画面。</div>':'<div class="commerce-note">没有检测到足够可见的上半身关键点。请使用能够看到肩部、手臂与手腕的练习视频。</div>'}<h3>${a?.short||'技艺复习'}</h3><div class="path-chips">${a?.steps.map(s=>`<span>${esc(s.name)} · ${esc(s.key)}</span>`).join('')||''}</div><div class="world-actions"><button class="button primary" id="motion-save">保存分析记录</button>${getModelInfo().external.cloud?.configured&&!s.cloudResult?`<button class="button secondary" id="cloud-motion-analyze" ${s.cloudLoading?'disabled':''}>${s.cloudLoading?'正在分析关键画面…':'云端动作理解'}</button>`:''}<a class="button secondary" href="${href('workshop',r.archive)}">返回技艺工坊</a></div>${cloudResult(s)}</div>`:empty('等待练习视频','上传本地视频后开始实际关键点分析。')}</section></section></main>`;}
+export function motionPage(ctx){const s=ctx.motionState||{},r=s.report,a=archives.find(x=>x.id===r?.archive);return `<main class="inner-page">${intro('数字传承 / MOTION ANALYSIS','练习视频动作辅助分析','上传练习视频，使用实际 MediaPipe 姿态关键点模型观察双臂活动幅度和关节角度，关联中餐技艺关键步骤进行辅助复盘。')}<section class="wrap vision-layout"><div class="vision-upload"><h2>上传练习或观察视频</h2><form id="motion-form"><label class="x-field"><span>练习技艺</span><select name="archive">${archives.map(a=>`<option value="${a.id}"${s.archive===a.id?' selected':''}>${a.short}</option>`).join('')}</select></label><label class="x-field"><span>选择视频</span><input name="video" type="file" accept="video/*" required></label><button class="button primary" type="submit"${s.loading?' disabled':''}>开始动作分析 ${arrow}</button></form><button class="button secondary" data-motion-sample="./media/wok-commons.mp4">分析一段炒锅示例</button> <button class="button secondary" data-motion-sample="./media/segment-lanzhou-2-verified.mp4" data-practice-archive="lanzhou">分析拉面师傅的双臂动作</button><p class="caption">建议拍摄时让双肩、肘和手腕同时入镜。炒锅近景适合观察食材变化，拉面示例可观察双臂动作。</p>${s.url?`<video class="native-player" controls playsinline preload="metadata" src="${esc(s.url)}"></video>`:''}</div><section><h2>动作分析报告</h2>${s.loading?`<div class="commerce-note">正在读取真实视频并检测姿态关键点… <b id="motion-progress">${s.progress?s.progress+'%':''}</b></div>`:s.error?`<div class="commerce-note">${esc(s.error)}</div>`:r?`<div class="motion-report"><div class="passport-stats"><span><b>${r.sampled}</b>抽样帧</span><span><b>${r.detected}</b>有效姿态帧</span><span><b>${r.duration}s</b>视频时长</span></div>${r.angleRange?.length===2?`${r.screenshot?`<img class="motion-skeleton" src="${esc(r.screenshot)}" alt="实测人体关键点覆盖图">`:``}<div class="motion-metrics"><article>左腕累计移动（肩宽倍数）<b>${r.left}</b></article><article>右腕累计移动（肩宽倍数）<b>${r.right}</b></article><article>检测肘关节角度范围<b>${r.angleRange.join('° – ')}°</b></article></div><p>仅统计相邻有效画面的腕部移动。角度为画面中的二维估计，受机位影响，供练习复盘参考。</p>`:r.poseUnavailable?'<div class="commerce-note">本次未能加载姿态模型，无法计算关节角度。下方可单独分析视频关键画面。</div>':'<div class="commerce-note">画面中肩、肘和手腕连续可见的时间不足，未计算关节角度和位移。可换用拉面示例观察双臂动作。</div>'}<h3>${a?.short||'技艺复习'}</h3><div class="path-chips">${a?.steps.map(s=>`<span>${esc(s.name)} · ${esc(s.key)}</span>`).join('')||''}</div><div class="world-actions"><button class="button primary" id="motion-save">保存分析记录</button>${getModelInfo().external.cloud?.configured&&!s.cloudResult?`<button class="button secondary" id="cloud-motion-analyze" ${s.cloudLoading?'disabled':''}>${s.cloudLoading?'正在分析关键画面…':'云端动作理解'}</button>`:''}<a class="button secondary" href="${href('workshop',r.archive)}">返回技艺工坊</a></div>${cloudResult(s)}</div>`:empty('等待练习视频','上传本地视频后开始实际关键点分析。')}</section></section></main>`;}
 
 function cloudResult(state){
  if(state.cloudError)return `<div class="commerce-note">${esc(state.cloudError)}</div>`;
@@ -135,8 +164,8 @@ export async function runCloudVision(ctx,kind){
  try{let images=[],archive,question;
   if(kind==='motion'){const a=archives.find(x=>x.id===state.archive);archive=a?.id;const video=document.createElement('video');video.muted=true;video.preload='auto';video.src=state.url;await metadata(video);
    for(let i=0;i<6;i++){const at=Math.max(.04,Math.min(video.duration-.05,(i+.5)*video.duration/6));await seek(video,at);images.push(jpeg(video,video.videoWidth,video.videoHeight,'用户练习视频 '+at.toFixed(1)+' 秒的关键画面'));}
-   video.removeAttribute('src');video.load();question='请根据这些按时间顺序抽样的真实烹饪画面，结合'+(a?.short||'中餐')+'档案，指出可见动作、相应工序、观察依据和适合复习的环节。不要从静态帧推断不可见动作或给虚假的技能分数。';
-  }else{const image=await loadImage(state.image);images=[jpeg(image,image.naturalWidth,image.naturalHeight,'用户选中的真实美食照片')];archive=state.results?.[0]?.archive;const candidates=(state.results||[]).map(r=>archives.find(a=>a.id===r.archive)?.short).filter(Boolean);question='请识别实际照片上的食物，可以识别平台档案以外的菜品，给出最可能名称、可见食材、制作状态与文化知识。不能确认的部分保留候选。';}
-  const r=await apiFetch('/api/assistant-visual',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify({question,archive,images}),signal:AbortSignal.timeout(100000)});const result=await r.json();if(!r.ok)throw Error(result.error||'云端分析失败');state.cloudResult=result;ctx.eventLog?.('cloud_visual',{kind,archive});
- }catch(e){state.cloudError=e.message||'云端分析暂时不可用';}finally{state.cloudLoading=false;ctx.refresh();}
+   video.removeAttribute('src');video.load();question='请复盘这六张按时间抽取的烹饪画面。先说看到了什么食材，再选两三个变化最明显的时间点，分别写出秒数、可见动作和判断依据。对照'+(a?.short||'所选技艺')+'的工序（'+(a?.steps?.map(x=>x.name).join('、')||'以画面为准')+'），最后给一条下次练习能检查的具体建议。看不清就说明，不要猜测帧间动作、温度、熟度或打分。用自然中文分行回答，全文控制在220字以内。';
+  }else{const image=await loadImage(state.image);images=[jpeg(image,image.naturalWidth,image.naturalHeight,'用户选中的真实美食照片')];archive=state.results?.[0]?.archive;const candidates=(state.results||[]).map(r=>archives.find(a=>a.id===r.archive)?.short).filter(Boolean);question='请识别实际照片上的食物，可以识别平台档案以外的菜品，先给最可能的名称，结合画面中的颜色和形态说明食材、制作状态与判断依据，补充一句相关文化知识。不能确认的部分保留候选。用自然中文回答，全文控制在220字以内。';}
+  const r=await apiFetch('/api/assistant-visual',{method:'POST',headers:{'Content-Type':'application/json',...telemetryHeaders()},body:JSON.stringify({question,archive,images}),signal:AbortSignal.timeout(100000)});const result=await r.json();if(!r.ok||!result.answer?.trim())throw Error(result.error||'云端分析未返回解说，请重试。');state.cloudResult=result;ctx.eventLog?.('cloud_visual',{kind,archive});
+ }catch(e){state.cloudError=kind==='motion'&&e.message==='云服务暂时不可用'?'本次关键画面解说未能返回。可点「云端动作理解」再次分析，无需重新选择视频。':e.message||'云端分析暂时不可用';}finally{state.cloudLoading=false;ctx.refresh();}
 }

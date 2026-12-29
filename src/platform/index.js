@@ -87,7 +87,7 @@ export function createPlatform(base){
   if(id==='vision-journey-export'&&state.visionJourney){download('食艺有数-文化研习方案.json',state.visionJourney);return true;}
   if(t.dataset.journeyOpen&&state.visionJourney){event.preventDefault();if(t.dataset.journeyOpen==='plan'){state.learningPlan=state.visionJourney.learningPlan||state.learningPlan;persist();nav('learning-plan','',{dish:state.visionJourney.archive});}else{state.tourDraft=state.visionJourney.tour||state.tourDraft;persist();nav('tour','',{region:byId(state.visionJourney.archive).region});}return true;}
   if(t.dataset.visionConfirm){state.lastRecognized=t.dataset.visionConfirm;persist();nav('assistant');setTimeout(()=>ctx.ask('请介绍'+byId(t.dataset.visionConfirm)?.short+'的文化与制作技艺'),160);return true;}
-  if(t.dataset.motionSample){runMotion(ctx,null,'wok',t.dataset.motionSample);return true;}
+  if(t.dataset.motionSample){runMotion(ctx,null,t.dataset.practiceArchive||'wok',t.dataset.motionSample);return true;}
   if(id==='motion-save'&&ctx.motionState?.report){state.motionAnalyses.unshift(ctx.motionState.report);persist();base.notify('动作分析已加入个人研习记录');return true;}
   if(current().page==='admin'&&(id.startsWith('admin-')||t.dataset.adminEdit||t.dataset.adminArchive||t.dataset.reviewPost)){adminCommand(ctx,t,current().params.get('tab')||'operations').catch(e=>base.notify(e.message));return true;}
   if(id==='community-refresh'){communityLoad(ctx);return true;}
