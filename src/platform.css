@@ -168,3 +168,9 @@ dialog.review-consent{box-sizing:border-box;width:min(440px,92vw);max-height:88d
 .review-actions button:focus-visible{outline:2px solid #153c34;outline-offset:3px}
 .review-actions button:hover{background:#f7e7d8}
 @media(max-width:460px){dialog.review-consent{padding:18px}.review-consent p{font-size:13px}}
+
+.site-footer .footer-bottom{align-items:center;gap:14px;flex-wrap:wrap}
+.site-footer .footer-bottom>span{margin-right:auto}
+.site-footer a.owner-badge{display:inline-flex;gap:6px;align-items:center;border:1px solid #b19a69;background:#353a30;color:#f2ddad;padding:6px 12px;font:500 12px/1.45 sans-serif;border-radius:30px;white-space:nowrap}
+.site-footer a.owner-badge:hover,.site-footer a.owner-badge:focus-visible{background:#f2ddad;color:#242821}
+@media(max-width:620px){.site-footer .footer-bottom>span{width:100%}.site-footer .footer-bottom .owner-badge{margin-left:auto}}

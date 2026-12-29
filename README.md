@@ -6,13 +6,32 @@
 
 **掌中技艺，智享中华**
 
-从一张面皮、一双手开始，跟着厨师看懂中餐里的细微动作。
+中餐技艺数字传承与产业赋能平台
+
+从一张面皮、一双手开始，跟着厨师看懂动作，学会判断食材的状态。
 
 [打开网站](https://shiyiyoushu.top/)　·　[走进数字工坊](https://shiyiyoushu.top/#/workshop)　·　[与小食匠交流](https://shiyiyoushu.top/#/assistant)　·　[本地预览](#本地预览)
 
 </div>
 
 [![食艺有数首页，手工中式面点制作现场](./docs/images/home.png)](https://shiyiyoushu.top/)
+
+「揉到合适」「火候正好」「收口要轻」，菜谱里的几个字，往往是新手最难学会的部分。**食艺有数**把这些经验拆成可以回看的画面、可以听懂的讲解和可以动手验证的练习。学习者能带着自己的照片和练习视频追问，厨师和机构也能把一门手艺整理成可复用的教学档案。
+
+<p align="center">
+  <a href="#项目创新">项目创新</a>　/　<a href="#一笼小笼怎么学">研习示范</a>　/　<a href="#功能地图">功能地图</a>　/　<a href="#如何观察使用效果">运营分析</a>　/　<a href="#网页如何工作">技术架构</a>
+</p>
+
+## 项目创新
+
+| 学习或传承中的难题 | 食艺有数的做法 | 体验入口 |
+| --- | --- | --- |
+| 师傅说的「薄一点」到底有多薄？ | 把操作步骤、手指动作、状态判断和常见失误放在同一段实拍旁。对照边缘是否容易收拢，就有了具体观察目标。 | [工序实拍与讲解](https://shiyiyoushu.top/#/workshop/xiaolong) |
+| 记得动作，却不知道术语，难以检索 | 关键词匹配保留菜名、器具和工序名，语义检索把日常问法与相关资料联系起来。小食匠可以根据问题定位档案、打开工坊或安排研习。 | [问小食匠](https://shiyiyoushu.top/#/assistant) |
+| 练习时看不到自己的动作 | 图片提供菜品与状态线索，练习视频提供手腕轨迹、关节角度和关键画面。将可见的动作与具体工序对照，便于选择下一次练习重点。 | [照片识别](https://shiyiyoushu.top/#/recognize) · [视频复盘](https://shiyiyoushu.top/#/motion) |
+| 看会了，换自己操作就乱了顺序 | 在交互工坊尝试捏褶、抻拉和火候调整。练习页能回看实拍，研习计划会参考已有进度安排任务。 | [动手练习](https://shiyiyoushu.top/#/simulator) · [制定计划](https://shiyiyoushu.top/#/learning-plan) |
+| 认识一道菜，却说不清它与当地生活的关系 | 用同一份技艺档案串起地域、原料、器具、故事与场所。从「南翔小笼」可以继续探索江南面点和当地文化。 | [知识图谱](https://shiyiyoushu.top/#/graph) |
+| 口述经验难以留给下一位学徒 | 商家和传承人可复用已有档案模板，逐步补充手法、判断依据、问题和影像地址，形成可维护的工序资料。 | [技艺数字建档](https://shiyiyoushu.top/#/industry?tab=archive) |
 
 ## 一笼小笼，怎么学？
 
@@ -30,7 +49,7 @@
 
 [![交互式研习操作台，观察小笼面皮和馅料，逐次完成捏褶](./docs/images/simulator.png)](https://shiyiyoushu.top/#/simulator/fold)
 
-### 03　带着问题去问
+### 03　请小食匠一起复盘
 
 <table>
 <tr>
@@ -47,6 +66,35 @@
 </tr>
 </table>
 
+同一个问题可以从三个角度继续追问。先弄清原因，再看示范，最后把练习排进自己的时间表。
+
+> 为什么小笼收口处总是很厚？我该先改擀皮还是捏褶？
+>
+> 帮我打开南翔小笼的制作工坊。
+>
+> 我每天有 20 分钟，帮我安排三天的研习计划。
+
+### 04　看自己的动作，安排下一次练习
+
+<table>
+<tr>
+<td width="50%"><a href="https://shiyiyoushu.top/#/motion"><img src="./docs/images/motion.png" alt="视频分析入口与炒锅练习示例"></a></td>
+<td width="50%"><a href="https://shiyiyoushu.top/#/learning-plan"><img src="./docs/images/plan.png" alt="按学习水平、目标和每日可用时间生成研习计划"></a></td>
+</tr>
+<tr>
+<td><b>练习视频复盘</b><br>建议从侧前方拍摄，让肩、肘、腕同时入镜。没有视频时，可用页面内的炒锅示例体验动作分析。</td>
+<td><b>个人研习计划</b><br>选择技艺、基础、天数与每天可用的分钟数。任务链接可带你回到当天要看的环节。</td>
+</tr>
+</table>
+
+互动工坊提供八种练习，可以按需要选择。
+
+| 练习目标 | 可直接体验 |
+| --- | --- |
+| 手法与节奏 | [小笼捏褶](https://shiyiyoushu.top/#/simulator/fold) · [兰州拉面](https://shiyiyoushu.top/#/simulator/pull) · [中华刀工](https://shiyiyoushu.top/#/simulator/knife) |
+| 状态与风味 | [中餐火候](https://shiyiyoushu.top/#/simulator/heat) · [中国味型](https://shiyiyoushu.top/#/simulator/taste) |
+| 造型与文化 | [节庆包粽](https://shiyiyoushu.top/#/simulator/festival) · [中餐摆盘](https://shiyiyoushu.top/#/simulator/plating) · [菜系研习](https://shiyiyoushu.top/#/simulator/cuisine) |
+
 ## 沿着一道菜，走进一座城
 
 [![中餐技艺数字档案，可按地域、类型和关键词检索](./docs/images/archive.png)](https://shiyiyoushu.top/#/archives)
@@ -57,6 +105,46 @@
 | 同一种手法还能用在哪些菜里？ | [技艺档案](https://shiyiyoushu.top/#/archives) · [知识图谱](https://shiyiyoushu.top/#/graph) | 从原料、工具与地域寻找关联 |
 | 想单独看一段操作？ | [技艺影像](https://shiyiyoushu.top/#/films) | 逐段回看关键动作 |
 | 下一次从哪里接着练？ | [我的研习](https://shiyiyoushu.top/#/learning) | 查看已保存的进度与观察 |
+
+<details>
+<summary><strong>展开南翔小笼知识图谱</strong>　从面点塑形追溯到皮冻、蒸笼和江南面点文化</summary>
+
+[![南翔小笼知识图谱，围绕技艺展示地域、菜系、食材、器具和文化关联](./docs/images/graph.png)](https://shiyiyoushu.top/#/graph)
+
+</details>
+
+## 功能地图
+
+**学习者与教师**可以从一段实拍开始。课堂上先暂停在关键动作，让学习者说出判断依据，再播放讲解。课后用练习视频和观察记录复盘，回到同一环节重看。
+
+**传承人、餐饮机构与文化场馆**可以从一份档案开始。以「制胚」为例，记录擀面杖的落点、边缘厚薄、面皮收拢时的状态和常见问题，分别用于学徒教学、体验活动和图文介绍。
+
+[![食艺产业赋能中心，包含商家入驻、技艺数字建档与内容推广](./docs/images/merchant.png)](https://shiyiyoushu.top/#/industry)
+
+| 场景 | 可用功能 |
+| --- | --- |
+| 文化探索 | [技艺档案](https://shiyiyoushu.top/#/archives) · [文化地图](https://shiyiyoushu.top/#/regions) · [八大菜系](https://shiyiyoushu.top/#/cuisines) · [食艺故事](https://shiyiyoushu.top/#/stories) · [知识图谱](https://shiyiyoushu.top/#/graph) |
+| 技艺研习 | [传承工坊](https://shiyiyoushu.top/#/workshop) · [技艺影像](https://shiyiyoushu.top/#/films) · [互动练习](https://shiyiyoushu.top/#/simulator) · [研习计划](https://shiyiyoushu.top/#/learning-plan) · [研习护照](https://shiyiyoushu.top/#/passport) |
+| 智能辅助 | [小食匠问答](https://shiyiyoushu.top/#/assistant) · [看图识食艺](https://shiyiyoushu.top/#/recognize) · [视频动作分析](https://shiyiyoushu.top/#/motion) |
+| 文化体验 | [文化场所](https://shiyiyoushu.top/#/venues) · [个性化文旅](https://shiyiyoushu.top/#/tour) · [预约意向](https://shiyiyoushu.top/#/market) · [体验反馈](https://shiyiyoushu.top/#/feedback) |
+| 产业服务 | [商家工作台](https://shiyiyoushu.top/#/industry) · [技艺建档](https://shiyiyoushu.top/#/industry?tab=archive) · [内容推广](https://shiyiyoushu.top/#/industry?tab=promotion) · [品牌联名](https://shiyiyoushu.top/#/brand) |
+| 内容共创 | [素材征集](https://shiyiyoushu.top/#/submit) · [用户共创](https://shiyiyoushu.top/#/co-create) · [食艺社区](https://shiyiyoushu.top/#/community) · [数字文创](https://shiyiyoushu.top/#/creative) · [多语言传播](https://shiyiyoushu.top/#/world) |
+
+网页支持桌面和手机浏览器。个人学习、收藏、商家草稿等记录主要保存在当前浏览器。预约记录反映用户意向，实际到店安排需与场馆确认。
+
+## 如何观察使用效果
+
+运营台按北京时间汇总已收到的匿名事件。站长可以从一个问题出发，选择时间和设备范围，查看趋势，再沿着匿名编号回看操作顺序。
+
+| 运营问题 | 可核对的依据 | 解读时要注意 |
+| --- | --- | --- |
+| 访客从哪里来，最常看哪一页？ | 来源类别、设备、打开网站、站内切页、热门页面 | 同一人更换设备或浏览器可能重复计入 |
+| 访客看完示范后有没有继续练？ | 视频播放与时长、进度更新、模拟练习、工坊完成事件 | 播放完成只能说明看到片尾 |
+| 小食匠有没有真正调用模型？ | 服务端记录的模型、任务、成功状态、耗时、输入与输出 Token | 本地检索与工具操作分开记录 |
+| 哪些问题值得补充讲解？ | 经访客同意保存的问题与回答，可按时间查看 | 未获同意的问答没有正文可查 |
+| 研习是否带来进一步体验意愿？ | 场所与活动浏览、预约意向事件 | 意向次数不能视作成交量 |
+
+**一键导出 Excel**　文件包含运营概览、趋势、访客汇总、页面访问、研习与互动、AI 调用、授权问答、访客轨迹八张工作表。按选定时间和设备导出全部匹配记录，排除已标记的测试访问。原始报表仅供站长使用，对外展示时建议仅使用脱敏汇总。
 
 ## 网页如何工作
 

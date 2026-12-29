@@ -65,6 +65,11 @@ export function eventLog(type,detail={}){
  if(!profileId)return;
  const headers=telemetryHeaders(),feature=pageFeature(detail.feature||detail.page||location.hash.split('/')[1]),resource=detail.archive||detail.experience||detail.id||'';
  detail=cleanPageDetail(detail);
+ if(type==='session_start'){
+  const ua=navigator.userAgent||'',w=window.innerWidth||0;
+  detail.platform=/iPhone|iPad|iPod/i.test(ua)?'iOS':/Android/i.test(ua)?'Android':/Windows/i.test(ua)?'Windows':/Macintosh/i.test(ua)?'macOS':/Linux/i.test(ua)?'Linux':'其他';
+  detail.screenClass=!w?'未知':w<600?'小屏':w<1024?'中屏':'大屏';
+ }
  const event={eventId:crypto.randomUUID(),profile:profileId,session:headers['X-Shiyi-Session'],channel:headers['X-Shiyi-Channel'],device:headers['X-Shiyi-Device'],type,feature,resource,occurredAt:new Date().toISOString(),detail:{...detail,source:source()}};
  const entries=pendingEvents();if(entries.length<3000){entries.push(event);try{localStorage.setItem(eventQueueKey,JSON.stringify(entries));}catch{}}
  void flushEventQueue();
