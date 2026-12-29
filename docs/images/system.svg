@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="494" viewBox="0 0 1200 494" role="img" aria-labelledby="title desc">
+  <title id="title">食艺有数网页架构</title>
+  <desc id="desc">浏览器侧负责数字档案、工序视频、语音和资料检索。云端负责模型推理与使用事件统计。站长登录验证后才能查阅统计。</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#e2bc7c"/></marker>
+    <style>
+      text{font-family:"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#f8f4e7}
+      .mono{font:500 16px monospace;letter-spacing:2px;fill:#e7c28a}
+      .label{font-size:23px;font-weight:600}.sub{font-size:19px;fill:#c7dcd1}.small{font-size:17px;fill:#e7c28a}
+      .rule{stroke:#527568;fill:none}.arrow{stroke:#e2bc7c;stroke-width:2;fill:none;marker-end:url(#tip)}
+    </style>
+  </defs>
+  <rect width="1200" height="494" rx="20" fill="#153c34"/>
+  <g transform="translate(46,42)">
+    <text class="mono" y="12">01 / BROWSER</text>
+    <text class="mono" x="468" y="12">02 / CLOUD</text>
+    <text class="mono" x="874" y="12">03 / OWNER</text>
+    <path d="M0 37H1108" class="rule"/>
+    <rect y="66" width="350" height="278" fill="#20483f" rx="12"/>
+    <text class="label" x="26" y="110">技艺档案与数字工坊</text>
+    <text class="sub" x="26" y="149">工序影像 · 语音 · 交互练习</text>
+    <path class="rule" d="M26 191H324"/>
+    <text class="label" x="26" y="235">小食匠 · 本地检索</text>
+    <text class="sub" x="26" y="271">BGE 语义 · BM25 关键词</text>
+    <text class="sub" x="26" y="307">图片候选 · 动作轨迹</text>
+    <path class="arrow" d="M365 198H449"/>
+    <text class="small" x="407" y="181" text-anchor="middle">请求</text>
+    <path class="arrow" d="M449 226H365"/>
+    <text class="small" x="407" y="257" text-anchor="middle">结果</text>
+    <rect x="468" y="66" width="285" height="105" fill="#f6edda" rx="12"/>
+    <text class="label" x="493" y="110" style="fill:#173e36">在线模型服务</text>
+    <text x="493" y="143" style="font-size:19px;fill:#405f52">对话与视觉分析</text>
+    <path class="arrow" d="M610 182V226"/>
+    <rect x="468" y="239" width="285" height="105" fill="#20483f" rx="12"/>
+    <text class="label" x="493" y="281">运营事件库</text>
+    <text class="sub" x="493" y="316">匿名访问 · 模型用量</text>
+    <path class="arrow" d="M175 344V380H611V354"/>
+    <text class="small" x="385" y="407" text-anchor="middle">浏览与研习事件</text>
+    <path class="arrow" d="M768 289H855"/>
+    <text class="small" x="811" y="270" text-anchor="middle">只读</text>
+    <rect x="874" y="66" width="234" height="278" fill="none" stroke="#bca373" rx="12"/>
+    <g transform="translate(904 103)" stroke="#e7c28a" stroke-width="3" fill="none">
+      <rect y="18" width="40" height="32" rx="6"/><path d="M8 18V11a12 12 0 0 1 24 0V18M20 31V39" stroke-linecap="round"/>
+    </g>
+    <text class="label" x="900" y="207">站长运营台</text>
+    <text class="sub" x="900" y="245">登录验证</text>
+    <text class="sub" x="900" y="279">访问趋势</text>
+    <text class="sub" x="900" y="313">AI 调用明细</text>
+  </g>
+</svg>
